@@ -47,6 +47,14 @@
    "title": "Error Correction",
    "subtitle": "Your mistakes from the 20 November class, plus the homework",
    "file": "data/v4/l006.json"
+  },
+  {
+   "id": "l007",
+   "number": 7,
+   "date": "2026-12-05",
+   "title": "The Girlfriend Who Didn't Exist",
+   "subtitle": "How far would you go to impress your family?",
+   "file": "data/v4/l007.json"
   }
  ]
 }

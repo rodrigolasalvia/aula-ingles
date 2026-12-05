@@ -1,0 +1,1675 @@
+{
+ "id": "l007",
+ "number": 7,
+ "date": "2026-12-05",
+ "format": 4,
+ "title": "The Girlfriend Who Didn't Exist",
+ "subtitle": "How far would you go to impress your family?",
+ "level": "B2 Speaking",
+ "source": "The_girlfriend_who_didn_t_exist.pdf",
+ "exercises": {
+  "1": {
+   "1": "Let's talk!"
+  },
+  "2": {
+   "1": "Can you understand what they really mean?",
+   "2": "Your turn – use it!"
+  },
+  "3": {
+   "1": "Challenge yourself"
+  },
+  "4": {
+   "1": "Your turn! Create a mini-dialogue"
+  },
+  "5": {
+   "1": "Part 1 – Complete the conversation (word bank)",
+   "2": "Part 2 – React & reply!"
+  },
+  "6": {
+   "1": "Have you ever…?"
+  }
+ },
+ "slides": [
+  {
+   "id": "s1",
+   "n": 1,
+   "title": "First Impressions",
+   "question": "How well do we really know people?",
+   "summary": "Let's break the ice: have you ever exaggerated something to impress someone? Why do people pretend to be more successful than they are? Would you lie about your relationship status? Is it better to be yourself? Explain your reasons, give examples and challenge your own opinions.",
+   "expressions": [
+    {
+     "en": "exaggerate something",
+     "meaning": "make something seem bigger or better than it really is."
+    },
+    {
+     "en": "pretend to be",
+     "meaning": "act as if something is true when it isn't."
+    },
+    {
+     "en": "relationship status",
+     "meaning": "whether you are single, dating, married, and so on."
+    },
+    {
+     "en": "avoid being judged",
+     "meaning": "avoid + being + participle: not want other people's criticism."
+    }
+   ],
+   "items": [
+    {
+     "id": "s1a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever exaggerated something about yourself to impress someone?",
+     "blocks": [
+      "Yes, when I was younger,",
+      "I exaggerated my English level",
+      "in a job interview."
+     ],
+     "explain": "Past simple for a finished experience: I exaggerated…",
+     "hl": [
+      "exaggerated"
+     ],
+     "gloss": [
+      {
+       "en": "exaggerate",
+       "pt": "exagerar"
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Why do some people feel the need to pretend to be more successful or interesting than they really are?",
+     "blocks": [
+      "Many people pretend to be",
+      "more successful",
+      "because they are afraid",
+      "of not being accepted."
+     ],
+     "explain": "afraid OF + being.",
+     "hl": [
+      "pretend to be"
+     ],
+     "gloss": [
+      {
+       "en": "pretend to be",
+       "pt": "fingir ser"
+      }
+     ]
+    },
+    {
+     "id": "s1c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Would you ever lie about your relationship status to avoid being judged by your family?",
+     "blocks": [
+      "No, I wouldn't,",
+      "because lying about my relationship status",
+      "would only create",
+      "bigger problems later."
+     ],
+     "explain": "Second conditional answer: No, I wouldn't, because…",
+     "hl": [
+      "relationship status"
+     ],
+     "gloss": [
+      {
+       "en": "relationship status",
+       "pt": "situação amorosa (solteiro, namorando…)"
+      }
+     ]
+    },
+    {
+     "id": "s1d",
+     "kind": "class",
+     "ex": 1,
+     "question": "Is it better to be yourself or to be the person others expect you to be?",
+     "blocks": [
+      "It's better to be yourself,",
+      "even if you are judged,",
+      "because pretending is exhausting."
+     ],
+     "explain": "Gerund as subject: pretending is…",
+     "hl": [
+      "be yourself"
+     ],
+     "gloss": [
+      {
+       "en": "be yourself",
+       "pt": "ser você mesmo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "n": 2,
+   "title": "Expressions in Action!",
+   "question": "Can you understand what they really mean?",
+   "summary": "Six expressions from Max's story: he kept making up stories about Jennifer, had to come up with another excuse, kept building her up, his family kept badgering him, they had to put up with his stories, and \"I'm still pinching myself!\" Your turn: use one in a real situation.",
+   "expressions": [
+    {
+     "en": "make something up",
+     "meaning": "invent a story that is not true."
+    },
+    {
+     "en": "come up with",
+     "meaning": "think of an idea, a plan or an excuse."
+    },
+    {
+     "en": "build someone up",
+     "meaning": "praise someone a lot, make them sound great."
+    },
+    {
+     "en": "badger someone",
+     "meaning": "keep asking someone the same questions again and again."
+    },
+    {
+     "en": "put up with",
+     "meaning": "accept something annoying without complaining."
+    },
+    {
+     "en": "pinch myself",
+     "meaning": "\"I'm still pinching myself\": it's so good it doesn't feel real."
+    }
+   ],
+   "items": [
+    {
+     "id": "s2a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Max kept making up stories about Jennifer. Was he telling the truth?",
+     "blocks": [
+      "No, he wasn't.",
+      "He was making up stories",
+      "that weren't true."
+     ],
+     "explain": "keep + -ing = do it again and again.",
+     "hl": [
+      "making up stories"
+     ],
+     "gloss": [
+      {
+       "en": "make something up",
+       "pt": "inventar algo"
+      }
+     ]
+    },
+    {
+     "id": "s2b",
+     "kind": "class",
+     "ex": 1,
+     "question": "He had to come up with another excuse. What was he doing?",
+     "blocks": [
+      "He was trying to come up with",
+      "a new excuse",
+      "to explain his lies."
+     ],
+     "explain": "come up WITH an idea or an excuse.",
+     "hl": [
+      "come up with"
+     ],
+     "gloss": [
+      {
+       "en": "come up with",
+       "pt": "inventar, bolar (ideia, desculpa)"
+      }
+     ]
+    },
+    {
+     "id": "s2c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Max kept building Jennifer up. Was he criticizing her?",
+     "blocks": [
+      "No, the opposite:",
+      "he was building her up",
+      "and praising her a lot."
+     ],
+     "explain": "The object goes in the middle: building her up.",
+     "hl": [
+      "building her up"
+     ],
+     "gloss": [
+      {
+       "en": "build someone up",
+       "pt": "exaltar alguém, encher a bola"
+      }
+     ]
+    },
+    {
+     "id": "s2d",
+     "kind": "class",
+     "ex": 1,
+     "question": "His family kept badgering him with questions. Were they asking once or often?",
+     "blocks": [
+      "They were asking often:",
+      "they kept badgering him",
+      "with the same questions."
+     ],
+     "explain": "badger someone WITH questions.",
+     "hl": [
+      "badgering him"
+     ],
+     "gloss": [
+      {
+       "en": "badger someone",
+       "pt": "importunar alguém com insistência"
+      }
+     ]
+    },
+    {
+     "id": "s2e",
+     "kind": "class",
+     "ex": 1,
+     "question": "They had to put up with his ridiculous stories. Were they enjoying it?",
+     "blocks": [
+      "No, they weren't.",
+      "They were just putting up with",
+      "his ridiculous stories."
+     ],
+     "explain": "put up WITH something.",
+     "hl": [
+      "putting up with"
+     ],
+     "gloss": [
+      {
+       "en": "put up with",
+       "pt": "aguentar, tolerar"
+      }
+     ]
+    },
+    {
+     "id": "s2f",
+     "kind": "class",
+     "ex": 1,
+     "question": "\"I'm still pinching myself!\" Why would he say this?",
+     "blocks": [
+      "He'd say \"I'm still pinching myself\"",
+      "because something amazing happened",
+      "and it doesn't feel real."
+     ],
+     "explain": "We pinch ourselves to check we are not dreaming.",
+     "hl": [
+      "I'm still pinching myself"
+     ],
+     "gloss": [
+      {
+       "en": "I'm still pinching myself",
+       "pt": "ainda não acredito, parece um sonho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "n": 3,
+   "title": "The Story Gets Bigger…",
+   "question": "Phrasal verbs and expressions",
+   "summary": "Max made up an elaborate story about Jennifer and had to come up with excuses. His family kept badgering him, Kaylee put up with his stories, and Max kept building Jennifer up. Two more: fill in for someone at work and get in touch with someone.",
+   "expressions": [
+    {
+     "en": "make something up",
+     "meaning": "invent a story that is not true."
+    },
+    {
+     "en": "come up with",
+     "meaning": "think of an idea, a plan or an excuse."
+    },
+    {
+     "en": "badger someone",
+     "meaning": "keep asking someone questions again and again."
+    },
+    {
+     "en": "put up with",
+     "meaning": "accept something annoying without complaining."
+    },
+    {
+     "en": "build someone up",
+     "meaning": "praise someone a lot, make them sound great."
+    },
+    {
+     "en": "fill in (for someone)",
+     "meaning": "do someone's work while they are away."
+    },
+    {
+     "en": "get in touch with",
+     "meaning": "contact someone by phone, email or message."
+    }
+   ],
+   "items": [
+    {
+     "id": "s3a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Which two expressions best describe Max's behaviour? Explain your choice.",
+     "blocks": [
+      "Make something up and build someone up,",
+      "because he invented Jennifer",
+      "and kept praising her",
+      "to impress his family."
+     ],
+     "explain": "because + a reason; keep + -ing.",
+     "hl": [
+      "Make something up",
+      "build someone up"
+     ],
+     "gloss": [
+      {
+       "en": "make something up",
+       "pt": "inventar algo"
+      },
+      {
+       "en": "build someone up",
+       "pt": "exaltar alguém, encher a bola"
+      }
+     ]
+    },
+    {
+     "id": "s3b",
+     "kind": "warm-up",
+     "question": "Talk about helping a colleague.",
+     "blocks": [
+      "When my colleague was sick,",
+      "I filled in for her",
+      "at the morning meeting."
+     ],
+     "explain": "fill in FOR someone.",
+     "hl": [
+      "filled in for her"
+     ],
+     "gloss": [
+      {
+       "en": "fill in for someone",
+       "pt": "substituir alguém"
+      }
+     ]
+    },
+    {
+     "id": "s3c",
+     "kind": "warm-up",
+     "question": "Explain why you couldn't reply.",
+     "blocks": [
+      "I tried to get in touch with you",
+      "yesterday,",
+      "but your phone was off."
+     ],
+     "explain": "get in touch WITH someone.",
+     "hl": [
+      "get in touch with"
+     ],
+     "gloss": [
+      {
+       "en": "get in touch with",
+       "pt": "entrar em contato com"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "n": 4,
+   "title": "Say It Like You Mean It!",
+   "question": "8 natural expressions for real conversations",
+   "summary": "Eight natural reactions: surprise (I'm still pinching myself, can't wait to), annoyance (I don't appreciate that, give me a break), interrupting (stop it right there, hang on) and acceptance or emphasis (it is what it is, talk about bad timing). Your turn: create a mini-dialogue with the right tone.",
+   "expressions": [
+    {
+     "en": "I'm still pinching myself.",
+     "meaning": "something great happened and it still doesn't feel real."
+    },
+    {
+     "en": "Can't wait to…",
+     "meaning": "very excited about something in the future."
+    },
+    {
+     "en": "I don't appreciate that.",
+     "meaning": "polite but firm: that comment bothered me."
+    },
+    {
+     "en": "Give someone a break.",
+     "meaning": "stop criticizing someone; they are doing their best."
+    },
+    {
+     "en": "Stop it right there.",
+     "meaning": "stop someone before they say something unwelcome."
+    },
+    {
+     "en": "Hang on!",
+     "meaning": "wait a moment; let me think or explain."
+    },
+    {
+     "en": "It is what it is.",
+     "meaning": "accept a situation you can't change."
+    },
+    {
+     "en": "Talk about…!",
+     "meaning": "stresses how extreme something is: Talk about bad timing!"
+    }
+   ],
+   "items": [
+    {
+     "id": "s4a",
+     "kind": "warm-up",
+     "question": "Your friend says: \"You got the promotion? Congratulations!\"",
+     "blocks": [
+      "Thanks!",
+      "I still can't believe it.",
+      "I'm still pinching myself!"
+     ],
+     "explain": "Surprise and excitement.",
+     "hl": [
+      "I'm still pinching myself!"
+     ],
+     "gloss": [
+      {
+       "en": "I'm still pinching myself",
+       "pt": "ainda não acredito, parece um sonho"
+      }
+     ]
+    },
+    {
+     "id": "s4b",
+     "kind": "warm-up",
+     "question": "Your holiday starts next week.",
+     "blocks": [
+      "Yes,",
+      "I can't wait to see the beach",
+      "and relax for a week."
+     ],
+     "explain": "can't wait TO + base verb.",
+     "hl": [
+      "I can't wait to"
+     ],
+     "gloss": [
+      {
+       "en": "can't wait to",
+       "pt": "estar ansioso para"
+      }
+     ]
+    },
+    {
+     "id": "s4c",
+     "kind": "warm-up",
+     "question": "Someone makes a rude joke about your work.",
+     "blocks": [
+      "I was only trying to help,",
+      "and honestly,",
+      "I don't appreciate that."
+     ],
+     "explain": "Annoyance, said calmly.",
+     "hl": [
+      "I don't appreciate that."
+     ],
+     "gloss": [
+      {
+       "en": "I don't appreciate that",
+       "pt": "não gostei disso"
+      }
+     ]
+    },
+    {
+     "id": "s4d",
+     "kind": "warm-up",
+     "question": "Someone criticizes you after a long day.",
+     "blocks": [
+      "Oh, give me a break!",
+      "I'm doing my best",
+      "with very little time."
+     ],
+     "explain": "Frustration: give ME a break.",
+     "hl": [
+      "give me a break!"
+     ],
+     "gloss": [
+      {
+       "en": "give someone a break",
+       "pt": "pegar leve com alguém"
+      }
+     ]
+    },
+    {
+     "id": "s4e",
+     "kind": "warm-up",
+     "question": "Someone starts guessing something wrong about you.",
+     "blocks": [
+      "Stop it right there!",
+      "Hang on and let me explain",
+      "before you jump to conclusions."
+     ],
+     "explain": "Interrupting and reacting.",
+     "hl": [
+      "Stop it right there!",
+      "Hang on"
+     ],
+     "gloss": [
+      {
+       "en": "Stop it right there",
+       "pt": "pare por aí"
+      },
+      {
+       "en": "Hang on!",
+       "pt": "espera aí!"
+      }
+     ]
+    },
+    {
+     "id": "s4f",
+     "kind": "warm-up",
+     "question": "Your flight is cancelled after a three-hour wait.",
+     "blocks": [
+      "Talk about bad timing!",
+      "But it is what it is:",
+      "we can't change it."
+     ],
+     "explain": "Emphasis, then acceptance.",
+     "hl": [
+      "Talk about bad timing!",
+      "it is what it is"
+     ],
+     "gloss": [
+      {
+       "en": "Talk about…!",
+       "pt": "que…! (dá ênfase)"
+      },
+      {
+       "en": "It is what it is",
+       "pt": "é o que é, fazer o quê"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "n": 5,
+   "title": "Put It All Together!",
+   "question": "Vocabulary review and speaking challenge",
+   "summary": "Part 1: complete the conversation about Max's story with the word bank. Part 2: read four comments, give your opinion and explain your reasons using at least two expressions from slides 3 and 4. Speaking challenge: a 30-second response with at least three expressions.",
+   "expressions": [
+    {
+     "en": "come up with",
+     "meaning": "think of an idea, an explanation or an excuse."
+    },
+    {
+     "en": "psychic",
+     "meaning": "a person who says they can see the future or read minds."
+    },
+    {
+     "en": "badgering",
+     "meaning": "asking someone the same questions again and again."
+    },
+    {
+     "en": "enable",
+     "meaning": "here: allow bad behaviour to continue by accepting it."
+    },
+    {
+     "en": "made up",
+     "meaning": "invented, not true."
+    },
+    {
+     "en": "neurosurgeon",
+     "meaning": "a doctor who operates on the brain."
+    },
+    {
+     "en": "get in touch with",
+     "meaning": "contact someone."
+    },
+    {
+     "en": "figment",
+     "meaning": "a figment of your imagination: it exists only in your mind."
+    }
+   ],
+   "items": [
+    {
+     "id": "s5a",
+     "kind": "class",
+     "ex": 2,
+     "question": "\"Max clearly wanted his family to think he was dating someone extraordinary.\"",
+     "blocks": [
+      "I agree:",
+      "he made up a perfect girlfriend",
+      "and kept building her up",
+      "to impress them."
+     ],
+     "explain": "Use at least two expressions in each answer.",
+     "hl": [
+      "made up",
+      "building her up"
+     ],
+     "gloss": [
+      {
+       "en": "make something up",
+       "pt": "inventar algo"
+      },
+      {
+       "en": "build someone up",
+       "pt": "exaltar alguém, encher a bola"
+      }
+     ]
+    },
+    {
+     "id": "s5b",
+     "kind": "class",
+     "ex": 2,
+     "question": "\"His family should have stopped asking so many questions.\"",
+     "blocks": [
+      "I disagree,",
+      "because his stories didn't make sense,",
+      "so it was natural",
+      "to keep badgering him."
+     ],
+     "explain": "should have + participle = criticism of the past.",
+     "hl": [
+      "badgering him"
+     ],
+     "gloss": [
+      {
+       "en": "badger someone",
+       "pt": "importunar alguém com insistência"
+      }
+     ]
+    },
+    {
+     "id": "s5c",
+     "kind": "class",
+     "ex": 2,
+     "question": "\"Max's lies became more ridiculous every time he spoke.\"",
+     "blocks": [
+      "True:",
+      "every time they asked,",
+      "he had to come up with",
+      "an even crazier excuse."
+     ],
+     "explain": "every time + clause.",
+     "hl": [
+      "come up with"
+     ],
+     "gloss": [
+      {
+       "en": "come up with",
+       "pt": "inventar, bolar (ideia, desculpa)"
+      }
+     ]
+    },
+    {
+     "id": "s5d",
+     "kind": "class",
+     "ex": 2,
+     "question": "\"Jennifer's story was even more unbelievable than Max's!\"",
+     "blocks": [
+      "Maybe,",
+      "but honestly,",
+      "I couldn't put up with",
+      "either of their stories."
+     ],
+     "explain": "either of = one or the other of two.",
+     "hl": [
+      "put up with"
+     ],
+     "gloss": [
+      {
+       "en": "put up with",
+       "pt": "aguentar, tolerar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "n": 6,
+   "title": "Have You Ever Been in a Similar Situation?",
+   "question": "Let's make it personal!",
+   "summary": "Think about your own experiences: making something up, exaggerating a story, family pressure, excuses, people who build themselves up, and personal questions. Then share your story: what happened, why you reacted that way, how it ended and what you would do differently today. Speak for 1–2 minutes.",
+   "expressions": [
+    {
+     "en": "make something up",
+     "meaning": "invent a story that is not true."
+    },
+    {
+     "en": "exaggerate a story",
+     "meaning": "make a story sound bigger or more exciting."
+    },
+    {
+     "en": "feel pressured",
+     "meaning": "feel that others are pushing you to do something."
+    },
+    {
+     "en": "come up with an excuse",
+     "meaning": "invent a reason to avoid something."
+    },
+    {
+     "en": "build someone up",
+     "meaning": "praise someone a lot; build yourself up = boast."
+    },
+    {
+     "en": "badger someone",
+     "meaning": "keep asking someone questions again and again."
+    }
+   ],
+   "items": [
+    {
+     "id": "s6a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever made something up to impress someone?",
+     "blocks": [
+      "Yes, once at school",
+      "I made up a story",
+      "about meeting a famous singer."
+     ],
+     "explain": "Have you ever…? → answer in the past simple.",
+     "hl": [
+      "made up a story"
+     ],
+     "gloss": [
+      {
+       "en": "make something up",
+       "pt": "inventar algo"
+      }
+     ]
+    },
+    {
+     "id": "s6b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever exaggerated a story to make yourself sound more interesting?",
+     "blocks": [
+      "Probably, yes:",
+      "I sometimes exaggerate my stories",
+      "to make them funnier."
+     ],
+     "explain": "make + object + adjective: make them funnier.",
+     "hl": [
+      "exaggerate my stories"
+     ],
+     "gloss": [
+      {
+       "en": "exaggerate",
+       "pt": "exagerar"
+      }
+     ]
+    },
+    {
+     "id": "s6c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever felt pressured by your family to be in a relationship?",
+     "blocks": [
+      "Not really,",
+      "but I know people who feel pressured",
+      "every Christmas dinner."
+     ],
+     "explain": "feel pressured BY someone TO do something.",
+     "hl": [
+      "feel pressured"
+     ],
+     "gloss": [
+      {
+       "en": "feel pressured",
+       "pt": "sentir-se pressionado"
+      }
+     ]
+    },
+    {
+     "id": "s6d",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever had to come up with an excuse to avoid an uncomfortable situation?",
+     "blocks": [
+      "Yes, I once came up with",
+      "an excuse",
+      "to leave a boring party early."
+     ],
+     "explain": "come up with → came up with (past).",
+     "hl": [
+      "came up with"
+     ],
+     "gloss": [
+      {
+       "en": "come up with",
+       "pt": "inventar, bolar (ideia, desculpa)"
+      }
+     ]
+    },
+    {
+     "id": "s6e",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever known someone who constantly built themselves or someone else up?",
+     "blocks": [
+      "Yes, I had a colleague",
+      "who always built himself up",
+      "in every meeting."
+     ],
+     "explain": "build yourself up = praise yourself.",
+     "hl": [
+      "built himself up"
+     ],
+     "gloss": [
+      {
+       "en": "build yourself up",
+       "pt": "se exaltar, se gabar"
+      }
+     ]
+    },
+    {
+     "id": "s6f",
+     "kind": "class",
+     "ex": 1,
+     "question": "Have you ever had someone badger you with personal questions?",
+     "blocks": [
+      "Yes, some relatives",
+      "always badger me with questions",
+      "about my personal life."
+     ],
+     "explain": "badger someone WITH questions ABOUT something.",
+     "hl": [
+      "badger me"
+     ],
+     "gloss": [
+      {
+       "en": "badger someone",
+       "pt": "importunar alguém com insistência"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "a1",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "exaggerate something",
+   "hl": [
+    "exaggerated"
+   ],
+   "explain": "Past simple: exaggerated.",
+   "tip": "",
+   "prompt": "He ___ his salary to impress his friends.",
+   "options": [
+    "exaggerated",
+    "exaggerating",
+    "exaggerate",
+    "exaggeration"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "pretend to be",
+   "hl": [
+    "pretended to be"
+   ],
+   "explain": "pretend TO be.",
+   "tip": "",
+   "prompt": "She pretended ___ be busy so she could leave early.",
+   "accept": [
+    "to"
+   ]
+  },
+  {
+   "id": "a3",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "relationship status",
+   "hl": [
+    "relationship status"
+   ],
+   "explain": "relationship status = single, dating, married…",
+   "tip": "",
+   "prompt": "On social media, she changed her relationship ___ to single.",
+   "options": [
+    "status",
+    "state",
+    "situation",
+    "position"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a4",
+   "type": "fix",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "avoid being judged",
+   "hl": [
+    "avoid being judged"
+   ],
+   "explain": "After avoid: -ING → avoid being judged.",
+   "tip": "",
+   "prompt": "Many people lie to avoid to be judged by their family.",
+   "accept": [
+    "Many people lie to avoid being judged by their family."
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "make something up",
+   "hl": [
+    "made the whole story up"
+   ],
+   "explain": "make something UP = invent it.",
+   "tip": "",
+   "prompt": "Don't believe him. He made the whole story ___.",
+   "options": [
+    "up",
+    "out",
+    "off",
+    "in"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "come up with",
+   "hl": [
+    "come up with"
+   ],
+   "explain": "come up WITH.",
+   "tip": "",
+   "prompt": "We need to come up ___ a better plan before Monday.",
+   "accept": [
+    "with"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "order",
+   "skill": "Phrasal verbs",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "build someone up",
+   "hl": [
+    "builds her son up"
+   ],
+   "explain": "build someone UP = praise them.",
+   "tip": "",
+   "prompt": "Build the sentence: a proud mother.",
+   "blocks": [
+    "She always builds her son up",
+    "in front of",
+    "the whole family."
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "badger someone",
+   "hl": [
+    "badgering me"
+   ],
+   "explain": "keep + -ING: kept badgering.",
+   "tip": "",
+   "prompt": "The kids kept ___ me to buy them ice cream.",
+   "options": [
+    "badgering",
+    "badger",
+    "badgered",
+    "to badger"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b5",
+   "type": "fix",
+   "skill": "Phrasal verbs",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "put up with",
+   "hl": [
+    "put up with"
+   ],
+   "explain": "put up WITH.",
+   "tip": "",
+   "prompt": "I can't put up for his jokes anymore.",
+   "accept": [
+    "I can't put up with his jokes anymore."
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "pinch myself",
+   "hl": [
+    "pinching myself"
+   ],
+   "explain": "I'm still pinching myself = it doesn't feel real.",
+   "tip": "",
+   "prompt": "I can't believe I won. I'm still ___ myself!",
+   "options": [
+    "pinching",
+    "pushing",
+    "picking",
+    "punching"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c1",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "make something up",
+   "hl": [
+    "made up"
+   ],
+   "explain": "made UP = invented.",
+   "tip": "",
+   "prompt": "Max made ___ an elaborate story about Jennifer.",
+   "accept": [
+    "up"
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "come up with",
+   "hl": [
+    "come up with"
+   ],
+   "explain": "come up with an excuse.",
+   "tip": "",
+   "prompt": "Whenever they questioned him, Max had to ___ another excuse.",
+   "options": [
+    "come up with",
+    "come up to",
+    "come along with",
+    "come down with"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c3",
+   "type": "fix",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "badger someone",
+   "hl": [
+    "badgering him"
+   ],
+   "explain": "keep + -ING: kept badgering.",
+   "tip": "",
+   "prompt": "His family kept badger him with questions.",
+   "accept": [
+    "His family kept badgering him with questions."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "put up with",
+   "hl": [
+    "put up with"
+   ],
+   "explain": "put up WITH.",
+   "tip": "",
+   "prompt": "Kaylee had to put up ___ Max's ridiculous stories.",
+   "options": [
+    "with",
+    "to",
+    "for",
+    "on"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c5",
+   "type": "order",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "build someone up",
+   "hl": [
+    "building Jennifer up"
+   ],
+   "explain": "building + person + up.",
+   "tip": "",
+   "prompt": "Build the sentence: Max and Jennifer.",
+   "blocks": [
+    "Max kept building Jennifer up,",
+    "describing her as",
+    "an incredibly successful woman."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "fill in (for someone)",
+   "hl": [
+    "fill in"
+   ],
+   "explain": "fill IN for someone = do their work.",
+   "tip": "",
+   "prompt": "Sarah agreed to fill ___ for her colleague for the entire afternoon.",
+   "accept": [
+    "in"
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "extra",
+   "ex": null,
+   "expr": "get in touch with",
+   "hl": [
+    "get in touch with"
+   ],
+   "explain": "get in TOUCH with = contact.",
+   "tip": "",
+   "prompt": "He couldn't get in ___ with Jennifer by phone.",
+   "options": [
+    "touch",
+    "contact",
+    "reach",
+    "call"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "d1",
+   "type": "fix",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "I'm still pinching myself.",
+   "hl": [
+    "pinching myself"
+   ],
+   "explain": "I'm still + -ING: pinching.",
+   "tip": "",
+   "prompt": "I got the job! I'm still pinch myself!",
+   "accept": [
+    "I got the job! I'm still pinching myself!"
+   ]
+  },
+  {
+   "id": "d2",
+   "type": "mc",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "Can't wait to…",
+   "hl": [
+    "can't wait to see"
+   ],
+   "explain": "can't wait TO + base verb.",
+   "tip": "",
+   "prompt": "Our holiday starts on Friday. I can't wait ___ the beach!",
+   "options": [
+    "to see",
+    "seeing",
+    "see",
+    "for see"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "d3",
+   "type": "order",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "I don't appreciate that.",
+   "hl": [
+    "I don't appreciate"
+   ],
+   "explain": "Firm but polite.",
+   "tip": "",
+   "prompt": "Build the reply to a rude comment.",
+   "blocks": [
+    "Well,",
+    "I don't appreciate",
+    "that kind of joke."
+   ]
+  },
+  {
+   "id": "d4",
+   "type": "gap",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "Give someone a break.",
+   "hl": [
+    "give me a break"
+   ],
+   "explain": "Give me a BREAK = stop criticizing me.",
+   "tip": "",
+   "prompt": "Oh, give me a ___! I'm doing my best.",
+   "accept": [
+    "break"
+   ]
+  },
+  {
+   "id": "d5",
+   "type": "mc",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "Stop it right there.",
+   "hl": [
+    "Stop it right there!"
+   ],
+   "explain": "Stop it right THERE.",
+   "tip": "",
+   "prompt": "Stop it right ___! Don't even start!",
+   "options": [
+    "there",
+    "here",
+    "now",
+    "away"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "d6",
+   "type": "mc",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "Hang on!",
+   "hl": [
+    "Hang on!"
+   ],
+   "explain": "Hang on = wait a moment. Hang up = end a phone call.",
+   "tip": "",
+   "prompt": "So you're saying Jennifer is a doctor? ___ Let me explain.",
+   "options": [
+    "Hang on!",
+    "Hang up!",
+    "Hang out!",
+    "Hang over!"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "d7",
+   "type": "fix",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "It is what it is.",
+   "hl": [
+    "it is what it is"
+   ],
+   "explain": "It is WHAT it is.",
+   "tip": "",
+   "prompt": "The flight has been cancelled. Well, it is how it is.",
+   "accept": [
+    "The flight has been cancelled. Well, it is what it is."
+   ]
+  },
+  {
+   "id": "d8",
+   "type": "gap",
+   "skill": "Speaking phrases",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "Talk about…!",
+   "hl": [
+    "Talk about bad timing!"
+   ],
+   "explain": "Talk about…! stresses how extreme something is.",
+   "tip": "",
+   "prompt": "He arrived three hours late. ___ about bad timing!",
+   "accept": [
+    "talk"
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "neurosurgeon",
+   "hl": [
+    "neurosurgeon"
+   ],
+   "explain": "A doctor who saves lives with brain surgery: neurosurgeon.",
+   "tip": "",
+   "prompt": "Not really! He claimed she was a famous ___ who saved hundreds of lives.",
+   "accept": [
+    "neurosurgeon"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "psychic",
+   "hl": [
+    "psychic"
+   ],
+   "explain": "She could also \"see the future\": psychic.",
+   "tip": "",
+   "prompt": "And apparently, she was ___ too!",
+   "accept": [
+    "psychic",
+    "a psychic"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "made up",
+   "hl": [
+    "made up"
+   ],
+   "explain": "He invented them: made up (past).",
+   "tip": "",
+   "prompt": "I think he ___ most of those stories.",
+   "accept": [
+    "made up"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "figment",
+   "hl": [
+    "figment"
+   ],
+   "explain": "a figment of someone's imagination = not real.",
+   "tip": "",
+   "prompt": "Maybe Jennifer was just a ___ of his imagination!",
+   "accept": [
+    "figment"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "come up with",
+   "hl": [
+    "come up with"
+   ],
+   "explain": "couldn't + base verb: come up with.",
+   "tip": "",
+   "prompt": "Exactly! He couldn't ___ a believable explanation.",
+   "accept": [
+    "come up with"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "badgering",
+   "hl": [
+    "badgering"
+   ],
+   "explain": "keep + -ING: kept badgering.",
+   "tip": "",
+   "prompt": "His family kept ___ him with questions.",
+   "accept": [
+    "badgering"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "get in touch with",
+   "hl": [
+    "get in touch with"
+   ],
+   "explain": "Contact someone: get in touch with.",
+   "tip": "",
+   "prompt": "And he couldn't even ___ Jennifer by phone!",
+   "accept": [
+    "get in touch with"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "enable",
+   "hl": [
+    "enable"
+   ],
+   "explain": "continued TO + base verb; enable = let bad behaviour continue.",
+   "tip": "",
+   "prompt": "I wonder why his family continued to ___ his behaviour.",
+   "accept": [
+    "enable"
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "fix",
+   "skill": "Phrasal verbs",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "make something up",
+   "hl": [
+    "made up a story"
+   ],
+   "explain": "make up a story (make up FOR = compensate).",
+   "tip": "",
+   "prompt": "She made up for a story to explain why she was late.",
+   "accept": [
+    "She made up a story to explain why she was late."
+   ]
+  },
+  {
+   "id": "m2",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "exaggerate a story",
+   "hl": [
+    "exaggerates"
+   ],
+   "explain": "he + -s: exaggerates.",
+   "tip": "",
+   "prompt": "Don't believe everything he says; he always ___ his stories.",
+   "options": [
+    "exaggerates",
+    "exaggerate",
+    "exaggerating",
+    "exaggeration"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "m3",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "feel pressured",
+   "hl": [
+    "feel pressured"
+   ],
+   "explain": "feel pressured BY someone TO do something.",
+   "tip": "",
+   "prompt": "Many young people feel ___ by their families to get married.",
+   "accept": [
+    "pressured"
+   ]
+  },
+  {
+   "id": "m4",
+   "type": "order",
+   "skill": "Phrasal verbs",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "come up with an excuse",
+   "hl": [
+    "come up with"
+   ],
+   "explain": "come up with an excuse.",
+   "tip": "",
+   "prompt": "Build the sentence: leaving early.",
+   "blocks": [
+    "I had to come up with",
+    "an excuse",
+    "to leave the party early."
+   ]
+  },
+  {
+   "id": "m5",
+   "type": "mc",
+   "skill": "Phrasal verbs",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "build someone up",
+   "hl": [
+    "builds himself up"
+   ],
+   "explain": "build yourself UP = praise yourself.",
+   "tip": "",
+   "prompt": "He always builds himself ___ in job interviews.",
+   "options": [
+    "up",
+    "out",
+    "on",
+    "in"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "m6",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 6,
+   "source": "extra",
+   "ex": null,
+   "expr": "badger someone",
+   "hl": [
+    "badger me with"
+   ],
+   "explain": "badger someone WITH questions.",
+   "tip": "",
+   "prompt": "My relatives badger me ___ questions every Christmas.",
+   "accept": [
+    "with"
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w2",
+   "slide": 2,
+   "ex": 2,
+   "prompt": "Your turn – use it! Choose one expression and describe a situation in your own life.",
+   "checklist": [
+    "Choose one expression from this slide",
+    "Say when and where it happened",
+    "Explain how you felt"
+   ],
+   "model": "Last year, a colleague kept badgering me about a report that wasn't ready. I had to put up with messages every day until I finally finished it."
+  },
+  {
+   "id": "w4",
+   "slide": 4,
+   "ex": 1,
+   "prompt": "Your turn! Choose two expressions and create your own mini-dialogue. Use the right tone and emotion.",
+   "checklist": [
+    "Choose two expressions",
+    "Write a short dialogue (A and B)",
+    "Show the emotion: surprise, annoyance, interruption or acceptance"
+   ],
+   "model": "A: The meeting has been moved to 7 a.m. tomorrow. B: Talk about bad timing! A: I know, but it is what it is."
+  }
+ ]
+}
