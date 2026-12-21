@@ -1,6 +1,6 @@
 // Lógica pura do app (sem DOM). Testada em tests/core.test.js.
 
-export const APP_VERSION = '7.0.0';
+export const APP_VERSION = '7.1.0';
 export const DAILY_GOAL = 10;      // exercícios por dia (ajustável em Settings)
 export const BACKLOG_CAP_DAYS = 3;  // o acumulado para em 3 dias de meta, para não virar uma montanha
 export const STATE_VERSION = 6;

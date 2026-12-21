@@ -272,6 +272,7 @@ function drawSlide(scrollToActive = false) {
     return `<li class="qitem ${isDone ? 'done' : ''} ${isActive ? 'active' : ''}" id="q-${item.id}">
       <p class="qmeta"><span class="qn">${isDone ? ICON.check : i + 1}</span>${item.kind === 'class' ? 'Class question' : 'Warm-up'}</p>
       <p class="q-en">${esc(item.question)}</p>
+      ${item.pt ? `<p class="pt-ref small"><span class="pt-tag">PT</span>${esc(item.pt)}</p>` : ''}
       ${isActive && !isDone ? listen(item.question, true) : ''}
       ${body}</li>`;
   }).join('');
@@ -283,8 +284,14 @@ function drawSlide(scrollToActive = false) {
     <details class="card understand" ${c === 0 ? 'open' : ''}>
       <summary>Understand the slide</summary>
       <p class="en-text">${esc(slide.summary)}</p>${listen(slide.summary)}
-      <ul class="xlist">${slide.expressions.map(x => `<li><span class="x-en">${esc(x.en)}</span><span class="x-m">${esc(x.meaning)}</span></li>`).join('')}</ul>
+      ${slide.summary_pt ? `<p class="pt-ref"><span class="pt-tag">PT</span>${esc(slide.summary_pt)}</p>` : ''}
+      <ul class="xlist">${slide.expressions.map(x => `<li><span class="x-en">${esc(x.en)}</span><span class="x-m">${esc(x.meaning)}</span>${x.pt ? `<span class="x-pt"><span class="pt-tag">PT</span>${esc(x.pt)}</span>` : ''}${x.example ? `<span class="x-ex">“${esc(x.example)}”</span>` : ''}</li>`).join('')}</ul>
     </details>
+    ${slide.text ? `<details class="card reading" ${c === 0 ? 'open' : ''}>
+      <summary>Read the text${slide.text_title ? `: ${esc(slide.text_title)}` : ''}</summary>
+      ${slide.text.map(t => `<p class="en-text">${hi(t, slide.text_hl || [])}</p>`).join('')}
+      ${listen(slide.text.join(' '))}
+    </details>` : ''}
 
     <div class="list-head">
       <h2 class="section-title">Your answers · ${c}/${slide.items.length}</h2>

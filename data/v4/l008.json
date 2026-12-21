@@ -1,0 +1,2116 @@
+{
+ "id": "l008",
+ "number": 8,
+ "date": "2026-12-21",
+ "format": 4,
+ "title": "Immigration: Opportunity or Threat?",
+ "subtitle": "Society, culture, identity · Reading: The Things We Leave Behind",
+ "level": "B2–C1 Speaking & Reading",
+ "source": "Immigration_Sonja.pdf",
+ "exercises": {
+  "1": {
+   "1": "Let's get into it"
+  },
+  "2": {
+   "1": "Your Challenge"
+  },
+  "3": {
+   "1": "Complete the sentences (word bank)",
+   "2": "Bonus challenge"
+  },
+  "5": {
+   "1": "A. Match each expression with its definition",
+   "2": "B. Reading comprehension",
+   "3": "Think deeper"
+  },
+  "6": {
+   "1": "Part 1 – Complete the sentences",
+   "2": "Bonus challenge – Go beyond the sentence"
+  },
+  "7": {
+   "1": "Part 1 – Put yourself in their shoes",
+   "2": "Part 2 – Take a position",
+   "3": "Part 3 – The unexpected challenge"
+  }
+ },
+ "slides": [
+  {
+   "id": "s1",
+   "n": 1,
+   "title": "Immigration: Opportunity or Threat?",
+   "question": "Warm-up discussion · Society, culture, identity",
+   "summary": "Let's get into it: what comes to mind when you hear the word immigration? Do immigrants create difficulties, or are they unfairly blamed? Should countries welcome more immigrants or limit immigration? Should immigrants fully adapt or keep their identity? The big question: would you encourage immigration or aim for a self-sufficient society?",
+   "summary_pt": "Aquecimento: o que vem à mente com a palavra imigração? Imigrantes criam dificuldades ou são culpados injustamente? Os países devem receber mais imigrantes ou limitar a imigração? Imigrantes devem se adaptar totalmente ou manter sua identidade? A grande pergunta: se você governasse um país, incentivaria a imigração ou buscaria uma sociedade autossuficiente? Por quê?",
+   "expressions": [
+    {
+     "en": "come to mind",
+     "meaning": "appear in your thoughts quickly.",
+     "pt": "vir à mente",
+     "example": "The first word that comes to mind is opportunity."
+    },
+    {
+     "en": "be blamed for",
+     "meaning": "be held responsible for something bad.",
+     "pt": "ser culpado por",
+     "example": "Immigrants are sometimes blamed for problems they didn't create."
+    },
+    {
+     "en": "prioritize",
+     "meaning": "treat something as more important than other things.",
+     "pt": "priorizar",
+     "example": "The government should prioritize education and health."
+    },
+    {
+     "en": "adapt to",
+     "meaning": "change in order to fit a new situation.",
+     "pt": "adaptar-se a",
+     "example": "It took me months to adapt to the new culture."
+    },
+    {
+     "en": "self-sufficient",
+     "meaning": "able to provide what you need without help.",
+     "pt": "autossuficiente",
+     "example": "No country is completely self-sufficient."
+    }
+   ],
+   "items": [
+    {
+     "id": "s1a",
+     "kind": "class",
+     "ex": 1,
+     "question": "First impressions: What comes to mind when you hear the word immigration? Do you see it as an opportunity or a problem?",
+     "pt": "Primeiras impressões: o que vem à mente quando você ouve a palavra imigração? Você vê como oportunidade ou problema?",
+     "blocks": [
+      "The first thing that comes to mind",
+      "is people looking for a better life,",
+      "so I mostly see it",
+      "as an opportunity."
+     ],
+     "explain": "comes to mind = third person, with -s.",
+     "hl": [
+      "comes to mind"
+     ],
+     "gloss": [
+      {
+       "en": "come to mind",
+       "pt": "vir à mente"
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Society: Do you think immigrants create difficulties for local communities, or are they sometimes unfairly blamed for existing problems?",
+     "pt": "Sociedade: você acha que imigrantes criam dificuldades para as comunidades locais, ou às vezes são culpados injustamente por problemas que já existiam?",
+     "blocks": [
+      "There can be challenges,",
+      "but immigrants are often blamed for problems",
+      "that existed long before they arrived."
+     ],
+     "explain": "be blamed FOR something (passive).",
+     "hl": [
+      "blamed for"
+     ],
+     "gloss": [
+      {
+       "en": "be blamed for",
+       "pt": "ser culpado por"
+      }
+     ]
+    },
+    {
+     "id": "s1c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Government & policies: Should countries welcome more immigrants, or should they prioritize their own citizens and limit immigration?",
+     "pt": "Governo e políticas: os países devem receber mais imigrantes ou priorizar os próprios cidadãos e limitar a imigração?",
+     "blocks": [
+      "I think a country can",
+      "prioritize its citizens",
+      "and still welcome immigrants",
+      "with clear and fair rules."
+     ],
+     "explain": "prioritize + noun (no preposition).",
+     "hl": [
+      "prioritize"
+     ],
+     "gloss": [
+      {
+       "en": "prioritize",
+       "pt": "priorizar"
+      }
+     ]
+    },
+    {
+     "id": "s1d",
+     "kind": "class",
+     "ex": 1,
+     "question": "Identity & independence: Should immigrants fully adapt to their new country's culture, or should they maintain their own identity and lifestyle?",
+     "pt": "Identidade e independência: imigrantes devem se adaptar totalmente à cultura do novo país ou manter sua própria identidade e estilo de vida?",
+     "blocks": [
+      "They should adapt to",
+      "the basic rules of the new country",
+      "without losing",
+      "their own identity."
+     ],
+     "explain": "adapt TO; without + -ING.",
+     "hl": [
+      "adapt to"
+     ],
+     "gloss": [
+      {
+       "en": "adapt to",
+       "pt": "adaptar-se a"
+      }
+     ]
+    },
+    {
+     "id": "s1e",
+     "kind": "class",
+     "ex": 1,
+     "question": "The big question: If you were running a country, would you encourage immigration or aim for a more independent and self-sufficient society? Why?",
+     "pt": "A grande pergunta: se você governasse um país, incentivaria a imigração ou buscaria uma sociedade mais independente e autossuficiente? Por quê?",
+     "blocks": [
+      "If I were running a country,",
+      "I would encourage immigration in areas",
+      "where we lack workers,",
+      "because no country is fully self-sufficient."
+     ],
+     "explain": "Second conditional: If I were…, I would…",
+     "hl": [
+      "If I were running",
+      "self-sufficient"
+     ],
+     "gloss": [
+      {
+       "en": "If I were…, I would…",
+       "pt": "se eu fosse/estivesse…, eu iria… (hipótese)"
+      },
+      {
+       "en": "self-sufficient",
+       "pt": "autossuficiente"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "n": 2,
+   "title": "Life Behind the Move",
+   "question": "Vocabulary in context · 8 expressions, 8 real-life situations",
+   "summary": "Eight expressions about starting a new life: living on top of each other, being on your own, born and raised, throwing open your arms, being a target, scared to death, genuinely, and working something out. Your challenge: guess the meanings from context before looking them up.",
+   "summary_pt": "Oito expressões sobre começar uma vida nova em outro país, cada uma numa situação real. O desafio dela: adivinhar o significado pelo contexto antes de consultar, separar as que falam de emoções das que falam de situações de moradia e dizer com quais você se identifica.",
+   "expressions": [
+    {
+     "en": "be on top of each other",
+     "meaning": "live or work in a very small, crowded space.",
+     "pt": "viver apertados, um em cima do outro",
+     "example": "There are five of us in this small apartment. We're practically on top of each other."
+    },
+    {
+     "en": "be on your own",
+     "meaning": "be alone, without help or company.",
+     "pt": "estar sozinho, por conta própria",
+     "example": "When I first moved here, I was on my own."
+    },
+    {
+     "en": "be born and raised",
+     "meaning": "be born and grow up in the same place.",
+     "pt": "nascido e criado",
+     "example": "She was born and raised in this city."
+    },
+    {
+     "en": "throw open your arms",
+     "meaning": "welcome someone warmly and with enthusiasm.",
+     "pt": "receber de braços abertos",
+     "example": "The community threw open its arms to the new families."
+    },
+    {
+     "en": "be a target",
+     "meaning": "be the person or group that is attacked or criticized.",
+     "pt": "ser alvo (de críticas, ataques)",
+     "example": "After the debate, immigrants became a target of public criticism."
+    },
+    {
+     "en": "scared to death",
+     "meaning": "extremely frightened or worried.",
+     "pt": "morrendo de medo",
+     "example": "He was scared to death about starting a new life."
+    },
+    {
+     "en": "genuinely",
+     "meaning": "really and sincerely, not pretending.",
+     "pt": "genuinamente, de verdade",
+     "example": "She genuinely wanted to help her friend."
+    },
+    {
+     "en": "work something out",
+     "meaning": "find a solution to a problem or a disagreement.",
+     "pt": "resolver, chegar a um acordo",
+     "example": "They disagreed, but they tried to work something out."
+    }
+   ],
+   "items": [
+    {
+     "id": "s2a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Can you guess the meaning of each bold expression from its context?",
+     "pt": "Você consegue adivinhar o significado de cada expressão em negrito pelo contexto?",
+     "blocks": [
+      "Yes: on top of each other",
+      "means living in a crowded space,",
+      "with very little privacy."
+     ],
+     "explain": "Guessing from context is a key B2–C1 skill.",
+     "hl": [
+      "on top of each other"
+     ],
+     "gloss": [
+      {
+       "en": "be on top of each other",
+       "pt": "viver apertados, um em cima do outro"
+      }
+     ]
+    },
+    {
+     "id": "s2b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Which expressions describe emotions, and which describe living situations?",
+     "pt": "Quais expressões descrevem emoções e quais descrevem situações de moradia/vida?",
+     "blocks": [
+      "Scared to death describes an emotion,",
+      "while being on your own",
+      "describes a living situation."
+     ],
+     "explain": "while = contrast between two ideas.",
+     "hl": [
+      "Scared to death",
+      "on your own"
+     ],
+     "gloss": [
+      {
+       "en": "scared to death",
+       "pt": "morrendo de medo"
+      },
+      {
+       "en": "be on your own",
+       "pt": "estar sozinho, por conta própria"
+      }
+     ]
+    },
+    {
+     "id": "s2c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Which situations can you relate to?",
+     "pt": "Com quais situações você se identifica?",
+     "blocks": [
+      "I can relate to being scared to death",
+      "before starting",
+      "something completely new."
+     ],
+     "explain": "relate TO + -ING.",
+     "hl": [
+      "relate to",
+      "scared to death"
+     ],
+     "gloss": [
+      {
+       "en": "relate to",
+       "pt": "identificar-se com"
+      },
+      {
+       "en": "scared to death",
+       "pt": "morrendo de medo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "n": 3,
+   "title": "Put It Into Practice!",
+   "question": "Vocabulary practice · Choose the right expression",
+   "summary": "Use the word bank to complete eight sentences about moving to a new country. Change the form if necessary (was, were, threw). Bonus challenge: choose two expressions and create your own sentences about immigration or starting a new life abroad.",
+   "summary_pt": "Complete as oito frases com as expressões do banco de palavras (ajuste a forma quando precisar: was, were, threw). Desafio bônus: escolha duas expressões e crie suas próprias frases sobre imigração ou começar a vida no exterior.",
+   "expressions": [
+    {
+     "en": "be on top of each other",
+     "meaning": "live or work in a very small, crowded space.",
+     "pt": "viver apertados, um em cima do outro"
+    },
+    {
+     "en": "be on your own",
+     "meaning": "be alone, without help or company.",
+     "pt": "estar sozinho, por conta própria"
+    },
+    {
+     "en": "be born and raised",
+     "meaning": "be born and grow up in the same place.",
+     "pt": "nascido e criado"
+    },
+    {
+     "en": "throw open your arms",
+     "meaning": "welcome someone warmly and with enthusiasm.",
+     "pt": "receber de braços abertos"
+    },
+    {
+     "en": "be a target",
+     "meaning": "be the person or group that is attacked or criticized.",
+     "pt": "ser alvo (de críticas, ataques)"
+    },
+    {
+     "en": "scared to death",
+     "meaning": "extremely frightened or worried.",
+     "pt": "morrendo de medo"
+    },
+    {
+     "en": "genuinely",
+     "meaning": "really and sincerely, not pretending.",
+     "pt": "genuinamente, de verdade"
+    },
+    {
+     "en": "work something out",
+     "meaning": "find a solution to a problem or a disagreement.",
+     "pt": "resolver, chegar a um acordo"
+    }
+   ],
+   "items": [
+    {
+     "id": "s3a",
+     "kind": "class",
+     "ex": 2,
+     "question": "Bonus challenge: Choose two expressions and create your own sentences about immigration or starting a new life abroad.",
+     "pt": "Desafio bônus: escolha duas expressões e crie suas próprias frases sobre imigração ou começar uma vida nova no exterior.",
+     "blocks": [
+      "When my cousin moved to Canada,",
+      "he was on his own at first,",
+      "but his neighbours threw open their arms."
+     ],
+     "explain": "Past simple: threw (throw, threw, thrown).",
+     "hl": [
+      "on his own",
+      "threw open their arms"
+     ],
+     "gloss": [
+      {
+       "en": "be on your own",
+       "pt": "estar sozinho, por conta própria"
+      },
+      {
+       "en": "throw open your arms",
+       "pt": "receber de braços abertos"
+      }
+     ]
+    },
+    {
+     "id": "s3b",
+     "kind": "warm-up",
+     "question": "Describe your first day in a new job.",
+     "pt": "Descreva seu primeiro dia num emprego novo.",
+     "blocks": [
+      "On my first day,",
+      "I was scared to death,",
+      "but my colleagues were genuinely kind."
+     ],
+     "explain": "genuinely + adjective: genuinely kind.",
+     "hl": [
+      "scared to death",
+      "genuinely"
+     ],
+     "gloss": [
+      {
+       "en": "scared to death",
+       "pt": "morrendo de medo"
+      },
+      {
+       "en": "genuinely",
+       "pt": "genuinamente, de verdade"
+      }
+     ]
+    },
+    {
+     "id": "s3c",
+     "kind": "warm-up",
+     "question": "Talk about solving a family disagreement.",
+     "pt": "Fale sobre resolver uma discordância em família.",
+     "blocks": [
+      "We had different opinions,",
+      "but we sat down",
+      "and worked something out."
+     ],
+     "explain": "work something OUT = find a solution.",
+     "hl": [
+      "worked something out"
+     ],
+     "gloss": [
+      {
+       "en": "work something out",
+       "pt": "resolver, chegar a um acordo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "n": 4,
+   "title": "The Things We Leave Behind",
+   "question": "Reading · A story about home, family and belonging",
+   "summary": "Leila, her mother and her daughter move to London at short notice. Money is tight, so they buy things in installments. Her mother feels like a stranger and tries to create familiarity. Leila wants a better future for her daughter, but she also wants to see her mother grow old surrounded by familiar faces.",
+   "summary_pt": "Leila se muda para Londres às pressas com a mãe (e a filha). O dinheiro é curto e compram tudo parcelado. A mãe se sente uma estranha e tenta criar familiaridade com fotos e rotinas antigas. Leila quer um futuro melhor para a filha, mas também quer ver a mãe envelhecer cercada de rostos conhecidos. Migrar é negociar entre o futuro e o passado.",
+   "text_title": "The Things We Leave Behind",
+   "text": [
+    "When Leila and her mother relocated to London at short notice, they had little time to prepare for the emotional and practical consequences of leaving their home behind. What seemed like a temporary solution gradually became a permanent change, forcing them to reconsider almost every aspect of their lives.",
+    "Their financial situation was far from comfortable. According to Leila's rough calculations, their savings would barely cover the rent and essential expenses. Even basic household items had to be purchased in installments, leaving them with little financial flexibility.",
+    "While Leila concentrated on building a stable future, her mother struggled with a different challenge: feeling like a stranger in a place where nobody knew her history. She tried to create a sense of familiarity by decorating their apartment with family photographs and maintaining old routines.",
+    "One afternoon, while Leila was preparing for an important meeting, her mother suddenly barged in without knocking. \"Have you seen my blue scarf?\" she asked. \"Not yet, Mum. I'm getting ready. I'll help you in a minute.\"",
+    "After taking a moment to freshen up, Leila returned to find her mother studying an old photograph. \"Do you ever wonder whether we made the right decision?\" her mother asked quietly.",
+    "Leila thought about her daughter, who had been full of questions since their arrival. Would they ever see their old neighbours again? How long would it take before this unfamiliar place started to feel like home?",
+    "Leila wanted to give her daughter better opportunities, but she was beginning to realise that her mother was growing older, increasingly distant from the people and places that had shaped her identity. More than anything, she wanted to see her mother grow old surrounded by familiar faces and a sense of belonging.",
+    "Perhaps migration was not simply about exchanging one country for another. Perhaps it was about negotiating between the future people hoped to build and the past they were not ready to leave behind."
+   ],
+   "text_hl": [
+    "short notice",
+    "rough calculations",
+    "in installments",
+    "familiarity",
+    "barged in",
+    "freshen up",
+    "full of questions",
+    "see her mother grow old"
+   ],
+   "expressions": [
+    {
+     "en": "short notice",
+     "meaning": "with very little time to prepare.",
+     "pt": "em cima da hora, de última hora",
+     "example": "When Leila and her mother relocated to London at short notice, they had little time to prepare."
+    },
+    {
+     "en": "rough calculations",
+     "meaning": "approximate estimates or figures.",
+     "pt": "cálculos aproximados, por alto",
+     "example": "According to Leila's rough calculations, their savings would barely cover the rent."
+    },
+    {
+     "en": "in installments",
+     "meaning": "through several smaller payments.",
+     "pt": "em parcelas, parcelado",
+     "example": "Even basic household items had to be purchased in installments."
+    },
+    {
+     "en": "familiarity",
+     "meaning": "the comfortable feeling of knowing something well.",
+     "pt": "familiaridade",
+     "example": "She tried to create a sense of familiarity by decorating the apartment with family photographs."
+    },
+    {
+     "en": "barge in",
+     "meaning": "enter a room or interrupt suddenly and rudely.",
+     "pt": "entrar de repente, irromper",
+     "example": "Her mother suddenly barged in without knocking."
+    },
+    {
+     "en": "freshen up",
+     "meaning": "wash or change clothes to feel refreshed.",
+     "pt": "se arrumar, dar uma refrescada",
+     "example": "After taking a moment to freshen up, Leila returned."
+    },
+    {
+     "en": "be full of questions",
+     "meaning": "be very curious and ask many questions.",
+     "pt": "estar cheio de perguntas",
+     "example": "Her daughter had been full of questions since their arrival."
+    },
+    {
+     "en": "see someone grow old",
+     "meaning": "watch someone getting older over time.",
+     "pt": "ver alguém envelhecer",
+     "example": "More than anything, she wanted to see her mother grow old surrounded by familiar faces."
+    }
+   ],
+   "items": [
+    {
+     "id": "s4a",
+     "kind": "warm-up",
+     "question": "Why did they have little time to prepare?",
+     "pt": "Por que elas tiveram pouco tempo para se preparar?",
+     "blocks": [
+      "They relocated to London",
+      "at short notice,",
+      "so they couldn't prepare properly."
+     ],
+     "explain": "AT short notice.",
+     "hl": [
+      "at short notice"
+     ],
+     "gloss": [
+      {
+       "en": "at short notice",
+       "pt": "em cima da hora, de última hora"
+      }
+     ]
+    },
+    {
+     "id": "s4b",
+     "kind": "warm-up",
+     "question": "How did they pay for basic household items?",
+     "pt": "Como elas pagaram os itens básicos da casa?",
+     "blocks": [
+      "They had to buy",
+      "basic household items",
+      "in installments."
+     ],
+     "explain": "IN installments (British spelling: instalments).",
+     "hl": [
+      "in installments"
+     ],
+     "gloss": [
+      {
+       "en": "in installments",
+       "pt": "em parcelas, parcelado"
+      }
+     ]
+    },
+    {
+     "id": "s4c",
+     "kind": "warm-up",
+     "question": "What did her mother do while Leila was getting ready?",
+     "pt": "O que a mãe fez enquanto Leila se arrumava?",
+     "blocks": [
+      "Her mother suddenly barged in",
+      "without knocking",
+      "and asked about her scarf."
+     ],
+     "explain": "barge in → barged in (past).",
+     "hl": [
+      "barged in"
+     ],
+     "gloss": [
+      {
+       "en": "barge in",
+       "pt": "entrar de repente, irromper"
+      }
+     ]
+    },
+    {
+     "id": "s4d",
+     "kind": "warm-up",
+     "question": "What did Leila want more than anything?",
+     "pt": "O que Leila queria mais do que tudo?",
+     "blocks": [
+      "More than anything,",
+      "she wanted to see her mother grow old",
+      "surrounded by familiar faces."
+     ],
+     "explain": "see + person + base verb: see her grow old.",
+     "hl": [
+      "see her mother grow old"
+     ],
+     "gloss": [
+      {
+       "en": "see someone grow old",
+       "pt": "ver alguém envelhecer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "n": 5,
+   "title": "Vocabulary in Context",
+   "question": "Match & understand · Read, think, discuss",
+   "summary": "Part A: match each expression from the story with its definition. Part B: answer four comprehension questions about Leila's move, money, her mother's struggle and her priorities. Think deeper: can you keep your identity abroad, and are better opportunities always worth leaving family behind?",
+   "summary_pt": "Parte A: associe cada expressão do texto à sua definição. Parte B: responda quatro perguntas de compreensão (a mudança, o dinheiro, a dificuldade da mãe, as prioridades de Leila). Para pensar: dá para construir uma vida em outro país sem perder parte da identidade? Melhores oportunidades sempre compensam deixar a família para trás?",
+   "expressions": [
+    {
+     "en": "Short notice",
+     "meaning": "with very little time to prepare.",
+     "pt": "em cima da hora, de última hora"
+    },
+    {
+     "en": "Rough calculations",
+     "meaning": "approximate estimates or figures.",
+     "pt": "cálculos aproximados, por alto"
+    },
+    {
+     "en": "In installments",
+     "meaning": "through several smaller payments.",
+     "pt": "em parcelas, parcelado"
+    },
+    {
+     "en": "Barge in",
+     "meaning": "to enter a room or interrupt suddenly.",
+     "pt": "entrar de repente, irromper"
+    },
+    {
+     "en": "Freshen up",
+     "meaning": "to wash or change clothes to feel refreshed.",
+     "pt": "se arrumar, dar uma refrescada"
+    },
+    {
+     "en": "Be full of questions",
+     "meaning": "to be very curious and ask many questions.",
+     "pt": "estar cheio de perguntas"
+    },
+    {
+     "en": "See someone grow old",
+     "meaning": "to witness someone getting older over time.",
+     "pt": "ver alguém envelhecer"
+    }
+   ],
+   "items": [
+    {
+     "id": "s5a",
+     "kind": "class",
+     "ex": 2,
+     "question": "Why did Leila and her mother relocate to London at short notice?",
+     "pt": "Por que Leila e a mãe se mudaram para Londres às pressas?",
+     "blocks": [
+      "The story doesn't give the exact reason;",
+      "it only says they moved at short notice",
+      "with little time to prepare."
+     ],
+     "explain": "If the text doesn't say, say so: \"The story doesn't say…\"",
+     "hl": [
+      "at short notice"
+     ],
+     "gloss": [
+      {
+       "en": "at short notice",
+       "pt": "em cima da hora, de última hora"
+      }
+     ]
+    },
+    {
+     "id": "s5b",
+     "kind": "class",
+     "ex": 2,
+     "question": "What financial difficulties did they face after moving?",
+     "pt": "Que dificuldades financeiras elas enfrentaram depois da mudança?",
+     "blocks": [
+      "Their savings barely covered the rent,",
+      "and they had to buy basic items",
+      "in installments."
+     ],
+     "explain": "barely = almost not.",
+     "hl": [
+      "barely",
+      "in installments"
+     ],
+     "gloss": [
+      {
+       "en": "barely",
+       "pt": "mal, por pouco"
+      },
+      {
+       "en": "in installments",
+       "pt": "em parcelas, parcelado"
+      }
+     ]
+    },
+    {
+     "id": "s5c",
+     "kind": "class",
+     "ex": 2,
+     "question": "Why did Leila's mother struggle to feel at home in London?",
+     "pt": "Por que a mãe de Leila teve dificuldade de se sentir em casa em Londres?",
+     "blocks": [
+      "She felt like a stranger",
+      "in a place where",
+      "nobody knew her history."
+     ],
+     "explain": "feel like + noun: feel like a stranger.",
+     "hl": [
+      "felt like a stranger"
+     ],
+     "gloss": [
+      {
+       "en": "feel like a stranger",
+       "pt": "sentir-se um estranho"
+      }
+     ]
+    },
+    {
+     "id": "s5d",
+     "kind": "class",
+     "ex": 2,
+     "question": "What made Leila reconsider her priorities?",
+     "pt": "O que fez Leila repensar suas prioridades?",
+     "blocks": [
+      "She realised that her mother",
+      "was growing older",
+      "and was far from the people she loved."
+     ],
+     "explain": "realise (UK) = realize (US).",
+     "hl": [
+      "growing older"
+     ],
+     "gloss": [
+      {
+       "en": "grow older",
+       "pt": "envelhecer"
+      }
+     ]
+    },
+    {
+     "id": "s5e",
+     "kind": "class",
+     "ex": 3,
+     "question": "Think deeper: Can someone build a new life in another country without losing part of their identity?",
+     "pt": "Para pensar: é possível construir uma vida nova em outro país sem perder parte da identidade?",
+     "blocks": [
+      "Yes, I think you can keep",
+      "your identity",
+      "if you stay connected to your roots."
+     ],
+     "explain": "stay connected TO something.",
+     "hl": [
+      "stay connected to your roots"
+     ],
+     "gloss": [
+      {
+       "en": "stay connected to your roots",
+       "pt": "manter contato com suas raízes"
+      }
+     ]
+    },
+    {
+     "id": "s5f",
+     "kind": "class",
+     "ex": 3,
+     "question": "Is having better opportunities always worth leaving family and familiar surroundings behind?",
+     "pt": "Ter melhores oportunidades sempre vale a pena a ponto de deixar a família e o que é familiar para trás?",
+     "blocks": [
+      "Not always:",
+      "it depends on the opportunity",
+      "and on what you leave behind."
+     ],
+     "explain": "be worth + -ING: worth leaving.",
+     "hl": [
+      "leave behind"
+     ],
+     "gloss": [
+      {
+       "en": "leave something behind",
+       "pt": "deixar algo para trás"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "n": 6,
+   "title": "Put the Expressions to Work!",
+   "question": "B2–C1 vocabulary practice",
+   "summary": "Part 1: complete seven sentences with the expressions from the story. Change the form if necessary (barged in). Bonus challenge: write an 80–100-word paragraph about a challenging or unexpected experience of moving to another country, using two or three expressions and a personal reflection.",
+   "summary_pt": "Parte 1: complete as sete frases com as expressões do texto (mude a forma se precisar, como barged in). Desafio bônus: escreva um parágrafo de 80 a 100 palavras sobre uma experiência difícil ou inesperada de mudar de país, com 2 ou 3 expressões e uma reflexão pessoal.",
+   "expressions": [
+    {
+     "en": "short notice",
+     "meaning": "with very little time to prepare.",
+     "pt": "em cima da hora, de última hora"
+    },
+    {
+     "en": "rough calculations",
+     "meaning": "approximate estimates or figures.",
+     "pt": "cálculos aproximados, por alto"
+    },
+    {
+     "en": "in installments",
+     "meaning": "through several smaller payments.",
+     "pt": "em parcelas, parcelado"
+    },
+    {
+     "en": "barge in",
+     "meaning": "enter a room or interrupt suddenly and rudely.",
+     "pt": "entrar de repente, irromper"
+    },
+    {
+     "en": "freshen up",
+     "meaning": "wash or change clothes to feel refreshed.",
+     "pt": "se arrumar, dar uma refrescada"
+    },
+    {
+     "en": "be full of questions",
+     "meaning": "be very curious and ask many questions.",
+     "pt": "estar cheio de perguntas"
+    },
+    {
+     "en": "see someone grow old",
+     "meaning": "watch someone getting older over time.",
+     "pt": "ver alguém envelhecer"
+    }
+   ],
+   "items": [
+    {
+     "id": "s6a",
+     "kind": "warm-up",
+     "question": "Talk about an unexpected trip.",
+     "pt": "Fale sobre uma viagem inesperada.",
+     "blocks": [
+      "Last year I had to travel",
+      "at short notice",
+      "for an important meeting."
+     ],
+     "explain": "AT short notice.",
+     "hl": [
+      "at short notice"
+     ],
+     "gloss": [
+      {
+       "en": "at short notice",
+       "pt": "em cima da hora, de última hora"
+      }
+     ]
+    },
+    {
+     "id": "s6b",
+     "kind": "warm-up",
+     "question": "Talk about a big purchase.",
+     "pt": "Fale sobre uma compra grande.",
+     "blocks": [
+      "We bought our new car",
+      "in installments",
+      "to avoid paying everything at once."
+     ],
+     "explain": "at once = all at the same time.",
+     "hl": [
+      "in installments"
+     ],
+     "gloss": [
+      {
+       "en": "in installments",
+       "pt": "em parcelas, parcelado"
+      }
+     ]
+    },
+    {
+     "id": "s6c",
+     "kind": "warm-up",
+     "question": "Talk about getting ready to go out.",
+     "pt": "Fale sobre se arrumar para sair.",
+     "blocks": [
+      "I need a few minutes",
+      "to freshen up",
+      "before we go out tonight."
+     ],
+     "explain": "freshen up = quick wash or change of clothes.",
+     "hl": [
+      "freshen up"
+     ],
+     "gloss": [
+      {
+       "en": "freshen up",
+       "pt": "se arrumar, dar uma refrescada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "n": 7,
+   "title": "Would You Make the Move?",
+   "question": "B2–C1 speaking challenge",
+   "summary": "Put yourself in their shoes: would you leave your country for a better opportunity? Take a position on three statements, then handle an unexpected challenge: your family disagrees with your move. Vocabulary challenge: use at least three expressions from today's lesson, two from the first half and one from the second.",
+   "summary_pt": "Coloque-se no lugar deles: você deixaria seu país por uma oportunidade melhor? Escolha uma posição entre três afirmações e defenda. Depois, um desafio inesperado: sua família discorda da mudança. Desafio de vocabulário: use pelo menos três expressões da aula (duas da primeira metade, lâminas 1–3, e uma da segunda, lâminas 4–6).",
+   "expressions": [
+    {
+     "en": "leave someone behind",
+     "meaning": "move away and not take someone with you.",
+     "pt": "deixar alguém para trás",
+     "example": "It was hard to leave my friends behind."
+    },
+    {
+     "en": "sense of belonging",
+     "meaning": "the feeling that you are part of a place or group.",
+     "pt": "sentimento de pertencimento",
+     "example": "Joining a local club gave him a sense of belonging."
+    },
+    {
+     "en": "start from scratch",
+     "meaning": "start again from the very beginning.",
+     "pt": "começar do zero",
+     "example": "After the move, they had to start from scratch."
+    },
+    {
+     "en": "strike a balance",
+     "meaning": "find the right middle point between two things.",
+     "pt": "encontrar um equilíbrio",
+     "example": "It's important to strike a balance between work and family."
+    },
+    {
+     "en": "acknowledge someone's concerns",
+     "meaning": "accept that someone's worries are real and valid.",
+     "pt": "reconhecer as preocupações de alguém",
+     "example": "I acknowledge your concerns, but I've made my decision."
+    },
+    {
+     "en": "go both ways",
+     "meaning": "be the responsibility of both sides.",
+     "pt": "ser via de mão dupla",
+     "example": "Respect has to go both ways."
+    }
+   ],
+   "items": [
+    {
+     "id": "s7a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Would you leave your home country for a better career or educational opportunity? What would make the decision difficult?",
+     "pt": "Você deixaria seu país por uma oportunidade melhor de carreira ou estudo? O que tornaria a decisão difícil?",
+     "blocks": [
+      "I would consider it,",
+      "but leaving people I love behind",
+      "would make the decision",
+      "really difficult."
+     ],
+     "explain": "Gerund as subject: leaving… would make…",
+     "hl": [
+      "leaving people I love behind"
+     ],
+     "gloss": [
+      {
+       "en": "leave someone behind",
+       "pt": "deixar alguém para trás"
+      }
+     ]
+    },
+    {
+     "id": "s7b",
+     "kind": "class",
+     "ex": 1,
+     "question": "How might living in a completely different culture affect your identity and sense of belonging?",
+     "pt": "Como viver numa cultura completamente diferente poderia afetar sua identidade e seu sentimento de pertencimento?",
+     "blocks": [
+      "At first you might lose",
+      "your sense of belonging,",
+      "but over time you build",
+      "a new identity."
+     ],
+     "explain": "might = possibility.",
+     "hl": [
+      "sense of belonging"
+     ],
+     "gloss": [
+      {
+       "en": "sense of belonging",
+       "pt": "sentimento de pertencimento"
+      }
+     ]
+    },
+    {
+     "id": "s7c",
+     "kind": "class",
+     "ex": 1,
+     "question": "What would be harder for you: adapting to a new society or being separated from your family and friends?",
+     "pt": "O que seria mais difícil para você: adaptar-se a uma nova sociedade ou ficar longe da família e dos amigos?",
+     "blocks": [
+      "Being separated from the people I love",
+      "would be much harder for me",
+      "than adapting to a new society."
+     ],
+     "explain": "harder THAN + -ING.",
+     "hl": [
+      "Being separated from"
+     ],
+     "gloss": [
+      {
+       "en": "be separated from",
+       "pt": "ficar longe de, separado de"
+      }
+     ]
+    },
+    {
+     "id": "s7d",
+     "kind": "class",
+     "ex": 1,
+     "question": "Do you think immigrants should adapt to their new country's culture, or should local communities also make an effort to welcome them?",
+     "pt": "Você acha que imigrantes devem se adaptar à cultura do novo país, ou as comunidades locais também devem se esforçar para recebê-los?",
+     "blocks": [
+      "It should go both ways:",
+      "immigrants adapt,",
+      "and local communities",
+      "throw open their arms."
+     ],
+     "explain": "make an effort TO do something.",
+     "hl": [
+      "go both ways",
+      "throw open their arms"
+     ],
+     "gloss": [
+      {
+       "en": "go both ways",
+       "pt": "ser via de mão dupla"
+      },
+      {
+       "en": "throw open your arms",
+       "pt": "receber de braços abertos"
+      }
+     ]
+    },
+    {
+     "id": "s7e",
+     "kind": "class",
+     "ex": 1,
+     "question": "If you had to start your life from scratch, what would you miss most about your home country?",
+     "pt": "Se você tivesse que começar a vida do zero, do que mais sentiria falta do seu país?",
+     "blocks": [
+      "If I had to start from scratch,",
+      "I would miss the food,",
+      "the language",
+      "and my old friends."
+     ],
+     "explain": "miss + noun = feel sad without it.",
+     "hl": [
+      "start from scratch"
+     ],
+     "gloss": [
+      {
+       "en": "start from scratch",
+       "pt": "começar do zero"
+      }
+     ]
+    },
+    {
+     "id": "s7f",
+     "kind": "class",
+     "ex": 2,
+     "question": "Take a position: A) A better future is worth almost any sacrifice. B) Family, identity and belonging matter more than financial opportunities. C) A successful migration experience requires a balance between the past and the future.",
+     "pt": "Escolha uma posição: A) Um futuro melhor vale quase qualquer sacrifício. B) Família, identidade e pertencimento importam mais que oportunidades financeiras. C) Uma migração bem-sucedida exige equilíbrio entre o passado e o futuro.",
+     "blocks": [
+      "I agree with C:",
+      "you need to strike a balance",
+      "between the life you leave behind",
+      "and the future you want."
+     ],
+     "explain": "Then respond to a different viewpoint: \"I understand option A, but…\"",
+     "hl": [
+      "strike a balance"
+     ],
+     "gloss": [
+      {
+       "en": "strike a balance",
+       "pt": "encontrar um equilíbrio"
+      }
+     ]
+    },
+    {
+     "id": "s7g",
+     "kind": "class",
+     "ex": 3,
+     "question": "The unexpected challenge: Your family disagrees with your decision to move abroad. How would you handle the situation?",
+     "pt": "O desafio inesperado: sua família discorda da sua decisão de morar no exterior. Como você lidaria com a situação?",
+     "blocks": [
+      "I would acknowledge their concerns",
+      "and suggest a trial period",
+      "of one year",
+      "before making a final decision."
+     ],
+     "explain": "Explain, acknowledge, suggest a solution.",
+     "hl": [
+      "acknowledge their concerns"
+     ],
+     "gloss": [
+      {
+       "en": "acknowledge someone's concerns",
+       "pt": "reconhecer as preocupações de alguém"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "a1",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "come to mind",
+   "hl": [
+    "comes to mind"
+   ],
+   "explain": "come to MIND.",
+   "tip": "",
+   "prompt": "What comes to ___ when you think of London?",
+   "options": [
+    "mind",
+    "head",
+    "brain",
+    "thought"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "be blamed for",
+   "hl": [
+    "blamed for"
+   ],
+   "explain": "be blamed FOR something.",
+   "tip": "",
+   "prompt": "Immigrants are often blamed ___ problems they didn't create.",
+   "accept": [
+    "for"
+   ]
+  },
+  {
+   "id": "a3",
+   "type": "fix",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "prioritize",
+   "hl": [
+    "prioritize"
+   ],
+   "explain": "priority is a noun; the verb is prioritize.",
+   "tip": "",
+   "prompt": "The government should priority education.",
+   "accept": [
+    "The government should prioritize education."
+   ]
+  },
+  {
+   "id": "a4",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "adapt to",
+   "hl": [
+    "adapt to"
+   ],
+   "explain": "adapt TO.",
+   "tip": "",
+   "prompt": "It took her two years to adapt ___ the cold weather.",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "at"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a5",
+   "type": "order",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "self-sufficient",
+   "hl": [
+    "self-sufficient"
+   ],
+   "explain": "self-sufficient = needs no help from outside.",
+   "tip": "",
+   "prompt": "Build the sentence: a small farm.",
+   "blocks": [
+    "The farm is almost",
+    "self-sufficient:",
+    "it produces its own food and energy."
+   ]
+  },
+  {
+   "id": "b1",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "be on top of each other",
+   "hl": [
+    "on top of each other"
+   ],
+   "explain": "A crowded home: on top of each other.",
+   "tip": "",
+   "prompt": "Six people in two rooms? You must be ___!",
+   "options": [
+    "on top of each other",
+    "on your own",
+    "born and raised",
+    "a target"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "be on your own",
+   "hl": [
+    "on her own"
+   ],
+   "explain": "on + her/his/my + own.",
+   "tip": "",
+   "prompt": "After the divorce, she was on her ___ for the first time.",
+   "accept": [
+    "own"
+   ]
+  },
+  {
+   "id": "b3",
+   "type": "fix",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "be born and raised",
+   "hl": [
+    "born and raised"
+   ],
+   "explain": "born and RAISED (fixed expression).",
+   "tip": "",
+   "prompt": "I was born and grown in a small town.",
+   "accept": [
+    "I was born and raised in a small town."
+   ]
+  },
+  {
+   "id": "b4",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "throw open your arms",
+   "hl": [
+    "threw open their arms"
+   ],
+   "explain": "throw open your ARMS = welcome warmly.",
+   "tip": "",
+   "prompt": "When we arrived, our neighbours threw open their ___ to us.",
+   "options": [
+    "arms",
+    "eyes",
+    "hands",
+    "legs"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b5",
+   "type": "order",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "be a target",
+   "hl": [
+    "became a target"
+   ],
+   "explain": "a target OF criticism.",
+   "tip": "",
+   "prompt": "Build the sentence: online criticism.",
+   "blocks": [
+    "The new manager",
+    "became a target",
+    "of online criticism."
+   ]
+  },
+  {
+   "id": "b6",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "scared to death",
+   "hl": [
+    "scared to death"
+   ],
+   "explain": "scared to DEATH = extremely scared.",
+   "tip": "",
+   "prompt": "She was scared to ___ before her first day at work.",
+   "accept": [
+    "death"
+   ]
+  },
+  {
+   "id": "b7",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "genuinely",
+   "hl": [
+    "genuinely"
+   ],
+   "explain": "Adverb before a verb: genuinely.",
+   "tip": "",
+   "prompt": "He ___ wanted to help, not just to look good.",
+   "options": [
+    "genuinely",
+    "genuine",
+    "genuineness",
+    "genuinity"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b8",
+   "type": "fix",
+   "skill": "Expressions",
+   "slide": 2,
+   "source": "extra",
+   "ex": null,
+   "expr": "work something out",
+   "hl": [
+    "work it out"
+   ],
+   "explain": "With a pronoun, it goes in the middle: work it out.",
+   "tip": "",
+   "prompt": "Don't worry, we'll work out it together.",
+   "accept": [
+    "Don't worry, we'll work it out together."
+   ]
+  },
+  {
+   "id": "t3-1",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "be born and raised",
+   "hl": [
+    "born and raised"
+   ],
+   "explain": "Born and grew up in London: born and raised.",
+   "tip": "",
+   "prompt": "She was ___ in London, but her parents came from another country.",
+   "accept": [
+    "born and raised"
+   ]
+  },
+  {
+   "id": "t3-2",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "be on your own",
+   "hl": [
+    "on his own"
+   ],
+   "explain": "He → on HIS own.",
+   "tip": "",
+   "prompt": "When he arrived in a new country, he had no friends or family. He was ___.",
+   "accept": [
+    "on his own"
+   ]
+  },
+  {
+   "id": "t3-3",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "be on top of each other",
+   "hl": [
+    "on top of each other"
+   ],
+   "explain": "Tiny apartment: on top of each other.",
+   "tip": "",
+   "prompt": "The family lived in a tiny apartment. They were practically ___.",
+   "accept": [
+    "on top of each other"
+   ]
+  },
+  {
+   "id": "t3-4",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "throw open your arms",
+   "hl": [
+    "threw open its arms"
+   ],
+   "explain": "Past: threw. Community → its (or their).",
+   "tip": "",
+   "prompt": "The local community ___ to welcome the newcomers.",
+   "accept": [
+    "threw open its arms",
+    "threw open their arms"
+   ]
+  },
+  {
+   "id": "t3-5",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "genuinely",
+   "hl": [
+    "genuinely"
+   ],
+   "explain": "Adverb before an adjective: genuinely worried.",
+   "tip": "",
+   "prompt": "She was ___ worried about leaving her family behind.",
+   "accept": [
+    "genuinely"
+   ]
+  },
+  {
+   "id": "t3-6",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "be a target",
+   "hl": [
+    "a target"
+   ],
+   "explain": "became a target OF criticism.",
+   "tip": "",
+   "prompt": "After the controversial interview, the immigrant community became ___ of public criticism.",
+   "accept": [
+    "a target"
+   ]
+  },
+  {
+   "id": "t3-7",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "scared to death",
+   "hl": [
+    "scared to death"
+   ],
+   "explain": "Extremely nervous: scared to death.",
+   "tip": "",
+   "prompt": "He was ___ before his first day at the new school.",
+   "accept": [
+    "scared to death"
+   ]
+  },
+  {
+   "id": "t3-8",
+   "type": "gap",
+   "skill": "Vocabulary",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "work something out",
+   "hl": [
+    "work something out"
+   ],
+   "explain": "managed TO + base verb: work something out.",
+   "tip": "",
+   "prompt": "They had different opinions, but they managed to ___.",
+   "accept": [
+    "work something out",
+    "work things out",
+    "work it out"
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "short notice",
+   "hl": [
+    "short notice"
+   ],
+   "explain": "AT SHORT notice.",
+   "tip": "",
+   "prompt": "We had to move at ___ notice, so we packed in one night.",
+   "options": [
+    "short",
+    "small",
+    "little",
+    "quick"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c2",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "rough calculations",
+   "hl": [
+    "rough calculations"
+   ],
+   "explain": "rough = approximate.",
+   "tip": "",
+   "prompt": "My ___ calculations say the trip will cost about 5,000 euros.",
+   "accept": [
+    "rough"
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "fix",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "in installments",
+   "hl": [
+    "in installments"
+   ],
+   "explain": "Plural: in installments.",
+   "tip": "",
+   "prompt": "We bought the sofa in installment of 100 dollars.",
+   "accept": [
+    "We bought the sofa in installments of 100 dollars.",
+    "We bought the sofa in instalments of 100 dollars."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "barge in",
+   "hl": [
+    "barged in"
+   ],
+   "explain": "barge IN = enter suddenly.",
+   "tip": "",
+   "prompt": "My brother ___ while I was on a video call.",
+   "options": [
+    "barged in",
+    "barged on",
+    "barged out",
+    "barged up"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c5",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "freshen up",
+   "hl": [
+    "freshen up"
+   ],
+   "explain": "freshen UP.",
+   "tip": "",
+   "prompt": "I'll just freshen ___ before dinner.",
+   "accept": [
+    "up"
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "order",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "be full of questions",
+   "hl": [
+    "full of questions"
+   ],
+   "explain": "full OF questions.",
+   "tip": "",
+   "prompt": "Build the sentence: a curious child.",
+   "blocks": [
+    "Kids in a new country",
+    "are always",
+    "full of questions."
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "see someone grow old",
+   "hl": [
+    "see her mother grow old"
+   ],
+   "explain": "see + person + base verb: see her grow old.",
+   "tip": "",
+   "prompt": "She wanted to see her mother ___ old in a familiar place.",
+   "options": [
+    "grow",
+    "grows",
+    "to grow",
+    "grew"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "c8",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "familiarity",
+   "hl": [
+    "familiarity"
+   ],
+   "explain": "After \"a sense of\" we need a noun: familiarity.",
+   "tip": "",
+   "prompt": "Old family photos gave her a sense of ___.",
+   "options": [
+    "familiarity",
+    "familiar",
+    "familiarly",
+    "family"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t5-1",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "Short notice",
+   "hl": [
+    "Short notice"
+   ],
+   "explain": "Short notice means: with very little time to prepare.",
+   "tip": "",
+   "prompt": "Short notice = ___",
+   "options": [
+    "with very little time to prepare.",
+    "through several smaller payments.",
+    "to wash or change clothes to feel refreshed.",
+    "to be very curious and ask many questions."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t5-2",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "Rough calculations",
+   "hl": [
+    "Rough calculations"
+   ],
+   "explain": "Rough calculations means: approximate estimates or figures.",
+   "tip": "",
+   "prompt": "Rough calculations = ___",
+   "options": [
+    "to witness someone getting older over time.",
+    "approximate estimates or figures.",
+    "to enter a room or interrupt suddenly.",
+    "to be very curious and ask many questions."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t5-3",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "In installments",
+   "hl": [
+    "In installments"
+   ],
+   "explain": "In installments means: through several smaller payments.",
+   "tip": "",
+   "prompt": "In installments = ___",
+   "options": [
+    "to witness someone getting older over time.",
+    "with very little time to prepare.",
+    "through several smaller payments.",
+    "to wash or change clothes to feel refreshed."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "t5-4",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "Barge in",
+   "hl": [
+    "Barge in"
+   ],
+   "explain": "Barge in means: to enter a room or interrupt suddenly.",
+   "tip": "",
+   "prompt": "Barge in = ___",
+   "options": [
+    "to be very curious and ask many questions.",
+    "with very little time to prepare.",
+    "approximate estimates or figures.",
+    "to enter a room or interrupt suddenly."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "t5-5",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "Freshen up",
+   "hl": [
+    "Freshen up"
+   ],
+   "explain": "Freshen up means: to wash or change clothes to feel refreshed.",
+   "tip": "",
+   "prompt": "Freshen up = ___",
+   "options": [
+    "to wash or change clothes to feel refreshed.",
+    "to witness someone getting older over time.",
+    "approximate estimates or figures.",
+    "through several smaller payments."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t5-6",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "Be full of questions",
+   "hl": [
+    "Be full of questions"
+   ],
+   "explain": "Be full of questions means: to be very curious and ask many questions.",
+   "tip": "",
+   "prompt": "Be full of questions = ___",
+   "options": [
+    "to enter a room or interrupt suddenly.",
+    "to be very curious and ask many questions.",
+    "with very little time to prepare.",
+    "through several smaller payments."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t5-7",
+   "type": "mc",
+   "skill": "Reading vocabulary",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "See someone grow old",
+   "hl": [
+    "See someone grow old"
+   ],
+   "explain": "See someone grow old means: to witness someone getting older over time.",
+   "tip": "",
+   "prompt": "See someone grow old = ___",
+   "options": [
+    "to enter a room or interrupt suddenly.",
+    "to wash or change clothes to feel refreshed.",
+    "to witness someone getting older over time.",
+    "approximate estimates or figures."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "t6-1",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "short notice",
+   "hl": [
+    "short notice"
+   ],
+   "explain": "at short notice = with very little time.",
+   "tip": "",
+   "prompt": "The family had to relocate at ___, leaving them very little time to prepare.",
+   "accept": [
+    "short notice"
+   ]
+  },
+  {
+   "id": "t6-2",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "rough calculations",
+   "hl": [
+    "rough calculations"
+   ],
+   "explain": "Not exact figures: rough calculations.",
+   "tip": "",
+   "prompt": "Although I haven't checked the exact figures, my ___ suggest that moving abroad will be quite expensive.",
+   "accept": [
+    "rough calculations"
+   ]
+  },
+  {
+   "id": "t6-3",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "in installments",
+   "hl": [
+    "in installments"
+   ],
+   "explain": "Not all at once: in installments.",
+   "tip": "",
+   "prompt": "They couldn't afford to pay for the furniture all at once, so they agreed to pay ___.",
+   "accept": [
+    "in installments",
+    "in instalments"
+   ]
+  },
+  {
+   "id": "t6-4",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "barge in",
+   "hl": [
+    "barged in"
+   ],
+   "explain": "Past: barged in.",
+   "tip": "",
+   "prompt": "I was having a private conversation when my brother suddenly ___ without knocking.",
+   "accept": [
+    "barged in"
+   ]
+  },
+  {
+   "id": "t6-5",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "freshen up",
+   "hl": [
+    "freshen up"
+   ],
+   "explain": "to + base verb: to freshen up.",
+   "tip": "",
+   "prompt": "I need a few minutes to ___ before we leave for the interview.",
+   "accept": [
+    "freshen up"
+   ]
+  },
+  {
+   "id": "t6-6",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "be full of questions",
+   "hl": [
+    "full of questions"
+   ],
+   "explain": "\"are\" is already there: full of questions.",
+   "tip": "",
+   "prompt": "Children who move to a new country are often ___ when they first arrive because everything around them is unfamiliar.",
+   "accept": [
+    "full of questions"
+   ]
+  },
+  {
+   "id": "t6-7",
+   "type": "gap",
+   "skill": "Reading vocabulary",
+   "slide": 6,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "see someone grow old",
+   "hl": [
+    "see"
+   ],
+   "explain": "see + person + grow old.",
+   "tip": "",
+   "prompt": "She wanted to ___ her parents grow old in a place where they felt they belonged.",
+   "accept": [
+    "see"
+   ]
+  },
+  {
+   "id": "m1",
+   "type": "mc",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "leave someone behind",
+   "hl": [
+    "leave my friends behind"
+   ],
+   "explain": "leave someone BEHIND.",
+   "tip": "",
+   "prompt": "It was hard to leave my friends ___ when I moved.",
+   "options": [
+    "behind",
+    "back",
+    "after",
+    "away"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "m2",
+   "type": "gap",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "sense of belonging",
+   "hl": [
+    "sense of belonging"
+   ],
+   "explain": "a sense of BELONGING.",
+   "tip": "",
+   "prompt": "Joining a local club gave him a sense of ___.",
+   "accept": [
+    "belonging"
+   ]
+  },
+  {
+   "id": "m3",
+   "type": "mc",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "start from scratch",
+   "hl": [
+    "from scratch"
+   ],
+   "explain": "from SCRATCH = from the very beginning.",
+   "tip": "",
+   "prompt": "After losing everything, they had to start again from ___.",
+   "options": [
+    "scratch",
+    "scrap",
+    "scrape",
+    "scrub"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "m4",
+   "type": "order",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "strike a balance",
+   "hl": [
+    "strike a balance"
+   ],
+   "explain": "strike a balance BETWEEN two things.",
+   "tip": "",
+   "prompt": "Build the sentence: work and life.",
+   "blocks": [
+    "It's important to",
+    "strike a balance",
+    "between work and family."
+   ]
+  },
+  {
+   "id": "m5",
+   "type": "fix",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "acknowledge someone's concerns",
+   "hl": [
+    "acknowledge your concerns"
+   ],
+   "explain": "acknowledge + object (no preposition).",
+   "tip": "",
+   "prompt": "I acknowledge about your concerns, but I've made my decision.",
+   "accept": [
+    "I acknowledge your concerns, but I've made my decision."
+   ]
+  },
+  {
+   "id": "m6",
+   "type": "gap",
+   "skill": "Speaking",
+   "slide": 7,
+   "source": "extra",
+   "ex": null,
+   "expr": "go both ways",
+   "hl": [
+    "go both ways"
+   ],
+   "explain": "go both WAYS.",
+   "tip": "",
+   "prompt": "Respect has to go both ___ in any relationship.",
+   "accept": [
+    "ways"
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w6",
+   "slide": 6,
+   "ex": 2,
+   "prompt": "Bonus challenge – Go beyond the sentence! Write an 80–100-word paragraph about a challenging or unexpected experience of moving to another country.",
+   "checklist": [
+    "Include 2–3 expressions from the word bank naturally",
+    "Explain the situation and its consequences",
+    "Include at least one personal reflection or opinion"
+   ],
+   "model": "A few years ago, a friend of mine had to move to Portugal at short notice because of a job offer. At first, she was on her own and full of questions about everything: the bank, the doctor, even the supermarket. Her rough calculations were wrong, so she had to buy furniture in installments. Little by little, her neighbours threw open their arms and she started to feel at home. In my opinion, moving abroad is never easy, but it teaches you to adapt and to value the people around you."
+  }
+ ]
+}

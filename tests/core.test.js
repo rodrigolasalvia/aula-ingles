@@ -25,7 +25,7 @@ for (const { meta, data: L } of lessons) {
       assert.ok(words(s.summary) <= 60, `${s.id}: resumo longo`);
       assert.ok(s.expressions.length >= 3 && s.expressions.length <= 8, `${s.id}: expressões`);
       for (const x of s.expressions) assert.ok(x.en && words(x.meaning) <= 15, `${x.en}: explicação longa`);
-      assert.ok(s.items.length >= 3 && s.items.length <= 6, `${s.id}: ${s.items.length} perguntas`);
+      assert.ok(s.items.length >= 3 && s.items.length <= 8, `${s.id}: ${s.items.length} perguntas`);
       // Material em lâminas: as perguntas da professora; material em texto corrido: frases de aquecimento.
       if (s.items.some(i => i.kind === 'class')) assert.ok(s.items.filter(i => i.kind === 'class').every(i => Number.isInteger(i.ex) && L.exercises && L.exercises[s.n] && L.exercises[s.n][i.ex]) || !L.exercises, `${s.id}: pergunta da aula sem exercício`);
     }
@@ -47,7 +47,7 @@ for (const { meta, data: L } of lessons) {
   });
 
   test(`${meta.id}: tudo em inglês`, () => {
-    const text = JSON.stringify(L.slides, (k, v) => (k === 'gloss' ? undefined : v)); // gloss = tradução em PT, permitida
+    const text = JSON.stringify(L.slides, (k, v) => (['gloss', 'pt', 'summary_pt'].includes(k) ? undefined : v)); // referências em PT, permitidas
     assert.ok(!PT.test(text), `trecho em português: ${text.match(PT)}`);
   });
 

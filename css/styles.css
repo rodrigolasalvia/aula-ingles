@@ -356,3 +356,12 @@ mark.xp { background: #DCEBFA; color: #1F4E79; font-weight: 800; border-radius: 
 .daily.met .bar span { background: var(--ok); }
 .daily .hint { margin: 0; }
 .slide-practice { margin-top: 16px; }
+
+/* v7.1: referência em português, exemplos das expressões, texto de leitura */
+.pt-ref { margin: 8px 0 0; font-size: 14px; color: var(--muted); font-style: italic; }
+.pt-ref.small { margin: 2px 0 6px; font-size: 13.5px; }
+.pt-tag { display: inline-block; font-style: normal; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
+.x-pt { font-size: 14px; color: var(--muted); font-style: italic; }
+.x-ex { font-size: 14.5px; color: var(--en); margin-top: 2px; }
+.reading p.en-text { margin: 0 0 12px; line-height: 1.6; }
+@media print { .pt-ref, .x-pt { display: none; } }

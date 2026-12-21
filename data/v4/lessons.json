@@ -55,6 +55,14 @@
    "title": "The Girlfriend Who Didn't Exist",
    "subtitle": "How far would you go to impress your family?",
    "file": "data/v4/l007.json"
+  },
+  {
+   "id": "l008",
+   "number": 8,
+   "date": "2026-12-21",
+   "title": "Immigration: Opportunity or Threat?",
+   "subtitle": "Society, culture, identity · Reading: The Things We Leave Behind",
+   "file": "data/v4/l008.json"
   }
  ]
 }
