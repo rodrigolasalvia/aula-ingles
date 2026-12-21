@@ -407,6 +407,13 @@ WRITING = [
              "to adapt and to value the people around you.")},
 ]
 
+# Ajuste de 21/12 (pedido dele): português só nas expressões/phrasal verbs (pt + gloss).
+# Resumo da lâmina e perguntas ficam só em inglês; as traduções acima são descartadas aqui.
+for _s in SLIDES:
+    _s.pop("summary_pt", None)
+    for _i in _s["items"]:
+        _i.pop("pt", None)
+
 LESSON = {
   "id": "l008", "number": 8, "date": "2026-12-21", "format": 4,
   "title": "Immigration: Opportunity or Threat?",
