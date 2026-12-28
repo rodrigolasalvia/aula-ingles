@@ -237,6 +237,8 @@ with sync_playwright() as p:
                 shot(page, "13-drill-result")
             page.click("a:has-text('Back to slide')"); page.wait_for_selector(".drill-card")
         check("3/3" in page.locator(".drill-row").first.inner_text(), "placar 3/3 na lâmina após refazer")
+        check(page.locator(".drill-item").first.locator(".drill-sents li").count() == 3, "as 3 frases ficam salvas abaixo da expressão")
+        check(page.locator(".drill-item").nth(1).locator(".drill-sents").count() == 0, "expressão ainda não feita não mostra as frases")
         shot(page, "14-drill-card")
         page.goto(BASE); page.wait_for_selector(".hero")
 

@@ -368,7 +368,14 @@ mark.xp { background: #DCEBFA; color: #1F4E79; font-weight: 800; border-radius: 
 
 /* v7.2: 3 frases por expressão */
 .drill-list { list-style: none; padding: 0; margin: 10px 0 0; }
-.drill-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--border); }
+.drill-item { border-top: 1px solid var(--border); padding: 10px 0; }
+.drill-row { display: flex; align-items: center; gap: 10px; }
 .drill-row .x-en { flex: 1; }
 .drill-score { font-size: 14px; font-weight: 700; color: var(--mid); }
 .drill-score.ok { color: var(--ok); }
+.drill-sents { list-style: none; padding: 0; margin: 10px 0 2px; }
+.drill-sents li { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 8px; padding: 8px 10px; margin-top: 6px; border-radius: 10px; background: var(--soft, rgba(0,0,0,.03)); }
+.drill-sents .drill-txt { flex: 1 1 80%; font-size: 15.5px; line-height: 1.5; color: var(--en); }
+.drill-mark { font-weight: 700; color: var(--muted); }
+.drill-sents li.ok .drill-mark { color: var(--ok); }
+.drill-sents li.bad .drill-mark { color: var(--bad, #a33); }

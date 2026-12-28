@@ -320,13 +320,19 @@ function drillCard(lesson, slide) {
   const ps = practiceState(state, lesson.id);
   const rows = exprs.map(e => {
     const s = drillSummary(ps, slide.n, e);
-    return `<li class="drill-row"><span class="x-en">${esc(e)}</span>
+    // Depois de montar, as 3 frases ficam salvas abaixo da expressão (pedido de 28/12), com ✓/✗ da última vez.
+    const built = s ? `<ol class="drill-sents">${drillItems(lesson, slide.n, e).map(d => {
+      const txt = sentenceOf(d.blocks), a = s.answers[d.id];
+      return `<li class="${a ? (a.ok ? 'ok' : 'bad') : ''}"><span class="drill-mark">${a ? (a.ok ? '✓' : '✗') : '·'}</span>
+        <span class="drill-txt">${hi(txt, d.hl)}</span>${listen(txt)}</li>`;
+    }).join('')}</ol>` : '';
+    return `<li class="drill-item"><div class="drill-row"><span class="x-en">${esc(e)}</span>
       ${s ? `<span class="drill-score ${s.ok === s.n ? 'ok' : ''}">${s.ok}/${s.n}</span>` : ''}
-      <button class="btn btn-small ${s ? 'btn-ghost' : ''}" data-action="drill" data-slide="${slide.n}" data-expr="${esc(e)}">${s ? 'Again' : 'Build 3 sentences'}</button></li>`;
+      <button class="btn btn-small ${s ? 'btn-ghost' : ''}" data-action="drill" data-slide="${slide.n}" data-expr="${esc(e)}">${s ? 'Build again' : 'Build 3 sentences'}</button></div>${built}</li>`;
   }).join('');
   return `<div class="card drill-card" id="drills">
     <h2 class="card-title">3 sentences for each expression</h2>
-    <p class="hint">Your teacher asks for 2–3 sentences per expression. Build each B2–C1 sentence from the blocks, then say it out loud.</p>
+    <p class="hint">Your teacher asks for 2–3 sentences per expression. Build each B2–C1 sentence from the blocks. Once built, your 3 sentences stay here to read, listen to and say out loud.</p>
     <ul class="drill-list">${rows}</ul></div>`;
 }
 

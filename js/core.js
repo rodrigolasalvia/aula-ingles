@@ -1,6 +1,6 @@
 // Lógica pura do app (sem DOM). Testada em tests/core.test.js.
 
-export const APP_VERSION = '7.2.0';
+export const APP_VERSION = '7.2.1';
 export const DAILY_GOAL = 10;      // exercícios por dia (ajustável em Settings)
 export const BACKLOG_CAP_DAYS = 3;  // o acumulado para em 3 dias de meta, para não virar uma montanha
 export const STATE_VERSION = 6;
@@ -227,7 +227,7 @@ export function drillSummary(ps, n, expr) {
   const runs = ((ps && ps.runs) || []).filter(r => r.mode === 'drill' && r.slide === n && r.expr === expr);
   if (!runs.length) return null;
   const last = runs[runs.length - 1];
-  return { ok: last.ok, n: last.n, count: runs.length };
+  return { ok: last.ok, n: last.n, count: runs.length, answers: last.answers || {} };
 }
 
 export function startRun(lesson, ps, rnd = Math.random, ids = null, mode = 'redo', slide = null) {
