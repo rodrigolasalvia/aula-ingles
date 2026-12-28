@@ -407,6 +407,98 @@ WRITING = [
              "to adapt and to value the people around you.")},
 ]
 
+
+# 3 frases B2–C1 por expressão (pedido de 28/12: a professora pede 2–3 frases para cada expressão).
+# Ele monta cada uma em blocos (não recebe pronta). Ficam fora do banco do Mixed review e do PDF dela.
+DRILL_SRC = {
+  2: {
+    "be on top of each other": (["on top of each other"], [
+      ["Living in a studio with three flatmates,", "we were constantly on top of each other", "and had no privacy at all."],
+      ["If we don't find a bigger place soon,", "we'll be on top of each other", "for the rest of the year."],
+      ["Open-plan offices can feel crowded", "when everyone is on top of each other", "all day long."]]),
+    "be on your own": (["on her own", "on your own", "on his own"], [
+      ["Having moved abroad without any contacts,", "she was completely on her own", "for the first few months."],
+      ["It takes courage to start a business", "when you're on your own", "and nobody is there to advise you."],
+      ["He had never been on his own before,", "so the silence of the new flat", "was hard to get used to."]]),
+    "be born and raised": (["born and raised"], [
+      ["Although she was born and raised in Paris,", "she has always felt more at home", "in the countryside."],
+      ["People who were born and raised in big cities", "often find small towns", "surprisingly quiet."],
+      ["Our neighbour, who was born and raised in Italy,", "still cooks every dish", "exactly as his mother did."]]),
+    "throw open your arms": (["threw open its arms", "throw open their arms", "threw open their arms"], [
+      ["The small town threw open its arms", "to the refugees", "and helped them find work."],
+      ["Few companies would throw open their arms", "to a candidate", "with no experience at all."],
+      ["When we finally arrived,", "our hosts threw open their arms", "as if we were family."]]),
+    "be a target": (["a target"], [
+      ["After the scandal,", "the minister became a target", "of constant criticism online."],
+      ["Newcomers are often a target", "for scams", "because they don't know the local rules."],
+      ["Being outspoken can make you a target,", "especially in a conservative", "working environment."]]),
+    "scared to death": (["scared to death"], [
+      ["She was scared to death", "of speaking in public,", "but she accepted the challenge anyway."],
+      ["I would have been scared to death", "if I had moved abroad", "at the age of eighteen."],
+      ["Most people are scared to death", "of starting from scratch", "in a country where they know nobody."]]),
+    "genuinely": (["genuinely cared", "genuinely surprised", "genuinely believes"], [
+      ["What impressed me most", "was that they genuinely cared", "about our wellbeing."],
+      ["She seemed genuinely surprised", "when she heard", "that she had got the job."],
+      ["It's hard to tell whether a politician", "genuinely believes in a cause", "or just wants votes."]]),
+    "work something out": (["work something out"], [
+      ["Instead of arguing in front of the children,", "they decided to work something out", "in private."],
+      ["We're still far apart on the price,", "but I'm confident we can work something out", "by Friday."],
+      ["If the two departments don't work something out,", "the project will be delayed", "once again."]]),
+  },
+  4: {
+    "short notice": (["at short notice", "at such short notice"], [
+      ["The meeting was cancelled at short notice,", "so half the team", "had already travelled for nothing."],
+      ["Thank you for coming at such short notice;", "I know your schedule", "is very tight."],
+      ["Most hotels won't offer a discount", "if you book a room", "at short notice."]]),
+    "rough calculations": (["rough calculations", "Rough calculations"], [
+      ["According to my rough calculations,", "the renovation will cost", "twice as much as we expected."],
+      ["Rough calculations are fine for a first meeting,", "but the client will expect", "exact figures next week."],
+      ["Based on some rough calculations,", "we would need at least three more people", "to finish on time."]]),
+    "in installments": (["in installments"], [
+      ["Many families buy appliances in installments", "because they can't afford", "to pay everything upfront."],
+      ["If we pay in installments,", "the total price", "will be slightly higher."],
+      ["The course can be paid in installments,", "which makes it accessible", "to more students."]]),
+    "familiarity": (["familiarity", "Familiarity"], [
+      ["Cooking her mother's recipes", "gave her a sense of familiarity", "in a foreign country."],
+      ["Familiarity with the local culture", "makes it much easier", "to build trust with clients."],
+      ["There is a certain comfort", "in the familiarity", "of your old routines."]]),
+    "barge in": (["barge in", "barged into"], [
+      ["You can't just barge in", "while I'm on a call", "with a client!"],
+      ["He barged into the meeting", "without apologizing", "and started complaining about the budget."],
+      ["Sorry to barge in,", "but there's an urgent call", "for you at reception."]]),
+    "freshen up": (["freshen up"], [
+      ["After a twelve-hour flight,", "all I wanted was", "to freshen up and sleep."],
+      ["There's a bathroom upstairs", "if you'd like to freshen up", "before dinner."],
+      ["She had just enough time", "to freshen up", "before the interview started."]]),
+    "be full of questions": (["full of questions"], [
+      ["The new interns were full of questions", "about how decisions", "are made in the company."],
+      ["Children who change schools", "are usually full of questions", "during the first weeks."],
+      ["After the presentation,", "the audience was so full of questions", "that we ran out of time."]]),
+    "see someone grow old": (["see your parents grow old", "see her parents grow old", "see someone you love grow old"], [
+      ["Living abroad means you may not see your parents grow old,", "which is the hardest part", "for many immigrants."],
+      ["She moved back home", "because she wanted to see her parents grow old", "close to her."],
+      ["Few things are as painful", "as not being able to", "see someone you love grow old."]]),
+  },
+}
+
+def build_drills():
+    out = []
+    for n, exprs in DRILL_SRC.items():
+        slide = next(sl for sl in SLIDES if sl["n"] == n)
+        meanings = {x["en"]: x["meaning"] for x in slide["expressions"]}
+        for k, (expr, (hls, sents)) in enumerate(exprs.items()):
+            assert expr in meanings, expr
+            for j, blocks in enumerate(sents):
+                full = " ".join(blocks)
+                hl = [h for h in hls if h in full][:1]
+                assert hl, (expr, full)
+                out.append({"id": f"d{n}-{k+1}-{j+1}", "type": "order", "skill": expr, "slide": n, "source": "extra",
+                            "expr": expr, "hl": hl, "prompt": f"Sentence {j+1} of 3 with \"{expr}\": build it.",
+                            "blocks": blocks, "explain": f"{expr} = {meanings[expr]}", "tip": ""})
+    return out
+
+DRILLS = build_drills()
+
 # Ajuste de 21/12 (pedido dele): português só nas expressões/phrasal verbs (pt + gloss).
 # Resumo da lâmina e perguntas ficam só em inglês; as traduções acima são descartadas aqui.
 for _s in SLIDES:
@@ -424,6 +516,7 @@ LESSON = {
   "slides": SLIDES,
   "practice": PRACTICE,
   "writing": WRITING,
+  "drills": DRILLS,
 }
 
 root = pathlib.Path(__file__).resolve().parent.parent / "data" / "v4"
@@ -433,5 +526,5 @@ idx = json.loads(idx_path.read_text())
 meta = {k: LESSON[k] for k in ("id", "number", "date", "title", "subtitle")} | {"file": f"data/v4/{LESSON['id']}.json"}
 idx["lessons"] = [l for l in idx["lessons"] if l["id"] != LESSON["id"]] + [meta]
 idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
-print("ok", len(SLIDES), "lâminas ·", sum(len(s["items"]) for s in SLIDES), "perguntas ·", len(PRACTICE), "exercícios (",
+print("ok", len(SLIDES), "lâminas ·", sum(len(s["items"]) for s in SLIDES), "perguntas ·", len(PRACTICE), "exercícios + ", len(DRILLS), "frases (3 por expressão) (",
       sum(p["source"] == "teacher" for p in PRACTICE), "dela )")

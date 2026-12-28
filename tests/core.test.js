@@ -295,3 +295,30 @@ test('meta diária: acumula o que faltou, para no teto e conta o extra', () => {
   assert.deepEqual(m.daily.counts, s.daily.counts);
   assert.equal(migrateState({ daily: { start: 'x', goal: 7, counts: { bad: 1, '2026-11-10': -2 } } }).daily.goal, 10);
 });
+
+// v7.2: 3 frases por expressão (a professora pede 2–3 frases por expressão), montadas em blocos.
+for (const { meta, data: L } of lessons) {
+  if (!L.drills) continue;
+  test(`${meta.id}: 3 frases por expressão, B2–C1, fora do banco`, () => {
+    const ids = new Set([...L.practice.map(p => p.id), ...L.slides.flatMap(s => s.items.map(i => i.id))]);
+    const seen = new Set();
+    for (const d of L.drills) {
+      assert.ok(!ids.has(d.id) && !seen.has(d.id), `${d.id}: id repetido`); seen.add(d.id);
+      assert.equal(d.type, 'order', d.id);
+      const sl = L.slides.find(s => s.n === d.slide);
+      assert.ok(sl && sl.expressions.some(x => x.en === d.expr), `${d.id}: expressão fora da lâmina`);
+      assert.ok(d.blocks.length >= 3 && d.blocks.length <= 5, `${d.id}: blocos`);
+      assert.equal(new Set(d.blocks).size, d.blocks.length, `${d.id}: bloco repetido`);
+      const sentence = sentenceOf(d.blocks);
+      assert.match(sentence, /^[A-Z].*[.?!]$/, `${d.id}: maiúscula/ponto final`);
+      const w = words(sentence);
+      assert.ok(w >= 8 && w <= 26, `${d.id}: ${w} palavras`);
+      assert.ok(d.hl.every(h => sentence.toLowerCase().includes(h.toLowerCase())), `${d.id}: destaque`);
+      assert.ok(!PT.test(sentence + ' ' + d.explain), `${d.id}: português`);
+      for (let t = 0; t < 20; t++) assert.ok(!isCorrect(d, scramble(d.blocks)), `${d.id}: embaralhado pronto`);
+    }
+    const per = {};
+    for (const d of L.drills) per[`${d.slide}|${d.expr}`] = (per[`${d.slide}|${d.expr}`] || 0) + 1;
+    for (const [k, n] of Object.entries(per)) assert.equal(n, 3, `${k}: ${n} frases`);
+  });
+}

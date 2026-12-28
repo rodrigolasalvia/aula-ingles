@@ -2074,5 +2074,919 @@
    ],
    "model": "A few years ago, a friend of mine had to move to Portugal at short notice because of a job offer. At first, she was on her own and full of questions about everything: the bank, the doctor, even the supermarket. Her rough calculations were wrong, so she had to buy furniture in installments. Little by little, her neighbours threw open their arms and she started to feel at home. In my opinion, moving abroad is never easy, but it teaches you to adapt and to value the people around you."
   }
+ ],
+ "drills": [
+  {
+   "id": "d2-1-1",
+   "type": "order",
+   "skill": "be on top of each other",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on top of each other",
+   "hl": [
+    "on top of each other"
+   ],
+   "prompt": "Sentence 1 of 3 with \"be on top of each other\": build it.",
+   "blocks": [
+    "Living in a studio with three flatmates,",
+    "we were constantly on top of each other",
+    "and had no privacy at all."
+   ],
+   "explain": "be on top of each other = live or work in a very small, crowded space.",
+   "tip": ""
+  },
+  {
+   "id": "d2-1-2",
+   "type": "order",
+   "skill": "be on top of each other",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on top of each other",
+   "hl": [
+    "on top of each other"
+   ],
+   "prompt": "Sentence 2 of 3 with \"be on top of each other\": build it.",
+   "blocks": [
+    "If we don't find a bigger place soon,",
+    "we'll be on top of each other",
+    "for the rest of the year."
+   ],
+   "explain": "be on top of each other = live or work in a very small, crowded space.",
+   "tip": ""
+  },
+  {
+   "id": "d2-1-3",
+   "type": "order",
+   "skill": "be on top of each other",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on top of each other",
+   "hl": [
+    "on top of each other"
+   ],
+   "prompt": "Sentence 3 of 3 with \"be on top of each other\": build it.",
+   "blocks": [
+    "Open-plan offices can feel crowded",
+    "when everyone is on top of each other",
+    "all day long."
+   ],
+   "explain": "be on top of each other = live or work in a very small, crowded space.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-1",
+   "type": "order",
+   "skill": "be on your own",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on your own",
+   "hl": [
+    "on her own"
+   ],
+   "prompt": "Sentence 1 of 3 with \"be on your own\": build it.",
+   "blocks": [
+    "Having moved abroad without any contacts,",
+    "she was completely on her own",
+    "for the first few months."
+   ],
+   "explain": "be on your own = be alone, without help or company.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-2",
+   "type": "order",
+   "skill": "be on your own",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on your own",
+   "hl": [
+    "on your own"
+   ],
+   "prompt": "Sentence 2 of 3 with \"be on your own\": build it.",
+   "blocks": [
+    "It takes courage to start a business",
+    "when you're on your own",
+    "and nobody is there to advise you."
+   ],
+   "explain": "be on your own = be alone, without help or company.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-3",
+   "type": "order",
+   "skill": "be on your own",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be on your own",
+   "hl": [
+    "on his own"
+   ],
+   "prompt": "Sentence 3 of 3 with \"be on your own\": build it.",
+   "blocks": [
+    "He had never been on his own before,",
+    "so the silence of the new flat",
+    "was hard to get used to."
+   ],
+   "explain": "be on your own = be alone, without help or company.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-1",
+   "type": "order",
+   "skill": "be born and raised",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be born and raised",
+   "hl": [
+    "born and raised"
+   ],
+   "prompt": "Sentence 1 of 3 with \"be born and raised\": build it.",
+   "blocks": [
+    "Although she was born and raised in Paris,",
+    "she has always felt more at home",
+    "in the countryside."
+   ],
+   "explain": "be born and raised = be born and grow up in the same place.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-2",
+   "type": "order",
+   "skill": "be born and raised",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be born and raised",
+   "hl": [
+    "born and raised"
+   ],
+   "prompt": "Sentence 2 of 3 with \"be born and raised\": build it.",
+   "blocks": [
+    "People who were born and raised in big cities",
+    "often find small towns",
+    "surprisingly quiet."
+   ],
+   "explain": "be born and raised = be born and grow up in the same place.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-3",
+   "type": "order",
+   "skill": "be born and raised",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be born and raised",
+   "hl": [
+    "born and raised"
+   ],
+   "prompt": "Sentence 3 of 3 with \"be born and raised\": build it.",
+   "blocks": [
+    "Our neighbour, who was born and raised in Italy,",
+    "still cooks every dish",
+    "exactly as his mother did."
+   ],
+   "explain": "be born and raised = be born and grow up in the same place.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-1",
+   "type": "order",
+   "skill": "throw open your arms",
+   "slide": 2,
+   "source": "extra",
+   "expr": "throw open your arms",
+   "hl": [
+    "threw open its arms"
+   ],
+   "prompt": "Sentence 1 of 3 with \"throw open your arms\": build it.",
+   "blocks": [
+    "The small town threw open its arms",
+    "to the refugees",
+    "and helped them find work."
+   ],
+   "explain": "throw open your arms = welcome someone warmly and with enthusiasm.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-2",
+   "type": "order",
+   "skill": "throw open your arms",
+   "slide": 2,
+   "source": "extra",
+   "expr": "throw open your arms",
+   "hl": [
+    "throw open their arms"
+   ],
+   "prompt": "Sentence 2 of 3 with \"throw open your arms\": build it.",
+   "blocks": [
+    "Few companies would throw open their arms",
+    "to a candidate",
+    "with no experience at all."
+   ],
+   "explain": "throw open your arms = welcome someone warmly and with enthusiasm.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-3",
+   "type": "order",
+   "skill": "throw open your arms",
+   "slide": 2,
+   "source": "extra",
+   "expr": "throw open your arms",
+   "hl": [
+    "threw open their arms"
+   ],
+   "prompt": "Sentence 3 of 3 with \"throw open your arms\": build it.",
+   "blocks": [
+    "When we finally arrived,",
+    "our hosts threw open their arms",
+    "as if we were family."
+   ],
+   "explain": "throw open your arms = welcome someone warmly and with enthusiasm.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-1",
+   "type": "order",
+   "skill": "be a target",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be a target",
+   "hl": [
+    "a target"
+   ],
+   "prompt": "Sentence 1 of 3 with \"be a target\": build it.",
+   "blocks": [
+    "After the scandal,",
+    "the minister became a target",
+    "of constant criticism online."
+   ],
+   "explain": "be a target = be the person or group that is attacked or criticized.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-2",
+   "type": "order",
+   "skill": "be a target",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be a target",
+   "hl": [
+    "a target"
+   ],
+   "prompt": "Sentence 2 of 3 with \"be a target\": build it.",
+   "blocks": [
+    "Newcomers are often a target",
+    "for scams",
+    "because they don't know the local rules."
+   ],
+   "explain": "be a target = be the person or group that is attacked or criticized.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-3",
+   "type": "order",
+   "skill": "be a target",
+   "slide": 2,
+   "source": "extra",
+   "expr": "be a target",
+   "hl": [
+    "a target"
+   ],
+   "prompt": "Sentence 3 of 3 with \"be a target\": build it.",
+   "blocks": [
+    "Being outspoken can make you a target,",
+    "especially in a conservative",
+    "working environment."
+   ],
+   "explain": "be a target = be the person or group that is attacked or criticized.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-1",
+   "type": "order",
+   "skill": "scared to death",
+   "slide": 2,
+   "source": "extra",
+   "expr": "scared to death",
+   "hl": [
+    "scared to death"
+   ],
+   "prompt": "Sentence 1 of 3 with \"scared to death\": build it.",
+   "blocks": [
+    "She was scared to death",
+    "of speaking in public,",
+    "but she accepted the challenge anyway."
+   ],
+   "explain": "scared to death = extremely frightened or worried.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-2",
+   "type": "order",
+   "skill": "scared to death",
+   "slide": 2,
+   "source": "extra",
+   "expr": "scared to death",
+   "hl": [
+    "scared to death"
+   ],
+   "prompt": "Sentence 2 of 3 with \"scared to death\": build it.",
+   "blocks": [
+    "I would have been scared to death",
+    "if I had moved abroad",
+    "at the age of eighteen."
+   ],
+   "explain": "scared to death = extremely frightened or worried.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-3",
+   "type": "order",
+   "skill": "scared to death",
+   "slide": 2,
+   "source": "extra",
+   "expr": "scared to death",
+   "hl": [
+    "scared to death"
+   ],
+   "prompt": "Sentence 3 of 3 with \"scared to death\": build it.",
+   "blocks": [
+    "Most people are scared to death",
+    "of starting from scratch",
+    "in a country where they know nobody."
+   ],
+   "explain": "scared to death = extremely frightened or worried.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-1",
+   "type": "order",
+   "skill": "genuinely",
+   "slide": 2,
+   "source": "extra",
+   "expr": "genuinely",
+   "hl": [
+    "genuinely cared"
+   ],
+   "prompt": "Sentence 1 of 3 with \"genuinely\": build it.",
+   "blocks": [
+    "What impressed me most",
+    "was that they genuinely cared",
+    "about our wellbeing."
+   ],
+   "explain": "genuinely = really and sincerely, not pretending.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-2",
+   "type": "order",
+   "skill": "genuinely",
+   "slide": 2,
+   "source": "extra",
+   "expr": "genuinely",
+   "hl": [
+    "genuinely surprised"
+   ],
+   "prompt": "Sentence 2 of 3 with \"genuinely\": build it.",
+   "blocks": [
+    "She seemed genuinely surprised",
+    "when she heard",
+    "that she had got the job."
+   ],
+   "explain": "genuinely = really and sincerely, not pretending.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-3",
+   "type": "order",
+   "skill": "genuinely",
+   "slide": 2,
+   "source": "extra",
+   "expr": "genuinely",
+   "hl": [
+    "genuinely believes"
+   ],
+   "prompt": "Sentence 3 of 3 with \"genuinely\": build it.",
+   "blocks": [
+    "It's hard to tell whether a politician",
+    "genuinely believes in a cause",
+    "or just wants votes."
+   ],
+   "explain": "genuinely = really and sincerely, not pretending.",
+   "tip": ""
+  },
+  {
+   "id": "d2-8-1",
+   "type": "order",
+   "skill": "work something out",
+   "slide": 2,
+   "source": "extra",
+   "expr": "work something out",
+   "hl": [
+    "work something out"
+   ],
+   "prompt": "Sentence 1 of 3 with \"work something out\": build it.",
+   "blocks": [
+    "Instead of arguing in front of the children,",
+    "they decided to work something out",
+    "in private."
+   ],
+   "explain": "work something out = find a solution to a problem or a disagreement.",
+   "tip": ""
+  },
+  {
+   "id": "d2-8-2",
+   "type": "order",
+   "skill": "work something out",
+   "slide": 2,
+   "source": "extra",
+   "expr": "work something out",
+   "hl": [
+    "work something out"
+   ],
+   "prompt": "Sentence 2 of 3 with \"work something out\": build it.",
+   "blocks": [
+    "We're still far apart on the price,",
+    "but I'm confident we can work something out",
+    "by Friday."
+   ],
+   "explain": "work something out = find a solution to a problem or a disagreement.",
+   "tip": ""
+  },
+  {
+   "id": "d2-8-3",
+   "type": "order",
+   "skill": "work something out",
+   "slide": 2,
+   "source": "extra",
+   "expr": "work something out",
+   "hl": [
+    "work something out"
+   ],
+   "prompt": "Sentence 3 of 3 with \"work something out\": build it.",
+   "blocks": [
+    "If the two departments don't work something out,",
+    "the project will be delayed",
+    "once again."
+   ],
+   "explain": "work something out = find a solution to a problem or a disagreement.",
+   "tip": ""
+  },
+  {
+   "id": "d4-1-1",
+   "type": "order",
+   "skill": "short notice",
+   "slide": 4,
+   "source": "extra",
+   "expr": "short notice",
+   "hl": [
+    "at short notice"
+   ],
+   "prompt": "Sentence 1 of 3 with \"short notice\": build it.",
+   "blocks": [
+    "The meeting was cancelled at short notice,",
+    "so half the team",
+    "had already travelled for nothing."
+   ],
+   "explain": "short notice = with very little time to prepare.",
+   "tip": ""
+  },
+  {
+   "id": "d4-1-2",
+   "type": "order",
+   "skill": "short notice",
+   "slide": 4,
+   "source": "extra",
+   "expr": "short notice",
+   "hl": [
+    "at such short notice"
+   ],
+   "prompt": "Sentence 2 of 3 with \"short notice\": build it.",
+   "blocks": [
+    "Thank you for coming at such short notice;",
+    "I know your schedule",
+    "is very tight."
+   ],
+   "explain": "short notice = with very little time to prepare.",
+   "tip": ""
+  },
+  {
+   "id": "d4-1-3",
+   "type": "order",
+   "skill": "short notice",
+   "slide": 4,
+   "source": "extra",
+   "expr": "short notice",
+   "hl": [
+    "at short notice"
+   ],
+   "prompt": "Sentence 3 of 3 with \"short notice\": build it.",
+   "blocks": [
+    "Most hotels won't offer a discount",
+    "if you book a room",
+    "at short notice."
+   ],
+   "explain": "short notice = with very little time to prepare.",
+   "tip": ""
+  },
+  {
+   "id": "d4-2-1",
+   "type": "order",
+   "skill": "rough calculations",
+   "slide": 4,
+   "source": "extra",
+   "expr": "rough calculations",
+   "hl": [
+    "rough calculations"
+   ],
+   "prompt": "Sentence 1 of 3 with \"rough calculations\": build it.",
+   "blocks": [
+    "According to my rough calculations,",
+    "the renovation will cost",
+    "twice as much as we expected."
+   ],
+   "explain": "rough calculations = approximate estimates or figures.",
+   "tip": ""
+  },
+  {
+   "id": "d4-2-2",
+   "type": "order",
+   "skill": "rough calculations",
+   "slide": 4,
+   "source": "extra",
+   "expr": "rough calculations",
+   "hl": [
+    "Rough calculations"
+   ],
+   "prompt": "Sentence 2 of 3 with \"rough calculations\": build it.",
+   "blocks": [
+    "Rough calculations are fine for a first meeting,",
+    "but the client will expect",
+    "exact figures next week."
+   ],
+   "explain": "rough calculations = approximate estimates or figures.",
+   "tip": ""
+  },
+  {
+   "id": "d4-2-3",
+   "type": "order",
+   "skill": "rough calculations",
+   "slide": 4,
+   "source": "extra",
+   "expr": "rough calculations",
+   "hl": [
+    "rough calculations"
+   ],
+   "prompt": "Sentence 3 of 3 with \"rough calculations\": build it.",
+   "blocks": [
+    "Based on some rough calculations,",
+    "we would need at least three more people",
+    "to finish on time."
+   ],
+   "explain": "rough calculations = approximate estimates or figures.",
+   "tip": ""
+  },
+  {
+   "id": "d4-3-1",
+   "type": "order",
+   "skill": "in installments",
+   "slide": 4,
+   "source": "extra",
+   "expr": "in installments",
+   "hl": [
+    "in installments"
+   ],
+   "prompt": "Sentence 1 of 3 with \"in installments\": build it.",
+   "blocks": [
+    "Many families buy appliances in installments",
+    "because they can't afford",
+    "to pay everything upfront."
+   ],
+   "explain": "in installments = through several smaller payments.",
+   "tip": ""
+  },
+  {
+   "id": "d4-3-2",
+   "type": "order",
+   "skill": "in installments",
+   "slide": 4,
+   "source": "extra",
+   "expr": "in installments",
+   "hl": [
+    "in installments"
+   ],
+   "prompt": "Sentence 2 of 3 with \"in installments\": build it.",
+   "blocks": [
+    "If we pay in installments,",
+    "the total price",
+    "will be slightly higher."
+   ],
+   "explain": "in installments = through several smaller payments.",
+   "tip": ""
+  },
+  {
+   "id": "d4-3-3",
+   "type": "order",
+   "skill": "in installments",
+   "slide": 4,
+   "source": "extra",
+   "expr": "in installments",
+   "hl": [
+    "in installments"
+   ],
+   "prompt": "Sentence 3 of 3 with \"in installments\": build it.",
+   "blocks": [
+    "The course can be paid in installments,",
+    "which makes it accessible",
+    "to more students."
+   ],
+   "explain": "in installments = through several smaller payments.",
+   "tip": ""
+  },
+  {
+   "id": "d4-4-1",
+   "type": "order",
+   "skill": "familiarity",
+   "slide": 4,
+   "source": "extra",
+   "expr": "familiarity",
+   "hl": [
+    "familiarity"
+   ],
+   "prompt": "Sentence 1 of 3 with \"familiarity\": build it.",
+   "blocks": [
+    "Cooking her mother's recipes",
+    "gave her a sense of familiarity",
+    "in a foreign country."
+   ],
+   "explain": "familiarity = the comfortable feeling of knowing something well.",
+   "tip": ""
+  },
+  {
+   "id": "d4-4-2",
+   "type": "order",
+   "skill": "familiarity",
+   "slide": 4,
+   "source": "extra",
+   "expr": "familiarity",
+   "hl": [
+    "Familiarity"
+   ],
+   "prompt": "Sentence 2 of 3 with \"familiarity\": build it.",
+   "blocks": [
+    "Familiarity with the local culture",
+    "makes it much easier",
+    "to build trust with clients."
+   ],
+   "explain": "familiarity = the comfortable feeling of knowing something well.",
+   "tip": ""
+  },
+  {
+   "id": "d4-4-3",
+   "type": "order",
+   "skill": "familiarity",
+   "slide": 4,
+   "source": "extra",
+   "expr": "familiarity",
+   "hl": [
+    "familiarity"
+   ],
+   "prompt": "Sentence 3 of 3 with \"familiarity\": build it.",
+   "blocks": [
+    "There is a certain comfort",
+    "in the familiarity",
+    "of your old routines."
+   ],
+   "explain": "familiarity = the comfortable feeling of knowing something well.",
+   "tip": ""
+  },
+  {
+   "id": "d4-5-1",
+   "type": "order",
+   "skill": "barge in",
+   "slide": 4,
+   "source": "extra",
+   "expr": "barge in",
+   "hl": [
+    "barge in"
+   ],
+   "prompt": "Sentence 1 of 3 with \"barge in\": build it.",
+   "blocks": [
+    "You can't just barge in",
+    "while I'm on a call",
+    "with a client!"
+   ],
+   "explain": "barge in = enter a room or interrupt suddenly and rudely.",
+   "tip": ""
+  },
+  {
+   "id": "d4-5-2",
+   "type": "order",
+   "skill": "barge in",
+   "slide": 4,
+   "source": "extra",
+   "expr": "barge in",
+   "hl": [
+    "barged into"
+   ],
+   "prompt": "Sentence 2 of 3 with \"barge in\": build it.",
+   "blocks": [
+    "He barged into the meeting",
+    "without apologizing",
+    "and started complaining about the budget."
+   ],
+   "explain": "barge in = enter a room or interrupt suddenly and rudely.",
+   "tip": ""
+  },
+  {
+   "id": "d4-5-3",
+   "type": "order",
+   "skill": "barge in",
+   "slide": 4,
+   "source": "extra",
+   "expr": "barge in",
+   "hl": [
+    "barge in"
+   ],
+   "prompt": "Sentence 3 of 3 with \"barge in\": build it.",
+   "blocks": [
+    "Sorry to barge in,",
+    "but there's an urgent call",
+    "for you at reception."
+   ],
+   "explain": "barge in = enter a room or interrupt suddenly and rudely.",
+   "tip": ""
+  },
+  {
+   "id": "d4-6-1",
+   "type": "order",
+   "skill": "freshen up",
+   "slide": 4,
+   "source": "extra",
+   "expr": "freshen up",
+   "hl": [
+    "freshen up"
+   ],
+   "prompt": "Sentence 1 of 3 with \"freshen up\": build it.",
+   "blocks": [
+    "After a twelve-hour flight,",
+    "all I wanted was",
+    "to freshen up and sleep."
+   ],
+   "explain": "freshen up = wash or change clothes to feel refreshed.",
+   "tip": ""
+  },
+  {
+   "id": "d4-6-2",
+   "type": "order",
+   "skill": "freshen up",
+   "slide": 4,
+   "source": "extra",
+   "expr": "freshen up",
+   "hl": [
+    "freshen up"
+   ],
+   "prompt": "Sentence 2 of 3 with \"freshen up\": build it.",
+   "blocks": [
+    "There's a bathroom upstairs",
+    "if you'd like to freshen up",
+    "before dinner."
+   ],
+   "explain": "freshen up = wash or change clothes to feel refreshed.",
+   "tip": ""
+  },
+  {
+   "id": "d4-6-3",
+   "type": "order",
+   "skill": "freshen up",
+   "slide": 4,
+   "source": "extra",
+   "expr": "freshen up",
+   "hl": [
+    "freshen up"
+   ],
+   "prompt": "Sentence 3 of 3 with \"freshen up\": build it.",
+   "blocks": [
+    "She had just enough time",
+    "to freshen up",
+    "before the interview started."
+   ],
+   "explain": "freshen up = wash or change clothes to feel refreshed.",
+   "tip": ""
+  },
+  {
+   "id": "d4-7-1",
+   "type": "order",
+   "skill": "be full of questions",
+   "slide": 4,
+   "source": "extra",
+   "expr": "be full of questions",
+   "hl": [
+    "full of questions"
+   ],
+   "prompt": "Sentence 1 of 3 with \"be full of questions\": build it.",
+   "blocks": [
+    "The new interns were full of questions",
+    "about how decisions",
+    "are made in the company."
+   ],
+   "explain": "be full of questions = be very curious and ask many questions.",
+   "tip": ""
+  },
+  {
+   "id": "d4-7-2",
+   "type": "order",
+   "skill": "be full of questions",
+   "slide": 4,
+   "source": "extra",
+   "expr": "be full of questions",
+   "hl": [
+    "full of questions"
+   ],
+   "prompt": "Sentence 2 of 3 with \"be full of questions\": build it.",
+   "blocks": [
+    "Children who change schools",
+    "are usually full of questions",
+    "during the first weeks."
+   ],
+   "explain": "be full of questions = be very curious and ask many questions.",
+   "tip": ""
+  },
+  {
+   "id": "d4-7-3",
+   "type": "order",
+   "skill": "be full of questions",
+   "slide": 4,
+   "source": "extra",
+   "expr": "be full of questions",
+   "hl": [
+    "full of questions"
+   ],
+   "prompt": "Sentence 3 of 3 with \"be full of questions\": build it.",
+   "blocks": [
+    "After the presentation,",
+    "the audience was so full of questions",
+    "that we ran out of time."
+   ],
+   "explain": "be full of questions = be very curious and ask many questions.",
+   "tip": ""
+  },
+  {
+   "id": "d4-8-1",
+   "type": "order",
+   "skill": "see someone grow old",
+   "slide": 4,
+   "source": "extra",
+   "expr": "see someone grow old",
+   "hl": [
+    "see your parents grow old"
+   ],
+   "prompt": "Sentence 1 of 3 with \"see someone grow old\": build it.",
+   "blocks": [
+    "Living abroad means you may not see your parents grow old,",
+    "which is the hardest part",
+    "for many immigrants."
+   ],
+   "explain": "see someone grow old = watch someone getting older over time.",
+   "tip": ""
+  },
+  {
+   "id": "d4-8-2",
+   "type": "order",
+   "skill": "see someone grow old",
+   "slide": 4,
+   "source": "extra",
+   "expr": "see someone grow old",
+   "hl": [
+    "see her parents grow old"
+   ],
+   "prompt": "Sentence 2 of 3 with \"see someone grow old\": build it.",
+   "blocks": [
+    "She moved back home",
+    "because she wanted to see her parents grow old",
+    "close to her."
+   ],
+   "explain": "see someone grow old = watch someone getting older over time.",
+   "tip": ""
+  },
+  {
+   "id": "d4-8-3",
+   "type": "order",
+   "skill": "see someone grow old",
+   "slide": 4,
+   "source": "extra",
+   "expr": "see someone grow old",
+   "hl": [
+    "see someone you love grow old"
+   ],
+   "prompt": "Sentence 3 of 3 with \"see someone grow old\": build it.",
+   "blocks": [
+    "Few things are as painful",
+    "as not being able to",
+    "see someone you love grow old."
+   ],
+   "explain": "see someone grow old = watch someone getting older over time.",
+   "tip": ""
+  }
  ]
 }

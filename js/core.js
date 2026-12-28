@@ -1,6 +1,6 @@
 // Lógica pura do app (sem DOM). Testada em tests/core.test.js.
 
-export const APP_VERSION = '7.1.0';
+export const APP_VERSION = '7.2.0';
 export const DAILY_GOAL = 10;      // exercícios por dia (ajustável em Settings)
 export const BACKLOG_CAP_DAYS = 3;  // o acumulado para em 3 dias de meta, para não virar uma montanha
 export const STATE_VERSION = 6;
@@ -219,9 +219,21 @@ export function latestAnswers(ps) {
 
 // Sessão de até SESSION_SIZE exercícios do banco: primeiro os nunca feitos, depois os errados na última vez, depois o resto.
 // ids: exercícios escolhidos, sem sorteio. mode "redo" (refazer, na ordem dada) ou "slide" (prática da lâmina, embaralhada).
+// Todos os itens praticáveis: banco da lição + "3 sentences" por expressão (drills, fora do banco e do PDF).
+export const allItems = lesson => [...(lesson.practice || []), ...(lesson.drills || [])];
+// 3 frases para montar de uma expressão da lâmina (pedido de 28/12: a professora pede 2–3 frases por expressão).
+export const drillItems = (lesson, n, expr = null) => (lesson.drills || []).filter(d => d.slide === n && (expr == null || d.expr === expr));
+export function drillSummary(ps, n, expr) {
+  const runs = ((ps && ps.runs) || []).filter(r => r.mode === 'drill' && r.slide === n && r.expr === expr);
+  if (!runs.length) return null;
+  const last = runs[runs.length - 1];
+  return { ok: last.ok, n: last.n, count: runs.length };
+}
+
 export function startRun(lesson, ps, rnd = Math.random, ids = null, mode = 'redo', slide = null) {
   if (Array.isArray(ids) && ids.length) {
-    let order = ids.filter(id => lesson.practice.some(p => p.id === id));
+    const all = allItems(lesson);
+    let order = ids.filter(id => all.some(p => p.id === id));
     if (mode === 'slide') order = shuffledOrder(order.length, rnd).map(i => order[i]);
     ps.current = { order, pos: 0, answers: {}, startedAt: Date.now(), mode };
     if (slide != null) ps.current.slide = slide;
@@ -264,11 +276,12 @@ export function lessonNotes(state, lessonId) {
 }
 
 export function runScore(lesson, answers) {
-  const ids = Object.keys(answers).filter(id => lesson.practice.some(p => p.id === id));
+  const all = allItems(lesson);
+  const ids = Object.keys(answers).filter(id => all.some(p => p.id === id));
   const ok = ids.filter(id => answers[id].ok).length;
   const bySkill = {};
   for (const id of ids) {
-    const item = lesson.practice.find(p => p.id === id);
+    const item = all.find(p => p.id === id);
     const b = bySkill[item.skill] || (bySkill[item.skill] = { ok: 0, n: 0 });
     b.n++; if (answers[id].ok) b.ok++;
   }
@@ -280,6 +293,7 @@ export function finishRun(lesson, ps, now = Date.now()) {
   const run = { ts: now, ok: sc.ok, n: sc.n, pct: sc.pct, answers: ps.current.answers, order: ps.current.order };
   if (ps.current.mode) run.mode = ps.current.mode;
   if (ps.current.slide != null) run.slide = ps.current.slide;
+  if (ps.current.expr != null) run.expr = ps.current.expr;
   ps.runs.push(run);
   ps.current = null;
   return run;

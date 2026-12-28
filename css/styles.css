@@ -365,3 +365,10 @@ mark.xp { background: #DCEBFA; color: #1F4E79; font-weight: 800; border-radius: 
 .x-ex { font-size: 14.5px; color: var(--en); margin-top: 2px; }
 .reading p.en-text { margin: 0 0 12px; line-height: 1.6; }
 @media print { .pt-ref, .x-pt { display: none; } }
+
+/* v7.2: 3 frases por expressão */
+.drill-list { list-style: none; padding: 0; margin: 10px 0 0; }
+.drill-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--border); }
+.drill-row .x-en { flex: 1; }
+.drill-score { font-size: 14px; font-weight: 700; color: var(--mid); }
+.drill-score.ok { color: var(--ok); }

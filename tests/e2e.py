@@ -218,6 +218,28 @@ with sync_playwright() as p:
     check(today_n > 20, f"respostas de hoje contadas na meta ({today_n})")
     shot(page, "11-home-daily")
 
+    if L.get("drills"):
+        print("3 frases por expressão")
+        P.update({d["id"]: d for d in L["drills"]})
+        d0 = L["drills"][0]
+        page.goto(f"{BASE}#/lesson/{LID}/slide/{d0['slide']}"); page.wait_for_selector(".drill-card")
+        nexp = len({d["expr"] for d in L["drills"] if d["slide"] == d0["slide"]})
+        check(page.locator(".drill-row").count() == nexp, f"uma linha por expressão ({nexp})")
+        for wrong_k, expect in ((1, "2 of 3 correct"), (None, "3 of 3 correct")):
+            page.locator(".drill-row").first.locator("button").click(); page.wait_for_selector(".prompt")
+            check("3 sentences · 1/3" in page.inner_text(".count"), "rodada com as 3 frases da expressão")
+            for k in range(3):
+                page.wait_for_selector(".prompt"); answer_current(k == wrong_k); page.click("[data-action=p-next]")
+            page.wait_for_selector(".score-card")
+            check(expect in page.inner_text(".score-card"), f"resultado: {expect}")
+            if wrong_k is not None:
+                check(page.locator(".err").count() == 1, "mostra a frase errada corrigida")
+                shot(page, "13-drill-result")
+            page.click("a:has-text('Back to slide')"); page.wait_for_selector(".drill-card")
+        check("3/3" in page.locator(".drill-row").first.inner_text(), "placar 3/3 na lâmina após refazer")
+        shot(page, "14-drill-card")
+        page.goto(BASE); page.wait_for_selector(".hero")
+
     has_open = any(i.get("ex") for s in L["slides"] for i in s["items"])
     if any(x["source"] == "teacher" for x in P.values()) or has_open:
         print("Página para a professora")

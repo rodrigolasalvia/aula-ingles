@@ -3,6 +3,7 @@ import {
   isCorrect, sentenceOf, scramble, looksLikeBackup, practiceState, checkPractice, correctAnswer, startRun,
   recordPractice, runScore, finishRun, practiceSummary, shuffledOrder, SESSION_SIZE, blankCount, blankHints,
   latestAnswers, givenText, bankCoverage, lessonNotes, highlightParts, slideItems, slideSummary, dailyState,
+  allItems, drillItems, drillSummary,
   bumpDaily, dailyStatus, BACKLOG_CAP_DAYS,
 } from './core.js';
 import {
@@ -300,6 +301,7 @@ function drawSlide(scrollToActive = false) {
     <div class="bar"><span data-w="${Math.round((c / slide.items.length) * 100)}"></span></div>
     <ol class="qlist">${cards}</ol>
     ${slidePracticeCard(lesson, slide)}
+    ${drillCard(lesson, slide)}
     ${c === slide.items.length ? `<div class="card done-card small"><p class="big-check">${ICON.check}</p>
       <p><strong>Slide ${slide.n} done.</strong> Your answers stay here for class. Tap "Try without looking" to practise speaking.</p>
       ${nextS ? `<a class="btn btn-wide" href="#/lesson/${lesson.id}/slide/${nextS.n}">Next: Slide ${nextS.n}</a>` : `<a class="btn btn-wide" href="#/lesson/${lesson.id}">Back to the lesson</a>`}
@@ -309,6 +311,23 @@ function drawSlide(scrollToActive = false) {
   if (scrollToActive && active != null) {
     document.getElementById(`q-${slide.items[active].id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
+}
+
+// 3 frases B2–C1 por expressão, montadas em blocos (a professora pede 2–3 frases por expressão).
+function drillCard(lesson, slide) {
+  const exprs = (slide.expressions || []).map(x => x.en).filter(e => drillItems(lesson, slide.n, e).length);
+  if (!exprs.length) return '';
+  const ps = practiceState(state, lesson.id);
+  const rows = exprs.map(e => {
+    const s = drillSummary(ps, slide.n, e);
+    return `<li class="drill-row"><span class="x-en">${esc(e)}</span>
+      ${s ? `<span class="drill-score ${s.ok === s.n ? 'ok' : ''}">${s.ok}/${s.n}</span>` : ''}
+      <button class="btn btn-small ${s ? 'btn-ghost' : ''}" data-action="drill" data-slide="${slide.n}" data-expr="${esc(e)}">${s ? 'Again' : 'Build 3 sentences'}</button></li>`;
+  }).join('');
+  return `<div class="card drill-card" id="drills">
+    <h2 class="card-title">3 sentences for each expression</h2>
+    <p class="hint">Your teacher asks for 2–3 sentences per expression. Build each B2–C1 sentence from the blocks, then say it out loud.</p>
+    <ul class="drill-list">${rows}</ul></div>`;
 }
 
 function slidePracticeCard(lesson, slide) {
@@ -334,9 +353,9 @@ let pview = null; // { lesson, ps, item, typed, perm, picked }
 function renderPractice(lesson) {
   setTab('lessons');
   const ps = practiceState(state, lesson.id);
-  if (!ps.current || ps.current.order.some(id => !lesson.practice.some(p => p.id === id))) { startRun(lesson, ps); save(); }
+  if (!ps.current || ps.current.order.some(id => !allItems(lesson).some(p => p.id === id))) { startRun(lesson, ps); save(); }
   if (ps.current.pos >= ps.current.order.length) { finishRun(lesson, ps); save(); location.replace(`#/lesson/${lesson.id}/practice/result`); return; }
-  const item = lesson.practice.find(p => p.id === ps.current.order[ps.current.pos]);
+  const item = allItems(lesson).find(p => p.id === ps.current.order[ps.current.pos]);
   pview = { lesson, ps, item, typed: item.type === 'fix' ? item.prompt : item.type === 'gap' ? Array(blankCount(item)).fill('') : '', picked: [],
     perm: item.type === 'order' ? scramble(item.blocks) : item.type === 'mc' ? shuffledOrder(item.options.length) : [] };
   drawPractice();
@@ -375,7 +394,7 @@ function drawPractice() {
   const right = correctAnswer(item);
   const canCheck = item.type === 'order' ? picked.length === item.blocks.length : item.type !== 'mc';
   main.innerHTML = `
-    <div class="s-top"><a class="back" href="#/lesson/${lesson.id}${cur.mode === 'redo' ? '/teacher' : cur.mode === 'slide' ? `/slide/${cur.slide}` : ''}">← ${cur.mode === 'redo' ? 'My answers' : cur.mode === 'slide' ? `Slide ${cur.slide}` : `Lesson ${lesson.number}`}</a><span class="count">${cur.mode === 'redo' ? 'Redo' : cur.mode === 'slide' ? `Slide ${cur.slide} practice` : 'Review'} · ${cur.pos + 1}/${n}</span></div>
+    <div class="s-top"><a class="back" href="#/lesson/${lesson.id}${cur.mode === 'redo' ? '/teacher' : (cur.mode === 'slide' || cur.mode === 'drill') ? `/slide/${cur.slide}` : ''}">← ${cur.mode === 'redo' ? 'My answers' : (cur.mode === 'slide' || cur.mode === 'drill') ? `Slide ${cur.slide}` : `Lesson ${lesson.number}`}</a><span class="count">${cur.mode === 'redo' ? 'Redo' : cur.mode === 'slide' ? `Slide ${cur.slide} practice` : cur.mode === 'drill' ? '3 sentences' : 'Review'} · ${cur.pos + 1}/${n}</span></div>
     <div class="bar"><span data-w="${Math.round((done / n) * 100)}"></span></div>
     <p class="tag">${esc(item.skill)} · Slide ${item.slide}${item.source === 'teacher' ? ' · <span class="teacher">From your teacher</span>' : ''}</p>
     <p class="instr">${esc(item.task || INSTR[item.type])}${item.strict ? ' · <span class="strict">Capital letters and punctuation count</span>' : ''}</p>
@@ -400,15 +419,16 @@ function renderPracticeResult(lesson) {
   const sc = runScore(lesson, run.answers);
   const sum = practiceSummary(ps);
   const redo = run.mode === 'redo';
-  const sp = run.mode === 'slide' ? run.slide : null;
-  const ssum = sp != null ? slideSummary(ps, sp) : null;
-  const wrong = lesson.practice.filter(p => run.answers[p.id] && !run.answers[p.id].ok);
+  const drill = run.mode === 'drill';
+  const sp = run.mode === 'slide' || drill ? run.slide : null;
+  const ssum = sp != null && !drill ? slideSummary(ps, sp) : null;
+  const wrong = allItems(lesson).filter(p => run.answers[p.id] && !run.answers[p.id].ok);
   const skills = Object.entries(sc.bySkill).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n);
   const weak = skills.filter(([, v]) => v.ok < v.n).map(([k]) => k);
   main.innerHTML = `
     <a class="back" href="#/lesson/${lesson.id}">← Lesson ${lesson.number}</a>
     <div class="card score-card">
-      <p class="eyebrow">${redo ? 'Redo result' : sp != null ? `Slide ${sp} practice` : 'Review result'}</p>
+      <p class="eyebrow">${redo ? 'Redo result' : drill ? `3 sentences · ${esc(run.expr)}` : sp != null ? `Slide ${sp} practice` : 'Review result'}</p>
       <p class="score">${sc.pct}%</p>
       <p class="hint">${sc.ok} of ${sc.n} correct${sp != null && ssum ? ` · Best: ${ssum.best}%` : !redo && sp == null && sum ? ` · Best: ${sum.best}%` : ''}${redo ? ' · Your new answers replaced the old ones.' : ''}</p>
       ${skills.map(([k, v]) => { const pc = Math.round((v.ok / v.n) * 100); return `<div class="tagbar"><span>${esc(k)}</span><span class="tb"><span class="${pc >= 80 ? 'ok' : pc < 60 ? 'bad' : 'mid'}" data-w="${pc}"></span></span><span>${v.ok}/${v.n}</span></div>`; }).join('')}
@@ -417,7 +437,10 @@ function renderPracticeResult(lesson) {
       <p>${weak.length ? `Review: <strong>${weak.map(esc).join(', ')}</strong>.` : 'Everything right. Now say the answers out loud on each slide.'}</p></div>
     ${wrong.length ? `<div class="card"><h2 class="card-title">Your mistakes</h2>${wrong.map(p => `<div class="err">
       <p class="tag">${esc(p.skill)}</p><p class="good-txt">${esc(correctAnswer(p))}</p><p class="hint">${esc(p.explain)}</p></div>`).join('')}</div>` : ''}
-    ${sp != null
+    ${drill
+      ? `<a class="btn btn-wide" href="#/lesson/${lesson.id}/slide/${sp}">Back to slide ${sp}</a>
+         <button class="btn btn-ghost btn-wide" data-action="drill" data-slide="${sp}" data-expr="${esc(run.expr)}">Build these 3 again</button>`
+      : sp != null
       ? `<a class="btn btn-wide" href="#/lesson/${lesson.id}/slide/${sp}">Back to slide ${sp}</a>
          <button class="btn btn-ghost btn-wide" data-action="slide-practice" data-slide="${sp}">Practice this slide again</button>`
       : redo
@@ -581,6 +604,19 @@ main.addEventListener('click', async e => {
     if (ps.current && Object.keys(ps.current.answers).length && ps.current.mode !== 'redo'
       && !confirm('You have a practice round in progress. Leave it and redo these exercises?')) return;
     startRun(lesson, ps, Math.random, ids); save();
+    const target = `#/lesson/${lesson.id}/practice`;
+    if (location.hash === target) route(); else location.hash = target;
+    return;
+  }
+  if (a === 'drill') {
+    const id = location.hash.split('/')[2];
+    const lesson = await getLesson(id);
+    const ps = practiceState(state, lesson.id);
+    const n = Number(el.dataset.slide), expr = el.dataset.expr;
+    if (ps.current && Object.keys(ps.current.answers).length && !(ps.current.mode === 'drill' && ps.current.expr === expr)
+      && !confirm('You have another practice round in progress. Leave it and build these sentences?')) return;
+    startRun(lesson, ps, Math.random, drillItems(lesson, n, expr).map(p => p.id), 'drill', n);
+    ps.current.expr = expr; save();
     const target = `#/lesson/${lesson.id}/practice`;
     if (location.hash === target) route(); else location.hash = target;
     return;
