@@ -225,6 +225,7 @@ function activate(i) {
   view.perm = i == null ? [] : scramble(view.slide.items[i].blocks);
 }
 
+let focusX = null; // expressão para mostrar ao voltar da rodada de 3 frases
 let focusQ = null; // pergunta para abrir direto ao chegar na lâmina (vinda do "Redo" da página da professora)
 
 function renderSlide(lesson, slide) {
@@ -234,6 +235,12 @@ function renderSlide(lesson, slide) {
   focusQ = null;
   activate(want != null && want >= 0 ? want : firstPending(slide, slideProgress(state, lesson.id)));
   drawSlide(want != null && want >= 0);
+  if (focusX && focusX.startsWith(`${slide.n}|`)) {
+    const i = slide.expressions.findIndex(x => x.en === focusX.slice(String(slide.n).length + 1));
+    const el = document.getElementById(`x-${slide.n}-${i}`);
+    if (el) el.scrollIntoView({ block: 'start' });
+  }
+  focusX = null;
 }
 
 function builder(item) {
@@ -286,7 +293,7 @@ function drawSlide(scrollToActive = false) {
       <summary>Understand the slide</summary>
       <p class="en-text">${esc(slide.summary)}</p>${listen(slide.summary)}
       ${slide.summary_pt ? `<p class="pt-ref"><span class="pt-tag">PT</span>${esc(slide.summary_pt)}</p>` : ''}
-      <ul class="xlist">${slide.expressions.map(x => `<li><span class="x-en">${esc(x.en)}</span><span class="x-m">${esc(x.meaning)}</span>${x.pt ? `<span class="x-pt"><span class="pt-tag">PT</span>${esc(x.pt)}</span>` : ''}${x.example ? `<span class="x-ex">“${esc(x.example)}”</span>` : ''}</li>`).join('')}</ul>
+      ${hasDrills(lesson, slide) ? '' : `<ul class="xlist">${slide.expressions.map(x => `<li><span class="x-en">${esc(x.en)}</span><span class="x-m">${esc(x.meaning)}</span>${x.pt ? `<span class="x-pt"><span class="pt-tag">PT</span>${esc(x.pt)}</span>` : ''}${x.example ? `<span class="x-ex">“${esc(x.example)}”</span>` : ''}</li>`).join('')}</ul>`}
     </details>
     ${slide.text ? `<details class="card reading" ${c === 0 ? 'open' : ''}>
       <summary>Read the text${slide.text_title ? `: ${esc(slide.text_title)}` : ''}</summary>
@@ -294,14 +301,14 @@ function drawSlide(scrollToActive = false) {
       ${listen(slide.text.join(' '))}
     </details>` : ''}
 
+    ${exprCards(lesson, slide)}
     <div class="list-head">
-      <h2 class="section-title">Your answers · ${c}/${slide.items.length}</h2>
+      <h2 class="section-title">${hasDrills(lesson, slide) ? 'Questions from the slide' : 'Your answers'} · ${c}/${slide.items.length}</h2>
       ${c ? `<button class="btn btn-small btn-ghost" data-action="${hidden ? 'show' : 'hide'}">${hidden ? 'Show answers' : 'Try without looking'}</button>` : ''}
     </div>
     <div class="bar"><span data-w="${Math.round((c / slide.items.length) * 100)}"></span></div>
     <ol class="qlist">${cards}</ol>
     ${slidePracticeCard(lesson, slide)}
-    ${drillCard(lesson, slide)}
     ${c === slide.items.length ? `<div class="card done-card small"><p class="big-check">${ICON.check}</p>
       <p><strong>Slide ${slide.n} done.</strong> Your answers stay here for class. Tap "Try without looking" to practise speaking.</p>
       ${nextS ? `<a class="btn btn-wide" href="#/lesson/${lesson.id}/slide/${nextS.n}">Next: Slide ${nextS.n}</a>` : `<a class="btn btn-wide" href="#/lesson/${lesson.id}">Back to the lesson</a>`}
@@ -313,27 +320,36 @@ function drawSlide(scrollToActive = false) {
   }
 }
 
-// 3 frases B2–C1 por expressão, montadas em blocos (a professora pede 2–3 frases por expressão).
-function drillCard(lesson, slide) {
-  const exprs = (slide.expressions || []).map(x => x.en).filter(e => drillItems(lesson, slide.n, e).length);
-  if (!exprs.length) return '';
-  const ps = practiceState(state, lesson.id);
-  const rows = exprs.map(e => {
-    const s = drillSummary(ps, slide.n, e);
-    // Depois de montar, as 3 frases ficam salvas abaixo da expressão (pedido de 28/12), com ✓/✗ da última vez.
-    const built = s ? `<ol class="drill-sents">${drillItems(lesson, slide.n, e).map(d => {
-      const txt = sentenceOf(d.blocks), a = s.answers[d.id];
-      return `<li class="${a ? (a.ok ? 'ok' : 'bad') : ''}"><span class="drill-mark">${a ? (a.ok ? '✓' : '✗') : '·'}</span>
-        <span class="drill-txt">${hi(txt, d.hl)}</span>${listen(txt)}</li>`;
-    }).join('')}</ol>` : '';
-    return `<li class="drill-item"><div class="drill-row"><span class="x-en">${esc(e)}</span>
+// Lâmina com expressões: um cartão por expressão com tudo junto (pedido de 28/12: nada espalhado pela tela).
+// Explicação (inglês + PT) → exemplo com Listen → 3 frases B2–C1 para montar, que ficam salvas ali mesmo.
+const hasDrills = (lesson, slide) => (slide.expressions || []).some(x => drillItems(lesson, slide.n, x.en).length);
+
+function drillBlock(lesson, slide, e) {
+  const items = drillItems(lesson, slide.n, e);
+  if (!items.length) return '';
+  const s = drillSummary(practiceState(state, lesson.id), slide.n, e);
+  const built = s ? `<ol class="drill-sents">${items.map(d => {
+    const txt = sentenceOf(d.blocks), a = s.answers[d.id];
+    return `<li class="${a ? (a.ok ? 'ok' : 'bad') : ''}"><span class="drill-mark">${a ? (a.ok ? '✓' : '✗') : '·'}</span>
+      <span class="drill-txt">${hi(txt, d.hl)}</span>${listen(txt, true)}</li>`;
+  }).join('')}</ol>` : '';
+  return `<div class="drill-box"><div class="drill-row"><span class="drill-label">Your 3 sentences</span>
       ${s ? `<span class="drill-score ${s.ok === s.n ? 'ok' : ''}">${s.ok}/${s.n}</span>` : ''}
-      <button class="btn btn-small ${s ? 'btn-ghost' : ''}" data-action="drill" data-slide="${slide.n}" data-expr="${esc(e)}">${s ? 'Build again' : 'Build 3 sentences'}</button></div>${built}</li>`;
-  }).join('');
-  return `<div class="card drill-card" id="drills">
-    <h2 class="card-title">3 sentences for each expression</h2>
-    <p class="hint">Your teacher asks for 2–3 sentences per expression. Build each B2–C1 sentence from the blocks. Once built, your 3 sentences stay here to read, listen to and say out loud.</p>
-    <ul class="drill-list">${rows}</ul></div>`;
+      <button class="btn btn-small ${s ? 'btn-ghost' : ''}" data-action="drill" data-slide="${slide.n}" data-expr="${esc(e)}">${s ? 'Build again' : 'Build 3 sentences'}</button></div>
+    ${built || '<p class="hint">Build them from the blocks. They stay here afterwards.</p>'}</div>`;
+}
+
+function exprCards(lesson, slide) {
+  if (!hasDrills(lesson, slide)) return '';
+  const ps = practiceState(state, lesson.id);
+  const done = slide.expressions.filter(x => drillSummary(ps, slide.n, x.en)).length;
+  return `<div class="list-head"><h2 class="section-title">Expressions · ${done}/${slide.expressions.length}</h2></div>
+    <ol class="xcards">${slide.expressions.map((x, i) => `<li class="card xcard" id="x-${slide.n}-${i}">
+      <p class="xc-head"><span class="qn">${i + 1}</span><span class="x-en">${esc(x.en)}</span></p>
+      <p class="x-m">${esc(x.meaning)}</p>
+      ${x.pt ? `<p class="x-pt"><span class="pt-tag">PT</span>${esc(x.pt)}</p>` : ''}
+      ${x.example ? `<p class="x-ex">“${hi(x.example, x.ex_hl || [])}”</p>${listen(x.example, true)}` : ''}
+      ${drillBlock(lesson, slide, x.en)}</li>`).join('')}</ol>`;
 }
 
 function slidePracticeCard(lesson, slide) {
@@ -622,6 +638,7 @@ main.addEventListener('click', async e => {
     if (ps.current && Object.keys(ps.current.answers).length && !(ps.current.mode === 'drill' && ps.current.expr === expr)
       && !confirm('You have another practice round in progress. Leave it and build these sentences?')) return;
     startRun(lesson, ps, Math.random, drillItems(lesson, n, expr).map(p => p.id), 'drill', n);
+    focusX = `${n}|${expr}`;
     ps.current.expr = expr; save();
     const target = `#/lesson/${lesson.id}/practice`;
     if (location.hash === target) route(); else location.hash = target;

@@ -379,3 +379,13 @@ mark.xp { background: #DCEBFA; color: #1F4E79; font-weight: 800; border-radius: 
 .drill-mark { font-weight: 700; color: var(--muted); }
 .drill-sents li.ok .drill-mark { color: var(--ok); }
 .drill-sents li.bad .drill-mark { color: var(--bad, #a33); }
+/* v7.3: um cartão por expressão (explicação + exemplo + 3 frases) */
+.xcards { list-style: none; padding: 0; margin: 0 0 18px; }
+.xcard { margin-bottom: 12px; }
+.xcard .xc-head { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; }
+.xcard .xc-head .x-en { font-size: 19px; font-weight: 700; color: var(--en); }
+.xcard .x-m { margin: 0 0 4px; font-size: 16px; }
+.xcard .x-pt { display: block; margin: 0 0 8px; }
+.xcard .x-ex { margin: 6px 0 2px; font-size: 15.5px; font-style: italic; }
+.drill-box { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.drill-label { flex: 1; font-weight: 700; font-size: 14.5px; }

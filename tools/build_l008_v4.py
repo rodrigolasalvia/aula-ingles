@@ -499,6 +499,21 @@ def build_drills():
 
 DRILLS = build_drills()
 
+# Destaque da expressão dentro da frase de exemplo (cartão da expressão)
+EX_HL = {
+  "be on top of each other": ["on top of each other"], "be on your own": ["on my own"], "be born and raised": ["born and raised"],
+  "throw open your arms": ["threw open its arms"], "be a target": ["a target"], "scared to death": ["scared to death"],
+  "genuinely": ["genuinely"], "work something out": ["work something out"],
+  "short notice": ["at short notice"], "rough calculations": ["rough calculations"], "in installments": ["in installments"],
+  "familiarity": ["familiarity"], "barge in": ["barged in"], "freshen up": ["freshen up"],
+  "be full of questions": ["full of questions"], "see someone grow old": ["see her mother grow old"],
+}
+for _s in SLIDES:
+    for _x in _s["expressions"]:
+        if _x.get("example") and _x["en"] in EX_HL:
+            _x["ex_hl"] = [h for h in EX_HL[_x["en"]] if h in _x["example"]]
+            assert _x["ex_hl"], _x
+
 # Ajuste de 21/12 (pedido dele): português só nas expressões/phrasal verbs (pt + gloss).
 # Resumo da lâmina e perguntas ficam só em inglês; as traduções acima são descartadas aqui.
 for _s in SLIDES:

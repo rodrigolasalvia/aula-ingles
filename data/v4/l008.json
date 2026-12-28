@@ -200,49 +200,73 @@
      "en": "be on top of each other",
      "meaning": "live or work in a very small, crowded space.",
      "pt": "viver apertados, um em cima do outro",
-     "example": "There are five of us in this small apartment. We're practically on top of each other."
+     "example": "There are five of us in this small apartment. We're practically on top of each other.",
+     "ex_hl": [
+      "on top of each other"
+     ]
     },
     {
      "en": "be on your own",
      "meaning": "be alone, without help or company.",
      "pt": "estar sozinho, por conta própria",
-     "example": "When I first moved here, I was on my own."
+     "example": "When I first moved here, I was on my own.",
+     "ex_hl": [
+      "on my own"
+     ]
     },
     {
      "en": "be born and raised",
      "meaning": "be born and grow up in the same place.",
      "pt": "nascido e criado",
-     "example": "She was born and raised in this city."
+     "example": "She was born and raised in this city.",
+     "ex_hl": [
+      "born and raised"
+     ]
     },
     {
      "en": "throw open your arms",
      "meaning": "welcome someone warmly and with enthusiasm.",
      "pt": "receber de braços abertos",
-     "example": "The community threw open its arms to the new families."
+     "example": "The community threw open its arms to the new families.",
+     "ex_hl": [
+      "threw open its arms"
+     ]
     },
     {
      "en": "be a target",
      "meaning": "be the person or group that is attacked or criticized.",
      "pt": "ser alvo (de críticas, ataques)",
-     "example": "After the debate, immigrants became a target of public criticism."
+     "example": "After the debate, immigrants became a target of public criticism.",
+     "ex_hl": [
+      "a target"
+     ]
     },
     {
      "en": "scared to death",
      "meaning": "extremely frightened or worried.",
      "pt": "morrendo de medo",
-     "example": "He was scared to death about starting a new life."
+     "example": "He was scared to death about starting a new life.",
+     "ex_hl": [
+      "scared to death"
+     ]
     },
     {
      "en": "genuinely",
      "meaning": "really and sincerely, not pretending.",
      "pt": "genuinamente, de verdade",
-     "example": "She genuinely wanted to help her friend."
+     "example": "She genuinely wanted to help her friend.",
+     "ex_hl": [
+      "genuinely"
+     ]
     },
     {
      "en": "work something out",
      "meaning": "find a solution to a problem or a disagreement.",
      "pt": "resolver, chegar a um acordo",
-     "example": "They disagreed, but they tried to work something out."
+     "example": "They disagreed, but they tried to work something out.",
+     "ex_hl": [
+      "work something out"
+     ]
     }
    ],
    "items": [
@@ -475,49 +499,73 @@
      "en": "short notice",
      "meaning": "with very little time to prepare.",
      "pt": "em cima da hora, de última hora",
-     "example": "When Leila and her mother relocated to London at short notice, they had little time to prepare."
+     "example": "When Leila and her mother relocated to London at short notice, they had little time to prepare.",
+     "ex_hl": [
+      "at short notice"
+     ]
     },
     {
      "en": "rough calculations",
      "meaning": "approximate estimates or figures.",
      "pt": "cálculos aproximados, por alto",
-     "example": "According to Leila's rough calculations, their savings would barely cover the rent."
+     "example": "According to Leila's rough calculations, their savings would barely cover the rent.",
+     "ex_hl": [
+      "rough calculations"
+     ]
     },
     {
      "en": "in installments",
      "meaning": "through several smaller payments.",
      "pt": "em parcelas, parcelado",
-     "example": "Even basic household items had to be purchased in installments."
+     "example": "Even basic household items had to be purchased in installments.",
+     "ex_hl": [
+      "in installments"
+     ]
     },
     {
      "en": "familiarity",
      "meaning": "the comfortable feeling of knowing something well.",
      "pt": "familiaridade",
-     "example": "She tried to create a sense of familiarity by decorating the apartment with family photographs."
+     "example": "She tried to create a sense of familiarity by decorating the apartment with family photographs.",
+     "ex_hl": [
+      "familiarity"
+     ]
     },
     {
      "en": "barge in",
      "meaning": "enter a room or interrupt suddenly and rudely.",
      "pt": "entrar de repente, irromper",
-     "example": "Her mother suddenly barged in without knocking."
+     "example": "Her mother suddenly barged in without knocking.",
+     "ex_hl": [
+      "barged in"
+     ]
     },
     {
      "en": "freshen up",
      "meaning": "wash or change clothes to feel refreshed.",
      "pt": "se arrumar, dar uma refrescada",
-     "example": "After taking a moment to freshen up, Leila returned."
+     "example": "After taking a moment to freshen up, Leila returned.",
+     "ex_hl": [
+      "freshen up"
+     ]
     },
     {
      "en": "be full of questions",
      "meaning": "be very curious and ask many questions.",
      "pt": "estar cheio de perguntas",
-     "example": "Her daughter had been full of questions since their arrival."
+     "example": "Her daughter had been full of questions since their arrival.",
+     "ex_hl": [
+      "full of questions"
+     ]
     },
     {
      "en": "see someone grow old",
      "meaning": "watch someone getting older over time.",
      "pt": "ver alguém envelhecer",
-     "example": "More than anything, she wanted to see her mother grow old surrounded by familiar faces."
+     "example": "More than anything, she wanted to see her mother grow old surrounded by familiar faces.",
+     "ex_hl": [
+      "see her mother grow old"
+     ]
     }
    ],
    "items": [
