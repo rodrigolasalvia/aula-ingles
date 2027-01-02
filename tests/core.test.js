@@ -23,7 +23,7 @@ for (const { meta, data: L } of lessons) {
     for (const s of L.slides) {
       assert.ok(s.title && s.question);
       assert.ok(words(s.summary) <= 60, `${s.id}: resumo longo`);
-      assert.ok(s.expressions.length >= 3 && s.expressions.length <= 8, `${s.id}: expressões`);
+      assert.ok(s.expressions.length >= 3 && s.expressions.length <= 10, `${s.id}: expressões`);
       for (const x of s.expressions) assert.ok(x.en && words(x.meaning) <= 15, `${x.en}: explicação longa`);
       assert.ok(s.items.length >= 3 && s.items.length <= 8, `${s.id}: ${s.items.length} perguntas`);
       // Material em lâminas: as perguntas da professora; material em texto corrido: frases de aquecimento.

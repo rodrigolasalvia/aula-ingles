@@ -1,0 +1,2413 @@
+{
+ "id": "l009",
+ "number": 9,
+ "date": "2027-01-02",
+ "format": 4,
+ "title": "The Brain Challenge",
+ "subtitle": "7 daily habits · The science of mental performance",
+ "level": "C1 Speaking & Vocabulary",
+ "source": "7_Daily_Habits.pdf",
+ "exercises": {
+  "1": {
+   "1": "Think deeper",
+   "2": "Speaking challenge (60 seconds)"
+  },
+  "2": {
+   "1": "2. Match the meaning",
+   "2": "3. Activate your vocabulary"
+  },
+  "3": {
+   "1": "2. Context challenge",
+   "2": "3. The 3-minute speaking challenge"
+  },
+  "4": {
+   "1": "Your 5-minute speech"
+  },
+  "5": {
+   "1": "Part 1 – True or false?",
+   "2": "Part 2 – Listening comprehension"
+  }
+ },
+ "slides": [
+  {
+   "id": "s1",
+   "n": 1,
+   "title": "The Brain Challenge",
+   "question": "Can you actually train your brain to perform better?",
+   "summary": "The science of mental performance: intelligence, healthy habits and mental discipline. Think deeper: can daily habits reshape our cognitive abilities? Can you recall a time when lack of sleep affected your performance? What matters more: intelligence, discipline or consistency? Speaking challenge: choose one factor and defend it in 60 seconds.",
+   "expressions": [
+    {
+     "en": "to what extent",
+     "meaning": "how much; to what degree.",
+     "pt": "até que ponto"
+    },
+    {
+     "en": "reshape",
+     "meaning": "change the form or structure of something.",
+     "pt": "remodelar, transformar"
+    },
+    {
+     "en": "recall",
+     "meaning": "remember something from the past.",
+     "pt": "lembrar, recordar"
+    },
+    {
+     "en": "lack of sleep",
+     "meaning": "not having enough sleep.",
+     "pt": "falta de sono"
+    },
+    {
+     "en": "long-term success",
+     "meaning": "success that lasts for many years.",
+     "pt": "sucesso a longo prazo"
+    }
+   ],
+   "items": [
+    {
+     "id": "s1a",
+     "kind": "class",
+     "ex": 1,
+     "question": "To what extent can daily habits reshape our cognitive abilities?",
+     "blocks": [
+      "To a large extent:",
+      "small daily habits can reshape",
+      "the way we think and learn."
+     ],
+     "explain": "to a large extent = very much.",
+     "hl": [
+      "To a large extent",
+      "reshape"
+     ],
+     "gloss": [
+      {
+       "en": "to a large extent",
+       "pt": "em grande parte"
+      },
+      {
+       "en": "reshape",
+       "pt": "remodelar, transformar"
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Can you recall a time when lack of sleep affected your performance?",
+     "blocks": [
+      "Yes, I recall a meeting",
+      "where lack of sleep made me",
+      "slow and impulsive."
+     ],
+     "explain": "recall + noun (no preposition).",
+     "hl": [
+      "recall",
+      "lack of sleep"
+     ],
+     "gloss": [
+      {
+       "en": "recall",
+       "pt": "lembrar, recordar"
+      },
+      {
+       "en": "lack of sleep",
+       "pt": "falta de sono"
+      }
+     ]
+    },
+    {
+     "id": "s1c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Which contributes more to long-term success: intelligence, discipline, or consistency? Defend your position.",
+     "blocks": [
+      "In my view, consistency contributes most",
+      "to long-term success,",
+      "because talent without daily effort",
+      "rarely lasts."
+     ],
+     "explain": "contribute TO something.",
+     "hl": [
+      "long-term success"
+     ],
+     "gloss": [
+      {
+       "en": "long-term success",
+       "pt": "sucesso a longo prazo"
+      }
+     ]
+    },
+    {
+     "id": "s1d",
+     "kind": "class",
+     "ex": 2,
+     "question": "Speaking challenge (60 seconds): Choose ONE factor and defend your position. Give one clear reason, a real-life example and one opposing view.",
+     "blocks": [
+      "I'd choose healthy habits:",
+      "sleep and exercise keep my mind sharp,",
+      "although some people argue",
+      "that intelligence matters more."
+     ],
+     "explain": "although + opposing view.",
+     "hl": [
+      "healthy habits",
+      "keep my mind sharp"
+     ],
+     "gloss": [
+      {
+       "en": "healthy habits",
+       "pt": "hábitos saudáveis"
+      },
+      {
+       "en": "keep your mind sharp",
+       "pt": "manter a mente afiada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "n": 2,
+   "title": "Vocabulary in Action",
+   "question": "7 powerful words for a sharper mind",
+   "summary": "Discover seven words in context: poor sleep leads to impulsive decisions and weak concentration; exercise builds resilience; reading engages cognitive abilities; a sedentary lifestyle can leave you overwhelmed; self-discipline keeps good habits going. Then match each word with its definition and activate your vocabulary in a 3-minute speaking challenge.",
+   "text_title": "Can Your Habits Change Your Brain?",
+   "text": [
+    "Poor sleep can lead to impulsive decisions and weaken concentration. Regular exercise may strengthen mental resilience, while challenging reading engages cognitive abilities. In contrast, a sedentary lifestyle and excessive demands can leave people feeling overwhelmed. Developing self-discipline can help people maintain habits that support long-term performance."
+   ],
+   "text_hl": [
+    "impulsive",
+    "concentration",
+    "resilience",
+    "cognitive",
+    "sedentary",
+    "overwhelmed",
+    "self-discipline"
+   ],
+   "expressions": [
+    {
+     "en": "impulsive",
+     "meaning": "acting without thinking carefully.",
+     "pt": "impulsivo",
+     "example": "Poor sleep can lead to impulsive decisions.",
+     "ex_hl": [
+      "impulsive"
+     ]
+    },
+    {
+     "en": "resilience",
+     "meaning": "the ability to recover from difficulties.",
+     "pt": "resiliência",
+     "example": "Regular exercise may strengthen mental resilience.",
+     "ex_hl": [
+      "resilience"
+     ]
+    },
+    {
+     "en": "concentration",
+     "meaning": "the ability to focus attention.",
+     "pt": "concentração",
+     "example": "Poor sleep can weaken concentration.",
+     "ex_hl": [
+      "concentration"
+     ]
+    },
+    {
+     "en": "cognitive",
+     "meaning": "related to thinking and understanding.",
+     "pt": "cognitivo",
+     "example": "Challenging reading engages cognitive abilities.",
+     "ex_hl": [
+      "cognitive"
+     ]
+    },
+    {
+     "en": "sedentary",
+     "meaning": "involving little physical activity.",
+     "pt": "sedentário",
+     "example": "A sedentary lifestyle can affect your mental performance.",
+     "ex_hl": [
+      "sedentary"
+     ]
+    },
+    {
+     "en": "overwhelmed",
+     "meaning": "feeling unable to cope with too much.",
+     "pt": "sobrecarregado",
+     "example": "Excessive demands can leave people feeling overwhelmed.",
+     "ex_hl": [
+      "overwhelmed"
+     ]
+    },
+    {
+     "en": "self-discipline",
+     "meaning": "the ability to control your behaviour and stay committed to goals.",
+     "pt": "autodisciplina",
+     "example": "Developing self-discipline can help people maintain good habits.",
+     "ex_hl": [
+      "self-discipline"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "s2a",
+     "kind": "warm-up",
+     "question": "According to the text, what can poor sleep lead to?",
+     "blocks": [
+      "According to the text,",
+      "poor sleep can lead to impulsive decisions",
+      "and weaker concentration."
+     ],
+     "explain": "lead TO something.",
+     "hl": [
+      "impulsive",
+      "concentration"
+     ],
+     "gloss": [
+      {
+       "en": "impulsive",
+       "pt": "impulsivo"
+      },
+      {
+       "en": "concentration",
+       "pt": "concentração"
+      }
+     ]
+    },
+    {
+     "id": "s2b",
+     "kind": "warm-up",
+     "question": "What can a sedentary lifestyle and excessive demands do?",
+     "blocks": [
+      "A sedentary lifestyle",
+      "and excessive demands",
+      "can leave people feeling overwhelmed."
+     ],
+     "explain": "leave someone feeling + adjective.",
+     "hl": [
+      "sedentary",
+      "overwhelmed"
+     ],
+     "gloss": [
+      {
+       "en": "sedentary",
+       "pt": "sedentário"
+      },
+      {
+       "en": "overwhelmed",
+       "pt": "sobrecarregado"
+      }
+     ]
+    },
+    {
+     "id": "s2c",
+     "kind": "class",
+     "ex": 2,
+     "question": "Speaking challenge (3 min): Which of your daily habits has the greatest impact on your mental performance? Use at least three target words, share one personal example and offer one practical change.",
+     "blocks": [
+      "Sleep has the greatest impact:",
+      "when I'm tired I become impulsive",
+      "and lose concentration,",
+      "so I need more self-discipline at night."
+     ],
+     "explain": "Three target words, one example, one change.",
+     "hl": [
+      "impulsive",
+      "concentration",
+      "self-discipline"
+     ],
+     "gloss": [
+      {
+       "en": "impulsive",
+       "pt": "impulsivo"
+      },
+      {
+       "en": "concentration",
+       "pt": "concentração"
+      },
+      {
+       "en": "self-discipline",
+       "pt": "autodisciplina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "n": 3,
+   "title": "Phrasal Verbs in Action",
+   "question": "Use them. Understand them. Own them. · C1",
+   "summary": "Ten phrasal verbs for mental performance: cut back on, wind down, take in, build up, work through, burn out, keep up with, stick to, stay up and fall back on. Understand them in context, complete the context challenge using each one once, then speak for three minutes as a busy professional.",
+   "expressions": [
+    {
+     "en": "cut back on",
+     "meaning": "reduce the amount of something you use or do.",
+     "pt": "reduzir, cortar",
+     "example": "I've cut back on unnecessary expenses.",
+     "ex_hl": [
+      "cut back on"
+     ]
+    },
+    {
+     "en": "wind down",
+     "meaning": "relax after a period of stress or activity.",
+     "pt": "relaxar, desacelerar",
+     "example": "I need to wind down after a busy week.",
+     "ex_hl": [
+      "wind down"
+     ]
+    },
+    {
+     "en": "take in",
+     "meaning": "understand and remember new information.",
+     "pt": "absorver, assimilar",
+     "example": "It was difficult to take in all the information.",
+     "ex_hl": [
+      "take in"
+     ]
+    },
+    {
+     "en": "build up",
+     "meaning": "increase or develop something gradually.",
+     "pt": "desenvolver aos poucos, fortalecer",
+     "example": "She built up her confidence over time.",
+     "ex_hl": [
+      "built up"
+     ]
+    },
+    {
+     "en": "work through",
+     "meaning": "deal with a problem step by step until it is solved.",
+     "pt": "resolver passo a passo",
+     "example": "We need to work through this problem together.",
+     "ex_hl": [
+      "work through"
+     ]
+    },
+    {
+     "en": "burn out",
+     "meaning": "become exhausted from working too hard.",
+     "pt": "esgotar-se (ter burnout)",
+     "example": "He burned out from working too hard.",
+     "ex_hl": [
+      "burned out"
+     ]
+    },
+    {
+     "en": "keep up with",
+     "meaning": "stay at the same level or pace as something.",
+     "pt": "acompanhar",
+     "example": "Try to keep up with the latest trends.",
+     "ex_hl": [
+      "keep up with"
+     ]
+    },
+    {
+     "en": "stick to",
+     "meaning": "continue doing what you planned or decided.",
+     "pt": "manter, seguir à risca",
+     "example": "Stick to your plan.",
+     "ex_hl": [
+      "Stick to"
+     ]
+    },
+    {
+     "en": "stay up",
+     "meaning": "go to bed later than usual.",
+     "pt": "ficar acordado até tarde",
+     "example": "I sometimes stay up late reading, even when I have an early start.",
+     "ex_hl": [
+      "stay up"
+     ]
+    },
+    {
+     "en": "fall back on",
+     "meaning": "use something familiar when other options fail.",
+     "pt": "recorrer a",
+     "example": "Under pressure, I tend to fall back on familiar strategies.",
+     "ex_hl": [
+      "fall back on"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "id": "s3a",
+     "kind": "warm-up",
+     "question": "How do you wind down after a busy day?",
+     "blocks": [
+      "After a busy day,",
+      "I wind down by cutting back on screens",
+      "and reading for a while."
+     ],
+     "explain": "by + -ING = how you do it.",
+     "hl": [
+      "wind down",
+      "cutting back on"
+     ],
+     "gloss": [
+      {
+       "en": "wind down",
+       "pt": "relaxar, desacelerar"
+      },
+      {
+       "en": "cut back on",
+       "pt": "reduzir, cortar"
+      }
+     ]
+    },
+    {
+     "id": "s3b",
+     "kind": "warm-up",
+     "question": "What happens to people who never rest?",
+     "blocks": [
+      "People who never rest",
+      "eventually burn out",
+      "and struggle to take in new information."
+     ],
+     "explain": "eventually = in the end (not \"eventualmente\").",
+     "hl": [
+      "burn out",
+      "take in"
+     ],
+     "gloss": [
+      {
+       "en": "burn out",
+       "pt": "esgotar-se (ter burnout)"
+      },
+      {
+       "en": "take in",
+       "pt": "absorver, assimilar"
+      }
+     ]
+    },
+    {
+     "id": "s3c",
+     "kind": "class",
+     "ex": 2,
+     "question": "The 3-minute speaking challenge: Imagine you are a busy professional. Use at least 4 phrasal verbs and include one counterargument, two practical suggestions, a real-life example and a clear conclusion.",
+     "blocks": [
+      "To avoid burning out,",
+      "stick to a routine, cut back on late meetings",
+      "and wind down before bed,",
+      "even if it feels unproductive at first."
+     ],
+     "explain": "avoid + -ING; even if = counterargument.",
+     "hl": [
+      "burning out",
+      "stick to",
+      "cut back on"
+     ],
+     "gloss": [
+      {
+       "en": "burn out",
+       "pt": "esgotar-se (ter burnout)"
+      },
+      {
+       "en": "stick to",
+       "pt": "manter, seguir à risca"
+      },
+      {
+       "en": "cut back on",
+       "pt": "reduzir, cortar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "n": 4,
+   "title": "Design a Sharper Mind",
+   "question": "Your final speaking challenge · C1",
+   "summary": "You are a mental performance coach. Design a realistic 7-day plan for a busy professional in a 5-minute speech: sleep and decision-making, reading, exercise, a sustainable routine, and one obstacle with a solution. Use at least 7 phrasal verbs and 5 target words, with examples and a counterargument.",
+   "expressions": [
+    {
+     "en": "I strongly recommend",
+     "meaning": "a firm, polite way to give advice.",
+     "pt": "recomendo fortemente"
+    },
+    {
+     "en": "make a point of",
+     "meaning": "make a special effort to do something.",
+     "pt": "fazer questão de"
+    },
+    {
+     "en": "in the long run",
+     "meaning": "over a long period of time.",
+     "pt": "a longo prazo"
+    },
+    {
+     "en": "sustainable",
+     "meaning": "able to continue for a long time.",
+     "pt": "sustentável"
+    },
+    {
+     "en": "the key is to",
+     "meaning": "the most important thing is to.",
+     "pt": "o segredo é"
+    }
+   ],
+   "items": [
+    {
+     "id": "s4a",
+     "kind": "class",
+     "ex": 1,
+     "question": "Explain how sleep affects decision-making.",
+     "blocks": [
+      "When we stay up late,",
+      "the brain struggles to control impulses,",
+      "so our decisions become",
+      "more impulsive and less rational."
+     ],
+     "explain": "struggle TO do something.",
+     "hl": [
+      "stay up",
+      "impulsive"
+     ],
+     "gloss": [
+      {
+       "en": "stay up",
+       "pt": "ficar acordado até tarde"
+      },
+      {
+       "en": "impulsive",
+       "pt": "impulsivo"
+      }
+     ]
+    },
+    {
+     "id": "s4b",
+     "kind": "class",
+     "ex": 1,
+     "question": "Recommend ways to develop intellectual abilities through reading.",
+     "blocks": [
+      "I strongly recommend reading",
+      "slightly above your level",
+      "and taking notes,",
+      "so you really take in what you read."
+     ],
+     "explain": "recommend + -ING.",
+     "hl": [
+      "I strongly recommend",
+      "take in"
+     ],
+     "gloss": [
+      {
+       "en": "I strongly recommend",
+       "pt": "recomendo fortemente"
+      },
+      {
+       "en": "take in",
+       "pt": "absorver, assimilar"
+      }
+     ]
+    },
+    {
+     "id": "s4c",
+     "kind": "class",
+     "ex": 1,
+     "question": "Explain how exercise supports mental performance.",
+     "blocks": [
+      "Exercise reduces stress,",
+      "improves concentration",
+      "and helps you build up resilience",
+      "in the long run."
+     ],
+     "explain": "help you + base verb.",
+     "hl": [
+      "build up",
+      "in the long run"
+     ],
+     "gloss": [
+      {
+       "en": "build up",
+       "pt": "desenvolver aos poucos, fortalecer"
+      },
+      {
+       "en": "in the long run",
+       "pt": "a longo prazo"
+      }
+     ]
+    },
+    {
+     "id": "s4d",
+     "kind": "class",
+     "ex": 1,
+     "question": "Build a sustainable daily routine.",
+     "blocks": [
+      "The key is to keep it simple:",
+      "fixed sleep times, short workouts",
+      "and one habit you can stick to",
+      "every day."
+     ],
+     "explain": "The key is TO + base verb.",
+     "hl": [
+      "The key is to",
+      "stick to"
+     ],
+     "gloss": [
+      {
+       "en": "the key is to",
+       "pt": "o segredo é"
+      },
+      {
+       "en": "stick to",
+       "pt": "manter, seguir à risca"
+      }
+     ]
+    },
+    {
+     "id": "s4e",
+     "kind": "class",
+     "ex": 1,
+     "question": "Address one possible obstacle and offer a solution.",
+     "blocks": [
+      "The main obstacle is feeling overwhelmed,",
+      "so I would work through tasks",
+      "one at a time",
+      "instead of multitasking."
+     ],
+     "explain": "instead of + -ING.",
+     "hl": [
+      "overwhelmed",
+      "work through"
+     ],
+     "gloss": [
+      {
+       "en": "overwhelmed",
+       "pt": "sobrecarregado"
+      },
+      {
+       "en": "work through",
+       "pt": "resolver passo a passo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "n": 5,
+   "title": "The Ultimate Brain Challenge",
+   "question": "Test your understanding · C1",
+   "summary": "Part 1: decide whether five statements about the video are true or false, and correct the false ones. Part 2: listening comprehension, five questions about sleep, reading, reflection and exercise. Part 3: review your answers, correct misunderstandings and identify one important idea from the video.",
+   "expressions": [
+    {
+     "en": "sleep deprivation",
+     "meaning": "not getting enough sleep over a period of time.",
+     "pt": "privação de sono"
+    },
+    {
+     "en": "cognitive abilities",
+     "meaning": "mental skills such as thinking, learning and remembering.",
+     "pt": "capacidades cognitivas"
+    },
+    {
+     "en": "critical thinking",
+     "meaning": "analysing information carefully before forming an opinion.",
+     "pt": "pensamento crítico"
+    },
+    {
+     "en": "chronic stress",
+     "meaning": "stress that continues for a long time.",
+     "pt": "estresse crônico"
+    },
+    {
+     "en": "reliable predictor",
+     "meaning": "something that accurately shows what will happen.",
+     "pt": "indicador confiável"
+    }
+   ],
+   "items": [
+    {
+     "id": "s5a",
+     "kind": "class",
+     "ex": 2,
+     "question": "Which part of the brain is affected by sleep deprivation, and what two functions is it responsible for?",
+     "blocks": [
+      "It affects the prefrontal cortex,",
+      "which is responsible for",
+      "self-control and rational thinking."
+     ],
+     "explain": "From the slide; check it against the video.",
+     "hl": [
+      "prefrontal cortex"
+     ],
+     "gloss": [
+      {
+       "en": "prefrontal cortex",
+       "pt": "córtex pré-frontal"
+      }
+     ]
+    },
+    {
+     "id": "s5b",
+     "kind": "class",
+     "ex": 2,
+     "question": "Why does the speaker recommend reading material slightly above your comfort level rather than extremely difficult books?",
+     "blocks": [
+      "Because it challenges your brain",
+      "without making you",
+      "feel overwhelmed and give up."
+     ],
+     "explain": "From the slide; check it against the video.",
+     "hl": [
+      "feel overwhelmed"
+     ],
+     "gloss": [
+      {
+       "en": "overwhelmed",
+       "pt": "sobrecarregado"
+      }
+     ]
+    },
+    {
+     "id": "s5c",
+     "kind": "class",
+     "ex": 2,
+     "question": "According to the speaker, how can exercise strengthen self-discipline beyond its physical and cognitive benefits?",
+     "blocks": [
+      "Sticking to a workout routine",
+      "teaches you to keep going",
+      "when something is uncomfortable."
+     ],
+     "explain": "From the slide; check it against the video.",
+     "hl": [
+      "Sticking to"
+     ],
+     "gloss": [
+      {
+       "en": "stick to",
+       "pt": "manter, seguir à risca"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "id": "a1",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "to what extent",
+   "hl": [
+    "To what extent"
+   ],
+   "explain": "To what EXTENT = how much.",
+   "tip": "",
+   "prompt": "To what ___ do you agree with this idea?",
+   "options": [
+    "extent",
+    "size",
+    "measure",
+    "amount"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2",
+   "type": "order",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "reshape",
+   "hl": [
+    "reshaped"
+   ],
+   "explain": "reshape = change the structure.",
+   "tip": "",
+   "prompt": "Build the sentence: technology and communication.",
+   "blocks": [
+    "Social media has reshaped",
+    "the way people",
+    "communicate with each other."
+   ]
+  },
+  {
+   "id": "a3",
+   "type": "fix",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "recall",
+   "hl": [
+    "recall"
+   ],
+   "explain": "recall + object, with no preposition.",
+   "tip": "",
+   "prompt": "I can't recall of his name right now.",
+   "accept": [
+    "I can't recall his name right now."
+   ]
+  },
+  {
+   "id": "a4",
+   "type": "mc",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "lack of sleep",
+   "hl": [
+    "Lack of sleep"
+   ],
+   "explain": "LACK of sleep = not enough sleep.",
+   "tip": "",
+   "prompt": "___ of sleep can seriously affect your concentration.",
+   "options": [
+    "Lack",
+    "Lock",
+    "Lake",
+    "Leak"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a5",
+   "type": "gap",
+   "skill": "Expressions",
+   "slide": 1,
+   "source": "extra",
+   "ex": null,
+   "expr": "long-term success",
+   "hl": [
+    "long-term success"
+   ],
+   "explain": "long-TERM success.",
+   "tip": "",
+   "prompt": "Consistency is the key to long-___ success.",
+   "accept": [
+    "term"
+   ]
+  },
+  {
+   "id": "t2-1",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "impulsive",
+   "hl": [
+    "Impulsive"
+   ],
+   "explain": "Impulsive: acting suddenly without considering the consequences.",
+   "tip": "",
+   "prompt": "Impulsive = ___",
+   "options": [
+    "acting suddenly without considering the consequences.",
+    "the ability to direct and maintain your attention.",
+    "involving prolonged periods of sitting or little physical activity.",
+    "unable to manage a situation because there is too much to deal with."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t2-2",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "resilience",
+   "hl": [
+    "Resilience"
+   ],
+   "explain": "Resilience: the ability to recover and adapt after difficulties.",
+   "tip": "",
+   "prompt": "Resilience = ___",
+   "options": [
+    "the ability to control your behaviour and stay committed to goals.",
+    "the ability to recover and adapt after difficulties.",
+    "related to mental processes such as thinking and remembering.",
+    "unable to manage a situation because there is too much to deal with."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t2-3",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "concentration",
+   "hl": [
+    "Concentration"
+   ],
+   "explain": "Concentration: the ability to direct and maintain your attention.",
+   "tip": "",
+   "prompt": "Concentration = ___",
+   "options": [
+    "the ability to control your behaviour and stay committed to goals.",
+    "acting suddenly without considering the consequences.",
+    "the ability to direct and maintain your attention.",
+    "involving prolonged periods of sitting or little physical activity."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "t2-4",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "cognitive",
+   "hl": [
+    "Cognitive"
+   ],
+   "explain": "Cognitive: related to mental processes such as thinking and remembering.",
+   "tip": "",
+   "prompt": "Cognitive = ___",
+   "options": [
+    "unable to manage a situation because there is too much to deal with.",
+    "acting suddenly without considering the consequences.",
+    "the ability to recover and adapt after difficulties.",
+    "related to mental processes such as thinking and remembering."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "t2-5",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "sedentary",
+   "hl": [
+    "Sedentary"
+   ],
+   "explain": "Sedentary: involving prolonged periods of sitting or little physical activity.",
+   "tip": "",
+   "prompt": "Sedentary = ___",
+   "options": [
+    "involving prolonged periods of sitting or little physical activity.",
+    "the ability to control your behaviour and stay committed to goals.",
+    "the ability to recover and adapt after difficulties.",
+    "the ability to direct and maintain your attention."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t2-6",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "overwhelmed",
+   "hl": [
+    "Overwhelmed"
+   ],
+   "explain": "Overwhelmed: unable to manage a situation because there is too much to deal with.",
+   "tip": "",
+   "prompt": "Overwhelmed = ___",
+   "options": [
+    "related to mental processes such as thinking and remembering.",
+    "unable to manage a situation because there is too much to deal with.",
+    "acting suddenly without considering the consequences.",
+    "the ability to direct and maintain your attention."
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t2-7",
+   "type": "mc",
+   "skill": "Vocabulary",
+   "slide": 2,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "self-discipline",
+   "hl": [
+    "Self-discipline"
+   ],
+   "explain": "Self-discipline: the ability to control your behaviour and stay committed to goals.",
+   "tip": "",
+   "prompt": "Self-discipline = ___",
+   "options": [
+    "related to mental processes such as thinking and remembering.",
+    "involving prolonged periods of sitting or little physical activity.",
+    "the ability to control your behaviour and stay committed to goals.",
+    "the ability to recover and adapt after difficulties."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "t3-1",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "cut back on",
+   "hl": [
+    "cut back on"
+   ],
+   "explain": "Reduce the time: cut back on.",
+   "tip": "",
+   "prompt": "To reduce distractions, I need to ___ the amount of time I spend on social media.",
+   "accept": [
+    "cut back on"
+   ]
+  },
+  {
+   "id": "t3-2",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "wind down",
+   "hl": [
+    "wind down"
+   ],
+   "explain": "Relax before bed: wind down.",
+   "tip": "",
+   "prompt": "After a mentally demanding day, I need some time to ___ before going to bed.",
+   "accept": [
+    "wind down"
+   ]
+  },
+  {
+   "id": "t3-3",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "take in",
+   "hl": [
+    "take in"
+   ],
+   "explain": "Absorb information: take in.",
+   "tip": "",
+   "prompt": "When I'm sleep-deprived, I find it difficult to ___ complex information.",
+   "accept": [
+    "take in"
+   ]
+  },
+  {
+   "id": "t3-4",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "build up",
+   "hl": [
+    "build up"
+   ],
+   "explain": "Develop gradually: build up.",
+   "tip": "",
+   "prompt": "Consistent mental exercises can help you ___ your ability to concentrate.",
+   "accept": [
+    "build up"
+   ]
+  },
+  {
+   "id": "t3-5",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "work through",
+   "hl": [
+    "work through"
+   ],
+   "explain": "Deal with problems step by step: work through.",
+   "tip": "",
+   "prompt": "Instead of avoiding difficult problems, we should learn to ___ them systematically.",
+   "accept": [
+    "work through"
+   ]
+  },
+  {
+   "id": "t3-6",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "burn out",
+   "hl": [
+    "burn out"
+   ],
+   "explain": "can + base verb: burn out.",
+   "tip": "",
+   "prompt": "Without sufficient rest, even highly motivated professionals can ___.",
+   "accept": [
+    "burn out"
+   ]
+  },
+  {
+   "id": "t3-7",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "keep up with",
+   "hl": [
+    "keep up with"
+   ],
+   "explain": "Follow the pace of changes: keep up with.",
+   "tip": "",
+   "prompt": "It's becoming increasingly difficult to ___ rapid technological changes.",
+   "accept": [
+    "keep up with"
+   ]
+  },
+  {
+   "id": "t3-8",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "stick to",
+   "hl": [
+    "stick to"
+   ],
+   "explain": "Continue with a routine: stick to.",
+   "tip": "",
+   "prompt": "Long-term progress requires you to ___ a realistic daily routine.",
+   "accept": [
+    "stick to"
+   ]
+  },
+  {
+   "id": "t3-9",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "stay up",
+   "hl": [
+    "stay up"
+   ],
+   "explain": "Go to bed late: stay up late.",
+   "tip": "",
+   "prompt": "People who regularly ___ late may struggle to make sound decisions the following day.",
+   "accept": [
+    "stay up"
+   ]
+  },
+  {
+   "id": "t3-10",
+   "type": "gap",
+   "skill": "Phrasal verbs",
+   "slide": 3,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "fall back on",
+   "hl": [
+    "fall back on"
+   ],
+   "explain": "Use familiar habits: fall back on.",
+   "tip": "",
+   "prompt": "Under pressure, people sometimes ___ familiar habits rather than trying new strategies.",
+   "accept": [
+    "fall back on"
+   ]
+  },
+  {
+   "id": "f1",
+   "type": "mc",
+   "skill": "Speaking",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "I strongly recommend",
+   "hl": [
+    "I strongly recommend"
+   ],
+   "explain": "recommend + -ING.",
+   "tip": "",
+   "prompt": "I strongly ___ going to bed at the same time every night.",
+   "options": [
+    "recommend",
+    "advise to",
+    "suggest to",
+    "propose to"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "f2",
+   "type": "gap",
+   "skill": "Speaking",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "make a point of",
+   "hl": [
+    "Make a point of"
+   ],
+   "explain": "make a POINT of + -ING.",
+   "tip": "",
+   "prompt": "Make a ___ of taking a short walk after lunch.",
+   "accept": [
+    "point"
+   ]
+  },
+  {
+   "id": "f3",
+   "type": "mc",
+   "skill": "Speaking",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "in the long run",
+   "hl": [
+    "in the long run"
+   ],
+   "explain": "in the long RUN.",
+   "tip": "",
+   "prompt": "Small habits pay off in the long ___.",
+   "options": [
+    "run",
+    "way",
+    "time",
+    "term"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "f4",
+   "type": "fix",
+   "skill": "Speaking",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "sustainable",
+   "hl": [
+    "sustainable"
+   ],
+   "explain": "Adjective: sustainable.",
+   "tip": "",
+   "prompt": "We need a more sustain routine.",
+   "accept": [
+    "We need a more sustainable routine."
+   ]
+  },
+  {
+   "id": "f5",
+   "type": "order",
+   "skill": "Speaking",
+   "slide": 4,
+   "source": "extra",
+   "ex": null,
+   "expr": "the key is to",
+   "hl": [
+    "The key is to"
+   ],
+   "explain": "The key is TO + base verb.",
+   "tip": "",
+   "prompt": "Build the sentence: building habits.",
+   "blocks": [
+    "The key is to",
+    "start small",
+    "and stay consistent."
+   ]
+  },
+  {
+   "id": "t5-1",
+   "type": "mc",
+   "skill": "Listening",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "sleep deprivation",
+   "hl": [
+    "Sleep deprivation"
+   ],
+   "explain": "True (the region is the prefrontal cortex). Check with the video.",
+   "tip": "",
+   "prompt": "Sleep deprivation affects the brain region responsible for both self-control and rational thinking. This is ___.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t5-2",
+   "type": "mc",
+   "skill": "Listening",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "cognitive abilities",
+   "hl": [
+    "cognitive abilities"
+   ],
+   "explain": "False: the speaker recommends material slightly above your comfort level, not extremely difficult books.",
+   "tip": "",
+   "prompt": "The speaker suggests that extremely difficult academic books are essential for developing cognitive abilities. This is ___.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t5-3",
+   "type": "mc",
+   "skill": "Listening",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "critical thinking",
+   "hl": [
+    "critical thinking"
+   ],
+   "explain": "False: you also need to reflect on what you read by asking yourself questions.",
+   "tip": "",
+   "prompt": "The speaker argues that simply consuming information is enough to strengthen critical thinking. This is ___.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "t5-4",
+   "type": "mc",
+   "skill": "Listening",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "chronic stress",
+   "hl": [
+    "chronic stress"
+   ],
+   "explain": "True. Check with the video.",
+   "tip": "",
+   "prompt": "Regular exercise may improve mental performance partly because it helps reduce the negative effects of chronic stress. This is ___.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "t5-5",
+   "type": "mc",
+   "skill": "Listening",
+   "slide": 5,
+   "source": "teacher",
+   "ex": 1,
+   "expr": "reliable predictor",
+   "hl": [
+    "reliable predictor"
+   ],
+   "explain": "False: consistent, disciplined action is the more reliable predictor of success.",
+   "tip": "",
+   "prompt": "The speaker believes that intelligence alone is a more reliable predictor of success than consistent, disciplined action. This is ___.",
+   "options": [
+    "true",
+    "false"
+   ],
+   "answer": 1
+  }
+ ],
+ "writing": [
+  {
+   "id": "w5",
+   "slide": 5,
+   "ex": 2,
+   "prompt": "Part 2 – Listening comprehension: answer the questions that need the video (questions 2 and 4), then Part 3: identify one important idea from the video.",
+   "checklist": [
+    "Question 2: two practical habits the speaker recommends for better sleep",
+    "Question 4: the three questions to ask yourself after reading",
+    "Part 3: one important idea from the video"
+   ],
+   "model": "The speaker recommends two habits for better sleep: ... and ... . After reading something, he suggests asking yourself: ...? ...? ...? The most important idea for me was that consistent, disciplined action matters more than intelligence."
+  }
+ ],
+ "drills": [
+  {
+   "id": "d2-1-1",
+   "type": "order",
+   "skill": "impulsive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "impulsive",
+   "hl": [
+    "impulsive"
+   ],
+   "prompt": "Sentence 1 of 3 with \"impulsive\": build it.",
+   "blocks": [
+    "Tired people tend to make impulsive decisions",
+    "that they later regret,",
+    "especially when money is involved."
+   ],
+   "explain": "impulsive = acting without thinking carefully.",
+   "tip": ""
+  },
+  {
+   "id": "d2-1-2",
+   "type": "order",
+   "skill": "impulsive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "impulsive",
+   "hl": [
+    "impulsive"
+   ],
+   "prompt": "Sentence 2 of 3 with \"impulsive\": build it.",
+   "blocks": [
+    "If I hadn't been so impulsive,",
+    "I would have read the contract",
+    "before signing it."
+   ],
+   "explain": "impulsive = acting without thinking carefully.",
+   "tip": ""
+  },
+  {
+   "id": "d2-1-3",
+   "type": "order",
+   "skill": "impulsive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "impulsive",
+   "hl": [
+    "impulsive"
+   ],
+   "prompt": "Sentence 3 of 3 with \"impulsive\": build it.",
+   "blocks": [
+    "Online shops are designed",
+    "to encourage impulsive purchases",
+    "late at night."
+   ],
+   "explain": "impulsive = acting without thinking carefully.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-1",
+   "type": "order",
+   "skill": "resilience",
+   "slide": 2,
+   "source": "extra",
+   "expr": "resilience",
+   "hl": [
+    "resilience"
+   ],
+   "prompt": "Sentence 1 of 3 with \"resilience\": build it.",
+   "blocks": [
+    "Her resilience after losing her job",
+    "inspired everyone",
+    "in the team."
+   ],
+   "explain": "resilience = the ability to recover from difficulties.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-2",
+   "type": "order",
+   "skill": "resilience",
+   "slide": 2,
+   "source": "extra",
+   "expr": "resilience",
+   "hl": [
+    "Resilience"
+   ],
+   "prompt": "Sentence 2 of 3 with \"resilience\": build it.",
+   "blocks": [
+    "Resilience is not something you are born with;",
+    "it can be developed",
+    "through small daily challenges."
+   ],
+   "explain": "resilience = the ability to recover from difficulties.",
+   "tip": ""
+  },
+  {
+   "id": "d2-2-3",
+   "type": "order",
+   "skill": "resilience",
+   "slide": 2,
+   "source": "extra",
+   "expr": "resilience",
+   "hl": [
+    "resilience"
+   ],
+   "prompt": "Sentence 3 of 3 with \"resilience\": build it.",
+   "blocks": [
+    "Companies increasingly look for candidates",
+    "who show resilience",
+    "under pressure."
+   ],
+   "explain": "resilience = the ability to recover from difficulties.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-1",
+   "type": "order",
+   "skill": "concentration",
+   "slide": 2,
+   "source": "extra",
+   "expr": "concentration",
+   "hl": [
+    "concentration"
+   ],
+   "prompt": "Sentence 1 of 3 with \"concentration\": build it.",
+   "blocks": [
+    "Working in an open-plan office",
+    "makes concentration almost impossible",
+    "for some people."
+   ],
+   "explain": "concentration = the ability to focus attention.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-2",
+   "type": "order",
+   "skill": "concentration",
+   "slide": 2,
+   "source": "extra",
+   "expr": "concentration",
+   "hl": [
+    "concentration"
+   ],
+   "prompt": "Sentence 2 of 3 with \"concentration\": build it.",
+   "blocks": [
+    "Turning off notifications",
+    "has dramatically improved my concentration",
+    "during long meetings."
+   ],
+   "explain": "concentration = the ability to focus attention.",
+   "tip": ""
+  },
+  {
+   "id": "d2-3-3",
+   "type": "order",
+   "skill": "concentration",
+   "slide": 2,
+   "source": "extra",
+   "expr": "concentration",
+   "hl": [
+    "concentration"
+   ],
+   "prompt": "Sentence 3 of 3 with \"concentration\": build it.",
+   "blocks": [
+    "Lack of sleep affects concentration",
+    "more than most people",
+    "are willing to admit."
+   ],
+   "explain": "concentration = the ability to focus attention.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-1",
+   "type": "order",
+   "skill": "cognitive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "cognitive",
+   "hl": [
+    "cognitive"
+   ],
+   "prompt": "Sentence 1 of 3 with \"cognitive\": build it.",
+   "blocks": [
+    "Learning a new language",
+    "is one of the best ways",
+    "to keep your cognitive skills sharp."
+   ],
+   "explain": "cognitive = related to thinking and understanding.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-2",
+   "type": "order",
+   "skill": "cognitive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "cognitive",
+   "hl": [
+    "cognitive"
+   ],
+   "prompt": "Sentence 2 of 3 with \"cognitive\": build it.",
+   "blocks": [
+    "Chronic stress can have a negative impact",
+    "on cognitive performance",
+    "over time."
+   ],
+   "explain": "cognitive = related to thinking and understanding.",
+   "tip": ""
+  },
+  {
+   "id": "d2-4-3",
+   "type": "order",
+   "skill": "cognitive",
+   "slide": 2,
+   "source": "extra",
+   "expr": "cognitive",
+   "hl": [
+    "cognitive"
+   ],
+   "prompt": "Sentence 3 of 3 with \"cognitive\": build it.",
+   "blocks": [
+    "Researchers studied the cognitive effects",
+    "of spending too many hours",
+    "on social media."
+   ],
+   "explain": "cognitive = related to thinking and understanding.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-1",
+   "type": "order",
+   "skill": "sedentary",
+   "slide": 2,
+   "source": "extra",
+   "expr": "sedentary",
+   "hl": [
+    "sedentary"
+   ],
+   "prompt": "Sentence 1 of 3 with \"sedentary\": build it.",
+   "blocks": [
+    "A sedentary job doesn't have to mean",
+    "a sedentary life",
+    "if you exercise after work."
+   ],
+   "explain": "sedentary = involving little physical activity.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-2",
+   "type": "order",
+   "skill": "sedentary",
+   "slide": 2,
+   "source": "extra",
+   "expr": "sedentary",
+   "hl": [
+    "sedentary"
+   ],
+   "prompt": "Sentence 2 of 3 with \"sedentary\": build it.",
+   "blocks": [
+    "Doctors warn that a sedentary lifestyle",
+    "increases the risk",
+    "of many serious diseases."
+   ],
+   "explain": "sedentary = involving little physical activity.",
+   "tip": ""
+  },
+  {
+   "id": "d2-5-3",
+   "type": "order",
+   "skill": "sedentary",
+   "slide": 2,
+   "source": "extra",
+   "expr": "sedentary",
+   "hl": [
+    "sedentary"
+   ],
+   "prompt": "Sentence 3 of 3 with \"sedentary\": build it.",
+   "blocks": [
+    "Many remote workers have become",
+    "far more sedentary",
+    "than they were at the office."
+   ],
+   "explain": "sedentary = involving little physical activity.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-1",
+   "type": "order",
+   "skill": "overwhelmed",
+   "slide": 2,
+   "source": "extra",
+   "expr": "overwhelmed",
+   "hl": [
+    "overwhelmed"
+   ],
+   "prompt": "Sentence 1 of 3 with \"overwhelmed\": build it.",
+   "blocks": [
+    "When everything is urgent,",
+    "it's easy to feel overwhelmed",
+    "and lose focus."
+   ],
+   "explain": "overwhelmed = feeling unable to cope with too much.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-2",
+   "type": "order",
+   "skill": "overwhelmed",
+   "slide": 2,
+   "source": "extra",
+   "expr": "overwhelmed",
+   "hl": [
+    "overwhelmed"
+   ],
+   "prompt": "Sentence 2 of 3 with \"overwhelmed\": build it.",
+   "blocks": [
+    "New managers often feel overwhelmed",
+    "by the number of decisions",
+    "they have to make."
+   ],
+   "explain": "overwhelmed = feeling unable to cope with too much.",
+   "tip": ""
+  },
+  {
+   "id": "d2-6-3",
+   "type": "order",
+   "skill": "overwhelmed",
+   "slide": 2,
+   "source": "extra",
+   "expr": "overwhelmed",
+   "hl": [
+    "overwhelmed"
+   ],
+   "prompt": "Sentence 3 of 3 with \"overwhelmed\": build it.",
+   "blocks": [
+    "Instead of feeling overwhelmed by the project,",
+    "try breaking it down",
+    "into smaller tasks."
+   ],
+   "explain": "overwhelmed = feeling unable to cope with too much.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-1",
+   "type": "order",
+   "skill": "self-discipline",
+   "slide": 2,
+   "source": "extra",
+   "expr": "self-discipline",
+   "hl": [
+    "self-discipline"
+   ],
+   "prompt": "Sentence 1 of 3 with \"self-discipline\": build it.",
+   "blocks": [
+    "It takes a lot of self-discipline",
+    "to study English every day",
+    "after a long day at work."
+   ],
+   "explain": "self-discipline = the ability to control your behaviour and stay committed to goals.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-2",
+   "type": "order",
+   "skill": "self-discipline",
+   "slide": 2,
+   "source": "extra",
+   "expr": "self-discipline",
+   "hl": [
+    "self-discipline"
+   ],
+   "prompt": "Sentence 2 of 3 with \"self-discipline\": build it.",
+   "blocks": [
+    "Without self-discipline,",
+    "even the best plan",
+    "will eventually fail."
+   ],
+   "explain": "self-discipline = the ability to control your behaviour and stay committed to goals.",
+   "tip": ""
+  },
+  {
+   "id": "d2-7-3",
+   "type": "order",
+   "skill": "self-discipline",
+   "slide": 2,
+   "source": "extra",
+   "expr": "self-discipline",
+   "hl": [
+    "Self-discipline"
+   ],
+   "prompt": "Sentence 3 of 3 with \"self-discipline\": build it.",
+   "blocks": [
+    "Self-discipline is like a muscle:",
+    "the more you use it,",
+    "the stronger it gets."
+   ],
+   "explain": "self-discipline = the ability to control your behaviour and stay committed to goals.",
+   "tip": ""
+  },
+  {
+   "id": "d3-1-1",
+   "type": "order",
+   "skill": "cut back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "cut back on",
+   "hl": [
+    "cut back on"
+   ],
+   "prompt": "Sentence 1 of 3 with \"cut back on\": build it.",
+   "blocks": [
+    "If you want to sleep better,",
+    "you should cut back on caffeine",
+    "after lunch."
+   ],
+   "explain": "cut back on = reduce the amount of something you use or do.",
+   "tip": ""
+  },
+  {
+   "id": "d3-1-2",
+   "type": "order",
+   "skill": "cut back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "cut back on",
+   "hl": [
+    "cut back on"
+   ],
+   "prompt": "Sentence 2 of 3 with \"cut back on\": build it.",
+   "blocks": [
+    "The company had to cut back on training",
+    "when the budget",
+    "was reduced."
+   ],
+   "explain": "cut back on = reduce the amount of something you use or do.",
+   "tip": ""
+  },
+  {
+   "id": "d3-1-3",
+   "type": "order",
+   "skill": "cut back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "cut back on",
+   "hl": [
+    "cut back on"
+   ],
+   "prompt": "Sentence 3 of 3 with \"cut back on\": build it.",
+   "blocks": [
+    "I've been trying to cut back on screen time",
+    "before bed,",
+    "but it's harder than it sounds."
+   ],
+   "explain": "cut back on = reduce the amount of something you use or do.",
+   "tip": ""
+  },
+  {
+   "id": "d3-2-1",
+   "type": "order",
+   "skill": "wind down",
+   "slide": 3,
+   "source": "extra",
+   "expr": "wind down",
+   "hl": [
+    "wind down"
+   ],
+   "prompt": "Sentence 1 of 3 with \"wind down\": build it.",
+   "blocks": [
+    "Reading a novel is a great way",
+    "to wind down",
+    "after a stressful day."
+   ],
+   "explain": "wind down = relax after a period of stress or activity.",
+   "tip": ""
+  },
+  {
+   "id": "d3-2-2",
+   "type": "order",
+   "skill": "wind down",
+   "slide": 3,
+   "source": "extra",
+   "expr": "wind down",
+   "hl": [
+    "wind down"
+   ],
+   "prompt": "Sentence 2 of 3 with \"wind down\": build it.",
+   "blocks": [
+    "Experts recommend a short routine",
+    "to help your brain wind down",
+    "before sleep."
+   ],
+   "explain": "wind down = relax after a period of stress or activity.",
+   "tip": ""
+  },
+  {
+   "id": "d3-2-3",
+   "type": "order",
+   "skill": "wind down",
+   "slide": 3,
+   "source": "extra",
+   "expr": "wind down",
+   "hl": [
+    "wind down"
+   ],
+   "prompt": "Sentence 3 of 3 with \"wind down\": build it.",
+   "blocks": [
+    "It's hard to wind down",
+    "when you keep checking",
+    "work emails at night."
+   ],
+   "explain": "wind down = relax after a period of stress or activity.",
+   "tip": ""
+  },
+  {
+   "id": "d3-3-1",
+   "type": "order",
+   "skill": "take in",
+   "slide": 3,
+   "source": "extra",
+   "expr": "take in",
+   "hl": [
+    "take it all in"
+   ],
+   "prompt": "Sentence 1 of 3 with \"take in\": build it.",
+   "blocks": [
+    "The presentation had so much data",
+    "that nobody could take it all in",
+    "in one session."
+   ],
+   "explain": "take in = understand and remember new information.",
+   "tip": ""
+  },
+  {
+   "id": "d3-3-2",
+   "type": "order",
+   "skill": "take in",
+   "slide": 3,
+   "source": "extra",
+   "expr": "take in",
+   "hl": [
+    "take in"
+   ],
+   "prompt": "Sentence 2 of 3 with \"take in\": build it.",
+   "blocks": [
+    "Children take in new words",
+    "much faster",
+    "than adults do."
+   ],
+   "explain": "take in = understand and remember new information.",
+   "tip": ""
+  },
+  {
+   "id": "d3-3-3",
+   "type": "order",
+   "skill": "take in",
+   "slide": 3,
+   "source": "extra",
+   "expr": "take in",
+   "hl": [
+    "take in"
+   ],
+   "prompt": "Sentence 3 of 3 with \"take in\": build it.",
+   "blocks": [
+    "When you're tired,",
+    "it's almost impossible",
+    "to take in complex information."
+   ],
+   "explain": "take in = understand and remember new information.",
+   "tip": ""
+  },
+  {
+   "id": "d3-4-1",
+   "type": "order",
+   "skill": "build up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "build up",
+   "hl": [
+    "build up"
+   ],
+   "prompt": "Sentence 1 of 3 with \"build up\": build it.",
+   "blocks": [
+    "Regular practice helps you build up",
+    "the confidence",
+    "to speak in public."
+   ],
+   "explain": "build up = increase or develop something gradually.",
+   "tip": ""
+  },
+  {
+   "id": "d3-4-2",
+   "type": "order",
+   "skill": "build up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "build up",
+   "hl": [
+    "build up"
+   ],
+   "prompt": "Sentence 2 of 3 with \"build up\": build it.",
+   "blocks": [
+    "Stress can build up",
+    "over several weeks",
+    "without you noticing it."
+   ],
+   "explain": "build up = increase or develop something gradually.",
+   "tip": ""
+  },
+  {
+   "id": "d3-4-3",
+   "type": "order",
+   "skill": "build up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "build up",
+   "hl": [
+    "build up"
+   ],
+   "prompt": "Sentence 3 of 3 with \"build up\": build it.",
+   "blocks": [
+    "It took him years",
+    "to build up a network",
+    "of reliable clients."
+   ],
+   "explain": "build up = increase or develop something gradually.",
+   "tip": ""
+  },
+  {
+   "id": "d3-5-1",
+   "type": "order",
+   "skill": "work through",
+   "slide": 3,
+   "source": "extra",
+   "expr": "work through",
+   "hl": [
+    "work through"
+   ],
+   "prompt": "Sentence 1 of 3 with \"work through\": build it.",
+   "blocks": [
+    "Rather than ignoring the conflict,",
+    "the team decided to work through it",
+    "in a series of meetings."
+   ],
+   "explain": "work through = deal with a problem step by step until it is solved.",
+   "tip": ""
+  },
+  {
+   "id": "d3-5-2",
+   "type": "order",
+   "skill": "work through",
+   "slide": 3,
+   "source": "extra",
+   "expr": "work through",
+   "hl": [
+    "work through"
+   ],
+   "prompt": "Sentence 2 of 3 with \"work through\": build it.",
+   "blocks": [
+    "Writing your worries down",
+    "can help you work through them",
+    "more calmly."
+   ],
+   "explain": "work through = deal with a problem step by step until it is solved.",
+   "tip": ""
+  },
+  {
+   "id": "d3-5-3",
+   "type": "order",
+   "skill": "work through",
+   "slide": 3,
+   "source": "extra",
+   "expr": "work through",
+   "hl": [
+    "work through"
+   ],
+   "prompt": "Sentence 3 of 3 with \"work through\": build it.",
+   "blocks": [
+    "We still have a long list of issues",
+    "to work through",
+    "before the launch."
+   ],
+   "explain": "work through = deal with a problem step by step until it is solved.",
+   "tip": ""
+  },
+  {
+   "id": "d3-6-1",
+   "type": "order",
+   "skill": "burn out",
+   "slide": 3,
+   "source": "extra",
+   "expr": "burn out",
+   "hl": [
+    "burn out"
+   ],
+   "prompt": "Sentence 1 of 3 with \"burn out\": build it.",
+   "blocks": [
+    "If you never take a break,",
+    "you will eventually burn out,",
+    "no matter how motivated you are."
+   ],
+   "explain": "burn out = become exhausted from working too hard.",
+   "tip": ""
+  },
+  {
+   "id": "d3-6-2",
+   "type": "order",
+   "skill": "burn out",
+   "slide": 3,
+   "source": "extra",
+   "expr": "burn out",
+   "hl": [
+    "burn out"
+   ],
+   "prompt": "Sentence 2 of 3 with \"burn out\": build it.",
+   "blocks": [
+    "Many young professionals burn out",
+    "in their first years",
+    "because they can't say no."
+   ],
+   "explain": "burn out = become exhausted from working too hard.",
+   "tip": ""
+  },
+  {
+   "id": "d3-6-3",
+   "type": "order",
+   "skill": "burn out",
+   "slide": 3,
+   "source": "extra",
+   "expr": "burn out",
+   "hl": [
+    "burning out"
+   ],
+   "prompt": "Sentence 3 of 3 with \"burn out\": build it.",
+   "blocks": [
+    "She was close to burning out",
+    "when she finally decided",
+    "to change her routine."
+   ],
+   "explain": "burn out = become exhausted from working too hard.",
+   "tip": ""
+  },
+  {
+   "id": "d3-7-1",
+   "type": "order",
+   "skill": "keep up with",
+   "slide": 3,
+   "source": "extra",
+   "expr": "keep up with",
+   "hl": [
+    "keep up with"
+   ],
+   "prompt": "Sentence 1 of 3 with \"keep up with\": build it.",
+   "blocks": [
+    "It's hard to keep up with",
+    "all the changes",
+    "in artificial intelligence."
+   ],
+   "explain": "keep up with = stay at the same level or pace as something.",
+   "tip": ""
+  },
+  {
+   "id": "d3-7-2",
+   "type": "order",
+   "skill": "keep up with",
+   "slide": 3,
+   "source": "extra",
+   "expr": "keep up with",
+   "hl": [
+    "keep up with"
+   ],
+   "prompt": "Sentence 2 of 3 with \"keep up with\": build it.",
+   "blocks": [
+    "Reading the news every morning",
+    "helps me keep up with",
+    "what's happening in the market."
+   ],
+   "explain": "keep up with = stay at the same level or pace as something.",
+   "tip": ""
+  },
+  {
+   "id": "d3-7-3",
+   "type": "order",
+   "skill": "keep up with",
+   "slide": 3,
+   "source": "extra",
+   "expr": "keep up with",
+   "hl": [
+    "keep up with"
+   ],
+   "prompt": "Sentence 3 of 3 with \"keep up with\": build it.",
+   "blocks": [
+    "The small company couldn't keep up with",
+    "the demand",
+    "after the product went viral."
+   ],
+   "explain": "keep up with = stay at the same level or pace as something.",
+   "tip": ""
+  },
+  {
+   "id": "d3-8-1",
+   "type": "order",
+   "skill": "stick to",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stick to",
+   "hl": [
+    "stick to"
+   ],
+   "prompt": "Sentence 1 of 3 with \"stick to\": build it.",
+   "blocks": [
+    "The hardest part of any diet",
+    "is to stick to it",
+    "after the first two weeks."
+   ],
+   "explain": "stick to = continue doing what you planned or decided.",
+   "tip": ""
+  },
+  {
+   "id": "d3-8-2",
+   "type": "order",
+   "skill": "stick to",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stick to",
+   "hl": [
+    "stick to"
+   ],
+   "prompt": "Sentence 2 of 3 with \"stick to\": build it.",
+   "blocks": [
+    "If we stick to the schedule,",
+    "the project will be finished",
+    "by the end of March."
+   ],
+   "explain": "stick to = continue doing what you planned or decided.",
+   "tip": ""
+  },
+  {
+   "id": "d3-8-3",
+   "type": "order",
+   "skill": "stick to",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stick to",
+   "hl": [
+    "stick to"
+   ],
+   "prompt": "Sentence 3 of 3 with \"stick to\": build it.",
+   "blocks": [
+    "Successful people tend to stick to",
+    "their routines",
+    "even on difficult days."
+   ],
+   "explain": "stick to = continue doing what you planned or decided.",
+   "tip": ""
+  },
+  {
+   "id": "d3-9-1",
+   "type": "order",
+   "skill": "stay up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stay up",
+   "hl": [
+    "Staying up"
+   ],
+   "prompt": "Sentence 1 of 3 with \"stay up\": build it.",
+   "blocks": [
+    "Staying up late to finish a report",
+    "usually makes you",
+    "less productive the next day."
+   ],
+   "explain": "stay up = go to bed later than usual.",
+   "tip": ""
+  },
+  {
+   "id": "d3-9-2",
+   "type": "order",
+   "skill": "stay up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stay up",
+   "hl": [
+    "stayed up"
+   ],
+   "prompt": "Sentence 2 of 3 with \"stay up\": build it.",
+   "blocks": [
+    "We stayed up until two in the morning",
+    "talking about",
+    "our plans for the future."
+   ],
+   "explain": "stay up = go to bed later than usual.",
+   "tip": ""
+  },
+  {
+   "id": "d3-9-3",
+   "type": "order",
+   "skill": "stay up",
+   "slide": 3,
+   "source": "extra",
+   "expr": "stay up",
+   "hl": [
+    "stay up"
+   ],
+   "prompt": "Sentence 3 of 3 with \"stay up\": build it.",
+   "blocks": [
+    "Teenagers often stay up late",
+    "on their phones,",
+    "which affects their concentration at school."
+   ],
+   "explain": "stay up = go to bed later than usual.",
+   "tip": ""
+  },
+  {
+   "id": "d3-10-1",
+   "type": "order",
+   "skill": "fall back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "fall back on",
+   "hl": [
+    "fall back on"
+   ],
+   "prompt": "Sentence 1 of 3 with \"fall back on\": build it.",
+   "blocks": [
+    "When I forget a word,",
+    "I fall back on simpler expressions",
+    "to keep the conversation going."
+   ],
+   "explain": "fall back on = use something familiar when other options fail.",
+   "tip": ""
+  },
+  {
+   "id": "d3-10-2",
+   "type": "order",
+   "skill": "fall back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "fall back on",
+   "hl": [
+    "fall back on"
+   ],
+   "prompt": "Sentence 2 of 3 with \"fall back on\": build it.",
+   "blocks": [
+    "It's always good to have some savings",
+    "to fall back on",
+    "in case of an emergency."
+   ],
+   "explain": "fall back on = use something familiar when other options fail.",
+   "tip": ""
+  },
+  {
+   "id": "d3-10-3",
+   "type": "order",
+   "skill": "fall back on",
+   "slide": 3,
+   "source": "extra",
+   "expr": "fall back on",
+   "hl": [
+    "fall back on"
+   ],
+   "prompt": "Sentence 3 of 3 with \"fall back on\": build it.",
+   "blocks": [
+    "Under stress,",
+    "many managers fall back on",
+    "old habits that no longer work."
+   ],
+   "explain": "fall back on = use something familiar when other options fail.",
+   "tip": ""
+  }
+ ]
+}

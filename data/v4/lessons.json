@@ -63,6 +63,14 @@
    "title": "Immigration: Opportunity or Threat?",
    "subtitle": "Society, culture, identity · Reading: The Things We Leave Behind",
    "file": "data/v4/l008.json"
+  },
+  {
+   "id": "l009",
+   "number": 9,
+   "date": "2027-01-02",
+   "title": "The Brain Challenge",
+   "subtitle": "7 daily habits · The science of mental performance",
+   "file": "data/v4/l009.json"
   }
  ]
 }
